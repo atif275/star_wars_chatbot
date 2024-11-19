@@ -1,0 +1,360 @@
+2004 action shooter video game
+Not to be confused with Star Wars Battlefront (2015 video game).
+2004 video gameStar Wars: BattlefrontDeveloper(s)Pandemic Studios[a]Publisher(s)LucasArts[b]Director(s)Eric GewirtzProducer(s)Christopher WilliamsDesigner(s)Jens Hartvig AndersenArtist(s)Dean BettonMatthew PalmerJuan L. SanchezSeriesStar Wars: BattlefrontEngineZeroPlatform(s)Windows, PlayStation 2, Xbox, Mac OS X, Mobile phone 
+Classic CollectionNintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, Xbox Series X/SRelease
+September 17, 2004
+Windows, PlayStation 2, XboxAU: September 17, 2004 (PS2)NA: September 21, 2004AU: September 22, 2004 (PC, Xbox)NZ: September 23, 2004EU: September 24, 2004Mac OS XJuly 18, 2005MobileNovember 1, 2005Classic CollectionWindows, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/SWW: March 14, 2024
+Genre(s)Third-person shooter, first-person shooterMode(s)Single-player, multiplayer
+Star Wars: Battlefront is a 2004 first and third-person shooter video game based on the Star Wars film franchise. Developed by Pandemic Studios and published by LucasArts, it is the first installment in the Star Wars: Battlefront series. It was released in September 2004 for PlayStation 2, Xbox and Windows to coincide the release of the Star Wars Trilogy DVD set. Aspyr released a Mac OS X port in July 2005, and a cellular phone version, Star Wars Battlefront Mobile, was released on November 1, 2005.
+Battlefront is primarily played as a conquest game, however other modes such as Galactic Conquest bring strategy elements to the title. The game features several locales from major Star Wars battles, and includes voice acting from veteran voice actors Temuera Morrison, Tom Kane, and Nick Jameson.
+Battlefront received generally favorable reviews from critics, averaging approximately an 80% approval rating across all platforms at aggregate websites GameRankings and Metacritic. Critics praised the multiplayer component and the ability to play a part in major Star Wars battles, however the lacking single player component and poor AI were points of concern. The game sold in excess of 4 million units in sales. A sequel, entitled Star Wars: Battlefront II, was released on November 1, 2005, for Windows, Xbox, PlayStation 2 and PlayStation Portable. A compilation featuring both titles titled Star Wars: Battlefront Classic Collection was released for Windows, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S in March 2024.
+
+
+Gameplay[edit]
+Gameplay in Star Wars: Battlefront. The objective is to eliminate all enemy forces or capture all command posts (seen in red in the background).
+Star Wars: Battlefront encompasses battles between four main factions from both the original and prequel trilogies: the Galactic Republic and the Confederacy of Independent Systems (CIS) from the prequel era, and the Rebel Alliance and Galactic Empire from the original trilogy. In each faction, five different classes of character become available. Four main classes are similar for each faction, infantry, heavy weapons, pilot and sniper, while the fifth is unique. Each faction also has a non-playable hero character that participates in battle for a limited amount of time: Count Dooku (CIS), Mace Windu (Republic), Luke Skywalker (Rebels), and Darth Vader (Empire).[2]
+Gameplay in Battlefront is conquest-based. Each faction has a finite amount of reinforcements, and each is given control of a set number of command posts in a given level.[3] The object is to either eliminate enemy forces or capture and hold all command posts simultaneously for 20 seconds. Several ground and air vehicles are available on the battlefield. These range from the hulking AT-AT to the fast speeder bike and vary based on the level. There are more than 25 vehicles in-game. Some larger vehicles also function as mobile command posts, which cannot be captured, but are lost if the vehicle is destroyed. In addition, some maps have indigenous forces. These can be neutral to both factions, such as Jawas, hostile to one faction, such as Wookiees, or hostile to both factions, such as Tusken Raiders. Command posts belonging to hostile natives can also be captured to minimize their presence.[2]
+The Microsoft Windows and Macintosh versions of Star Wars: Battlefront can be played online with up to 64 players via local area network (LAN) or over the internet via GameSpy.[4] The Xbox version can accommodate up to 32 players whilst the PlayStation 2 version only supports 16 players, or it can be played in split screen mode with two players. The PlayStation 2 version utilizes specialized GameSpy servers, while the Xbox utilized Microsoft's Xbox Live network.[4] Xbox online play is no longer available as the original Xbox Live servers were shut down on April 15, 2010.[5]
+
+
+Single-player modes[edit]
+While the game is played similarly in every mode, each is a unique scenario which utilizes mode-specific features to further extend gameplay. Three modes are presented to the player: Campaign, which serves as the game's story mode, Galactic Conquest, in which the player must conquer planets, and Instant Action, which allows the player to select the battle they wish to play and adjust settings such as reinforcements to their liking.[4]
+Campaign groups several battles together in a set order loosely based on the historical campaign of either the Clone Wars or the Galactic Civil War. As Episode III had not been released at the time, the Clone Wars campaign ends with the Battle of Kashyyyk. Footage from the five films then released are used as cutscenes between battles.[6] The player starts the campaign as either a member of the Separatist army or an Imperial Stormtrooper. Around halfway through the chosen campaign the perspective switches to the Clone Troopers or Rebels. To maintain continuity, missions prior to the Battle of Geonosis pit the Separatists against native forces only, and for the first two missions the super battle droid is unavailable, replaced with a standard battle droid.[6]
+In Galactic Conquest, the player uses strategy to take control of planets and dominate an area of the galaxy. First the player chooses a map configuration based on conflicts from both eras of Star Wars history.[3] Some maps start both sides evenly while others favor one faction. Next, the player chooses which faction to play as. The game is played in turns, with the player starting first. The player can select an enemy-controlled or neutral planet to attack. After selecting what planet to attack, the player is able to activate a bonus from one of his already owned planets (if any). Each planet provides its own unique bonus, but must be captured before the player can use it. Bonuses help the player in battle by impeding the enemy or assisting the player's team. If one side manages to win four battles (not necessarily in a row), they gain access to their faction's Secret Base bonus. Secret Base bonuses are very powerful and can change the course of a game. They can be used on any enemy planet, except for the enemy's Secret Base. The game is completed when one faction controls all planets on the map.[2]
+Instant Action mode allows the players to jump right into a battle of their choice.[6] The player can also customize a list of battles, which then can be played through in the order they have chosen, or in a random order. Players can choose between playing as the Republic, the CIS, the Empire, or the Rebels on each of the maps, except Kamino, Geonosis, Endor and Hoth, which do not allow the player to select their battle era, as these follow their canonical settings. Players can also choose whether or not they would like to have heroes fight for each side.[6]
+
+Development[edit]
+Temuera Morrison reprises his voice acting role for the Clone Troopers in Battlefront.
+Development for Star Wars Battlefront began at Pandemic Studios in 2002. Greg Burrod, executive producer on Battlefront stated "We wanted to create an online shooter title for the Xbox, PS2, and PC which would allow for team strategy and would feature battles and worlds from every one of the six Star Wars films."[7] Models and animations for the game were created in Softimage XSI, a 3D development application. Most characters used a common animation set and the minimal number of bones were used due to concerns with hardware limitations at that time.[8] World environments were created with the developer's proprietary editor, ZeroEditor. The terrain-based landscape was formed using the editor's brushes to adjust height, texture application, and color shading.[9] 3D models were then laid on this foundation along with general objective pathing for the artificial intelligence (AI).[9] The AI used two main systems, again to ensure a minimal load on the hardware. A higher, overall objective, such as which command post to head towards, would only be calculated every few seconds per unit. Lower level objectives such as which enemy to fire on or what defensive strategy to take against incoming fire, are calculated continuously.[10]
+Some sounds and Foley for the game were taken from Star Wars reference material, while others were recorded during a two-day visit to Skywalker Ranch, near Nicasio, California. The game has approximately 1,200 Foley sounds that are used to convey the impression of such aspects as interaction with flora and fauna, water, and metals.[11] Actor Temuera Morrison voiced the Clone Troopers, reprising his role from the Attack of the Clones film. Tom Kane voiced the character Admiral Ackbar and Yoda. Nick Jameson voiced Darth Sidious / Emperor Palpatine. Both Kane and Jameson have voiced multiple characters in the Star Wars universe, including the 2008 series Star Wars: The Clone Wars.[2]
+LucasArts released an Xbox-exclusive playable demo on the Star Wars Trilogy DVD set. The demo included one level, the Battle of Endor.[12] The game released in North America on September 21, 2004, the same day as the Trilogy DVD set.[4] In Australia, the PlayStation 2 version was released on September 17, 2004,[13][14] and for Windows and Xbox on September 22, 2004. The game was also released in New Zealand and Europe on September 23 and September 24, respectively.[15][16] In late 2004, Pandemic Studios released unsupported mod tools for Windows, allowing players to create their own maps, as well as edit the weapons and characters for all sides in the game. This release is not supported by LucasArts. A number of communities now exist solely based around creating maps and characters using these tools, and uploading them for others to download. Aspyr was contracted to port the game to Macintosh systems; it was released on July 18, 2005 for Mac OS X.[17] On November 1, 2005, mobile developer Mikoishi and publisher THQ released Star Wars Battlefront Mobile for cellular phones.[18] After eight years the GameSpy matchmaking servers were shut down on November 7, 2012. A GameSpy representative stated the service agreement between LucasArts and GameSpy had been terminated as LucasArts chose to end support on the title.[19]
+
+The game was made available through GOG and Steam on May 2, 2019 and multiplayer support was announced on May 1, 2020.[20][21] A remastered compilation consisting of the title and its sequel including bonus content, titled Star Wars Battlefront Classic Collection, was released for Windows, Nintendo Switch, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S on March 14, 2024. Developed and published by Aspyr, it features cross-generation play for up to 64 players and a bonus map, Jabba's Palace.[22]
+Reception[edit]
+ReceptionAggregate scoresAggregatorScoreGameRankings(PS2) 83%[23](XBOX) 80%[24](PC) 78%[25]Metacritic(PS2) 82/100[26](XBOX) 80/100[27](PC) 76/100[28]Review scoresPublicationScoreAllGame (PC)[29]Edge8/10[30]Electronic Gaming Monthly8.33/10[31]Eurogamer8/10[32]Game Informer8/10[33]GamePro[34]GameRevolutionB[35]GameSpot(Xbox) 8.2/10[36]7.9/10[37]GameSpy[38][39](PC) [40]GameZone8.5/10[41]IGN(Mobile) 9/10[42](Xbox) 8.5/10[43](PS2) 8.4/10[44](PC) 7.5/10[45]Official U.S. PlayStation Magazine[46]Official Xbox Magazine (US)8.2/10[47]PC Gamer (US)80%[48]The Sydney Morning Herald[49]
+In the United States, Battlefront's computer version sold 290,000 copies and earned $2.6 million by August 2006, after its release in September 2004. It was the country's 65th best-selling computer game between January 2000 and August 2006. Combined sales of all Battlefront computer games released between January 2000 and August 2006 had reached 460,000 units in the United States by the latter date.[50] By July 2006, its PlayStation 2 had sold 1.5 million copies and earned $53 million in the United States. Next Generation ranked it as the 31st highest-selling game launched for the PlayStation 2, Xbox or GameCube between January 2000 and July 2006 in that country. Combined sales of Battlefront console releases reached 3.8 million units in the United States by July 2006.[51] Battlefront ultimately sold 4 million copies by 2007.[52]
+Upon its release, Star Wars: Battlefront received generally favorable reviews from the media. It currently holds aggregate scores at Metacritic of 76/100, 82/100, and 80/100 for the PC, PlayStation 2, and Xbox versions, respectively.[26][27][28] Fellow aggregate website GameRankings reports similar scores of 78% for the PC,[25] 83% for the PlayStation 2,[23] and 80% for the Xbox version.[24] Review scores varied from a 50% approval rating to a 94% approval across the three platforms.[26][27][28]
+GameSpot Editor Bob Colayco praised the gameplay in general, which he compared favorably with Battlefield 1942. He gave high marks to the versatility of playing modes, such as vehicle control and foot battle.[36][37] He also praised the PC version for its extensive online play.[37] Ivan Sulic of IGN praised the graphics, sound, general Star Wars setting, and online mode, but was very critical of both the AI and the single-player mode. "This is a multiplayer-centric third and first-person shooter, [which] means players who opt to stick to single player will have something to do, but won't be thrilled enough to desire extended play."[45] He cited three major issues with the game's single player element: its easy difficulty, its lack of cohesion, and poor AI teammates and enemies.[44] Of the AI, Sulic stated "Everyone is an idiot. The game appears to use a sort of context sensitive AI, meaning bots in the right positions will do stuff (like use turrets and vehicles and lay down cover fire), but those not immediately engaged in combat will idly stand around helping themselves to an endless breather."[43]
+GameSpy's Will Tuttle and Sal Accardo also praised the graphics and online mode, but they too criticized the single player campaign.[40] "Historical Campaign [...] gets very confusing because you frequently switch sides from battle to battle", stated Tuttle.[39] He added that it felt like the game's campaign was "tacked on to allow people without PS2 online to have fun."[39] 1UP.com's Andrew Pfister followed suit, also praising the graphics. "Visually, Battlefront is exceptional. Never before have the Star Wars battles been so well recreated and detailed".[53] He criticized the game's AI, however. He felt that it was too easy to defeat them, and that they often did not follow commands issued by the player. As with other reviewers, Pfister felt the single player mode was the weak point of the game, citing the PlayStation 2 version specifically for players without online access. Overall, he felt the problems with the game were outweighed by its qualities. "Battlefront manages to stand tall as a great game that does the best job we've yet seen of playing out the battles of the Star Wars movies."[53]
+AllGame editor William Gray gave the game a positive review, praising the control, however, mild criticism was noted for the repetitive nature of the gameplay.[29]
+
+Computer Games Magazine nominated Battlefront for its 2004 "Best Soundtrack" award, which ultimately went to Battlefield Vietnam.[54]
+Notes[edit]
+
+
+^ Ported to Mac OS X by Beenox.[1] Mobile version developed by Mikoishi. Classic Collection developed by Aspyr.
+
+^ Published to Mac OS X by Aspyr. Mobile version published by THQ Wireless. Classic Collection published by Aspyr.
+
+
+References[edit]
+
+
+^ "Aspyr Media, Inc. Ships Star Wars Battlefront(TM) For Macintosh". Business Wire. July 19, 2005. Archived from the original on June 27, 2020. Retrieved July 19, 2005.
+
+^ a b c d Pandemic Studios (2004). Star Wars: Battlefront Instruction Manual. LucasArts.
+
+^ a b "Star Wars Battlefront Interview". 1UP.com. Archived from the original on January 16, 2013. Retrieved May 15, 2012.
+
+^ a b c d "Star Wars Battlefront Developer Interview". GameSpot. May 20, 2004. Archived from the original on November 8, 2012. Retrieved May 15, 2012.
+
+^ Plunkett, Luke (April 14, 2010). "Today, The Original Xbox Live Dies". Kotaku. Archived from the original on April 17, 2010. Retrieved August 20, 2014.
+
+^ a b c d "Star Wars: Battlefront official website". LucasArts. Archived from the original on May 10, 2012. Retrieved May 15, 2012.
+
+^ GameSpy staff (February 27, 2004). "Star Wars Battlefront - Designer Diary #1". GameSpy. Archived from the original on February 8, 2005. Retrieved August 20, 2014.
+
+^ Sanchez, Juan (April 1, 2004). "Star Wars Battlefront - Designer Diary #2". GameSpy. Archived from the original on October 2, 2012. Retrieved May 15, 2012.
+
+^ a b Betton, Dean (June 3, 2004). "Star Wars Battlefront - Designer Diary #4". GameSpy. Archived from the original on October 2, 2012. Retrieved May 15, 2012.
+
+^ Northan, John (May 8, 2004). "Star Wars Battlefront - Designer Diary #3". GameSpy. Archived from the original on October 2, 2012. Retrieved May 15, 2012.
+
+^ Peck, Nick (July 6, 2004). "Star Wars Battlefront - Designer Diary #5". GameSpy. Archived from the original on March 20, 2012. Retrieved May 15, 2012.
+
+^ Berardini, César A. (April 20, 2004). "Battlefront Demo On Star Wars Trilogy DVD". TeamXbox. Archived from the original on January 2, 2008. Retrieved August 20, 2014.
+
+^ "Star Wars: Battlefront". Games Market. Archived from the original on October 19, 2004. Retrieved July 13, 2024.
+
+^ "Star Wars Battlefront". Release date: 17th September, 2004. Archived from the original on October 24, 2004. Retrieved July 13, 2024.
+
+^ Infiltrator (September 4, 2004). "Star Wars Battlefront Goes Gold". Gameplanet NZ. Archived from the original on October 17, 2008. Retrieved July 13, 2024.
+
+^ "Star Wars Battlefront". Eurogamer. Archived from the original on April 26, 2014. Retrieved July 13, 2024.
+
+^ "Aspyr ships Star Wars Battlefront". Macworld. Archived from the original on April 4, 2023. Retrieved April 4, 2023.
+
+^ Buchanan, Levi (November 1, 2005). "Star Wars Battlefront Mobile". IGN. Archived from the original on January 27, 2016. Retrieved August 20, 2014.
+
+^ Savage, Phil (December 10, 2012). "GameSpy shuts down multiplayer support for Swat 4, Neverwinter Nights and other classics". PC Gamer. Retrieved March 26, 2013.
+
+^ "Original Star Wars Battlefront Now Available on Steam". comicbook.com. May 2, 2019. Archived from the original on June 6, 2019. Retrieved June 12, 2019.
+
+^ Goslin, Austen (2020-05-01). "The original Star Wars: Battlefront now has multiplayer on Steam". Polygon. Archived from the original on 2020-05-14. Retrieved 2020-05-15.
+
+^ Dinsdale, Ryan (February 21, 2024). "Star Wars: Battlefront Classic Collection Coming to Nintendo Switch, PlayStation, Xbox, and PC". IGN. Retrieved February 21, 2024.
+
+^ a b "Star Wars: Battlefront for PlayStation 2". GameRankings. CBS Interactive. Archived from the original on August 8, 2014. Retrieved August 20, 2014.
+
+^ a b "Star Wars: Battlefront for Xbox". GameRankings. CBS Interactive. Archived from the original on August 8, 2014. Retrieved August 20, 2014.
+
+^ a b "Star Wars: Battlefront (2004) for PC". GameRankings. CBS Interactive. Archived from the original on October 15, 2014. Retrieved August 20, 2014.
+
+^ a b c "Star Wars: Battlefront for PlayStation 2 Reviews". Metacritic. CBS Interactive. Archived from the original on January 18, 2014. Retrieved August 20, 2014.
+
+^ a b c "Star Wars: Battlefront for Xbox Reviews". Metacritic. CBS Interactive. Archived from the original on December 22, 2011. Retrieved March 27, 2012.
+
+^ a b c "Star Wars: Battlefront (2004) for PC Reviews". Metacritic. CBS Interactive. Archived from the original on January 31, 2013. Retrieved August 20, 2014.
+
+^ a b Gray, William. "Star Wars: Battlefront - Review (Windows)". AllGame. Archived from the original on November 14, 2014. Retrieved December 1, 2023.
+
+^ Edge staff (November 2004). "Star Wars: Battlefront (PS2, Xbox)". Edge. No. 142. p. 102.
+
+^ EGM staff (November 2004). "Star Wars: Battlefront (PS2, Xbox)". Electronic Gaming Monthly. No. 185. p. 124.
+
+^ Bramwell, Tom (October 5, 2004). "Star Wars Battlefront (Xbox)". Eurogamer. Archived from the original on October 25, 2014. Retrieved August 21, 2014.
+
+^ Reiner, Andrew (October 2004). "Star Wars Battlefront (PS2, Xbox)". Game Informer. No. 138. p. 121. Archived from the original on August 1, 2008. Retrieved August 21, 2014.
+
+^ Iron Monkey (September 20, 2004). "Star Wars Battlefront". GamePro. Archived from the original on February 12, 2005. Retrieved August 21, 2014.
+
+^ Dodson, Joe (October 2004). "Star Wars: Battlefront Review (PS2, Xbox)". Game Revolution. Archived from the original on September 19, 2015. Retrieved August 21, 2014.
+
+^ a b Colayco, Bob (September 22, 2004). "Star Wars: Battlefront Review (Xbox)". GameSpot. Archived from the original on February 5, 2015. Retrieved August 20, 2014.
+
+^ a b c Colayco, Bob (September 22, 2004). "Star Wars: Battlefront Review". GameSpot. Archived from the original on October 29, 2013. Retrieved August 20, 2014.
+
+^ Tuttle, Will (September 21, 2004). "GameSpy: Star Wars Battlefront". GameSpy. Archived from the original on May 29, 2012. Retrieved March 27, 2014.
+
+^ a b c Tuttle, Will (September 20, 2004). "GameSpy: Star Wars Battlefront". GameSpy. Archived from the original on April 28, 2012. Retrieved March 27, 2012.
+
+^ a b Accardo, Sal (September 24, 2004). "GameSpy: Star Wars: Battlefront". GameSpy. Archived from the original on October 29, 2008. Retrieved March 27, 2014.
+
+^ Sandoval, Angelina (October 5, 2004). "Star Wars Battlefront - PS2 - Review". GameZone. Archived from the original on January 25, 2009. Retrieved August 21, 2014.
+
+^ Buchanan, Levi (November 1, 2005). "Star Wars Battlefront Mobile". IGN. Archived from the original on January 27, 2016. Retrieved August 21, 2014.
+
+^ a b Sulic, Ivan (September 17, 2004). "Star Wars Battlefront (Xbox)". IGN. Retrieved August 20, 2014.
+
+^ a b Sulic, Ivan (September 17, 2004). "Star Wars Battlefront (PS2)". IGN. Archived from the original on July 7, 2013. Retrieved August 20, 2014.
+
+^ a b Sulic, Ivan (September 17, 2004). "Star Wars: Battlefront". IGN. Archived from the original on May 24, 2014. Retrieved August 20, 2014.
+
+^ "Star Wars: Battlefront". Official U.S. PlayStation Magazine. November 2004. p. 114.
+
+^ "Star Wars: Battlefront". Official Xbox Magazine. November 2004. p. 86.
+
+^ "Star Wars: Battlefront". PC Gamer: 110. December 2004.
+
+^ Hill, Jason (October 7, 2004). "Kids' zone". The Sydney Morning Herald. Archived from the original on October 1, 2014. Retrieved August 21, 2014.
+
+^ Edge Staff (August 25, 2006). "The Top 100 PC Games of the 21st Century". Edge. Archived from the original on October 17, 2012.
+
+^ Campbell, Colin; Keiser, Joe (July 29, 2006). "The Top 100 Games of the 21st Century". Next Generation. Archived from the original on October 28, 2007.
+
+^ Pham, Alex (October 12, 2007). "EA buys strength in new genres". Los Angeles Times. Archived from the original on October 4, 2008.
+
+^ a b Pfister, Andrew (October 29, 2004). "Star Wars Battlefront". 1UP.com. Archived from the original on January 16, 2013. Retrieved March 27, 2012.
+
+^ Staff (March 2005). "The Best of 2004; The 14th Annual Computer Games Awards". Computer Games Magazine (172): 48–56.
+
+
+External links[edit]
+
+Video games portal
+LucasArts page
+Pandemic Studios page
+Electronic Arts page
+Star Wars: Battlefront at MobyGames
+vtePandemic StudiosDestroy All Humans! series
+Destroy All Humans!
+2
+Full Spectrum Warrior series
+Full Spectrum Warrior
+Ten Hammers
+Mercenaries series
+Playground of Destruction
+2: World in Flames
+Star Wars: Battlefront series
+Battlefront
+II
+Other games
+Battlezone II: Combat Commander
+Dark Reign 2
+Triple Play 2002
+Army Men: RTS
+Star Wars: The Clone Wars
+Batman: The Dark Knight
+canceled
+The Lord of the Rings: Conquest
+The Saboteur
+People
+Josh Resnick
+Related
+Activision
+Electronic Arts
+Battlezone
+Dark Reign: The Future of War
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Battlefront_(2004_video_game)&oldid=1244302876"

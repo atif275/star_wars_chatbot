@@ -1,0 +1,449 @@
+2004 video game
+"The Sith Lords" redirects here. For the eponymous Star Wars faction, see Sith.
+For the second issue of the Star Wars comic series of the same name, see Star Wars: Knights of the Old Republic (comics).
+2004 video gameStar Wars Knights of the Old Republic II: The Sith LordsDeveloper(s)Obsidian Entertainment[a]Publisher(s)LucasArtsProducer(s)Chris ParkerDesigner(s)Chris AvelloneProgrammer(s)Chris JonesArtist(s)Aaron MeyersWriter(s)Chris AvelloneComposer(s)Mark GriskeySeriesStar Wars: Knights of the Old RepublicEngineOdyssey EnginePlatform(s)XboxMicrosoft WindowsLinuxOS XAndroidiOSNintendo SwitchRelease
+December 6, 2004
+XboxNA: December 6, 2004EU: February 11, 2005AU: February 15, 2005Microsoft WindowsNA: February 8, 2005EU: February 11, 2005AU: February 15, 2005Linux, OS XWW: July 21, 2015Android, iOSWW: December 18, 2020Nintendo SwitchWW: June 8, 2022
+Genre(s)Role-playingMode(s)Single-player
+Star Wars Knights of the Old Republic II: The Sith Lords is a role-playing video game developed by Obsidian Entertainment and published by LucasArts. It is the sequel to BioWare's Star Wars: Knights of the Old Republic and was released for the Xbox on December 6, 2004, for Microsoft Windows on February 8, 2005, for OS X and Linux on July 21, 2015, for Android and iOS on December 18, 2020 and for Nintendo Switch on June 8, 2022. Like its predecessor, it is set in the Star Wars universe 4,000 years before the events of the film Episode I: The Phantom Menace and is based on the d20 System developed by Wizards of the Coast. 
+The game uses the Odyssey Engine, which was originally used in Knights of the Old Republic. Writing first began before the original Knights of the Old Republic was released, and development began in October 2003, after BioWare offered Obsidian their Star Wars license due to being confident in their previous work.
+Knights of the Old Republic II starts five years after the events of the first game and follows the story of The Exile, a Jedi Knight who was exiled from the Jedi Order. During this time, the Jedi Order has been almost completely wiped out by the Sith. The game begins with the protagonist waking up from unconsciousness on an asteroid mining facility. After the player escapes with the help of their party members, they find the person who exiled them ten years ago, who sends the protagonist on a mission to seek out the remaining Jedi to fight against the Sith.
+The game's critical reception upon its release was generally positive; praise was given to the story, characters, and writing, which were noted to be more gray than the original Knights of the Old Republic. The game was included in the book 1001 Video Games You Must Play Before You Die. Particular praise was given to the character of Kreia,  with GameSpy naming her the best video game character of 2005. However, the game received criticism for being too similar to its predecessor in terms of graphics and gameplay systems, as well as being launched in an incomplete state.
+
+
+Gameplay[edit]
+Screenshot from the first level of the game illustrating the interface and combat system.
+Knights of the Old Republic II is not a turn based game, but is a role-playing video game played from a third-person view that features pausable real-time combat.[1] Combat and interactions with the environment and non-player characters in Knights of the Old Republic II are based on the d20 System as in Star Wars: Knights of the Old Republic.[2] The game starts with a character creation screen with several choices to make, and there is also an option of letting the game do it automatically.[3] There are 30 new Force powers, which are manifestations of the Force, in Knights of the Old Republic II.[4] Like its predecessor, the game has several minigames, including swoop bike racing and a card game called Pazaak.[5] The interface has been streamlined from the original game and party management has been made easier; for example, the player can switch between two selected weapon sets in the menu.[3] As in the first game, the player can choose to align with either the light side or the dark side. Choosing dialogue options that are respectful and empathetic gives the protagonist light side points, while options that are egotistic and evil result in dark side points.[1]
+The combat of Knights of the Old Republic II is identical to its predecessor.[6][7][8] Several new lightsaber forms were added to the game.[9] Each of them is useful for a different situation.[10] For example, one is best for enemies using blaster weapons, while another would be good for recovering from using Force powers.[10] The player can use a variety of melee and ranged weapons, including swords and firearms.[10] Fighting unarmed is also an option.[10] A new addition to the game is "prestige classes", add-ons to the Jedi classes that were established in Knights of the Old Republic. They allow the player character to practice in lightsaber combat or Force powers, depending on player choice.[1]
+The player can travel with up to two party members at a time, who gain experience points at the same rate as the player character.[1] Equipment and perks for party characters can be selected for different statistical effects or abilities.[11] Players can loot corpses and various environmental objects.[11] The protagonist also has the ability to "influence" their party members; by doing things that impress them, the player increases their influence with them.[10] Depending on the level of influence, party members may support the player character unconditionally or turn against the protagonist. The player can also exploit high influence by drawing party members to either the light side or the dark side, and some characters can even be trained to use the Force.[12][13]
+
+Synopsis[edit]
+Setting[edit]
+The game takes place five years after the events of Knights of the Old Republic and 3,919 years before Episode I: The Phantom Menace,[14][15] in a time when the Jedi have been nearly exterminated by the Sith.[16] The player's character, a former Jedi Knight exiled from the Jedi Order, is referred to as "The Exile" or "Jedi Exile". Throughout the game, the Exile restores their connection to the Force while, with the help of playable companions, setting out to stop the Sith. The player makes choices that turn the Exile to either the light side or the dark side of the Force, and they travel to six planets to either help or hinder the Republic's efforts to bring peace and stability to the galaxy.[17]
+New playable locations in Knights of the Old Republic II include Telos, Onderon and its moon Dxun, Malachor V, the Peragus Mining Facility, and various starships such as the hijacked Republic cruiser Harbinger, the Sith cruiser Ravager, and Goto's yacht orbiting Nar Shaddaa.[17] Two planets featured in the original game, Korriban and Dantooine, are revisited with ravaged buildings and intensified problems.[17] The Ebon Hawk, the main character's ship in the first game, is also the player's transportation in Knights of the Old Republic II.[17][18]
+
+Characters[edit]
+Further information: List of Star Wars: Knights of the Old Republic characters
+The Exile's backstory reveals that the character served under Revan during the Mandalorian Wars and ordered the activation of a devastating weapon in the climactic battle over Malachor V. The deaths that ensued created such a substantial "wound" in the Force that the character was forced to sever their connection to the Force to survive, and the Jedi Council ordered the character exiled from the Jedi Order.[17] As the game progresses, the Jedi Exile rebuilds a connection to the Force and creates unusually strong Force Bonds with other characters and places, while unknowingly sapping Force powers.[17]
+Among the characters who join the Jedi Exile are Kreia, who acts as the Exile's mentor;[17][19] pilot and former Sith assassin Atton Rand; technician and Mandalorian War veteran Bao-Dur and his droid remote;[17] the criminal droid G0-T0;[17] and the Sith apprentice Visas Marr. T3-M4 and Canderous Ordo (now identified as "Mandalore"), both featured in the first game, also join the Exile's team.[17] Other characters join the Exile's party under certain conditions. HK-47, who appears in the first game, joins the quest if the Exile collects and uses the parts necessary to reactivate him.[17] Depending on the player's alignment, the Exile will either be joined by the bounty hunter Mira (light side or neutral)[17] or by her rival, a Wookiee bounty hunter known as Hanharr (dark side).[17] Depending on the player's gender, the Exile will either be joined by Mical the Disciple (female Exile) or Brianna the Handmaiden (male Exile).[17]
+The game features three main antagonists: Darth Traya, a mysterious assailant who remains in the dark through most of the game;[17] Darth Sion, an undead Sith Lord who once served under Exar Kun in the Great Sith War (as seen in Tales of the Jedi);[17] and Darth Nihilus, a Sith Lord whose physical being was destroyed due to his immense affinity to the Force.[17] These three Sith Lords are leaders of a loose affiliation of warriors and assassins leftover from Darth Malak's empire from the previous game. Between the events of that game and this one, the Sith have launched a largely successful genocide campaign against the Jedi Order. Another major antagonist is Atris, a former member of the Jedi Council whose unethical efforts to thwart the Sith come into conflict with the Exile.[17]
+
+Plot[edit]
+While hiding on the Harbinger, a Republic cruiser, the Exile is sedated by an HK-50 assassin droid to be delivered to a crime syndicate called the Exchange, who have put out a bounty on live Jedi. The Exile is rescued by Kreia, with whom the Exile forms a Force Bond, and the droid T3-M4 on the Ebon Hawk, and the three flee the Harbinger as it is hijacked by a squad of Sith assassins. However, their ship is damaged during the escape by the Harbinger's gunfire, and they eventually arrive at the Peragus Mining Facility. Teaming up with smuggler Atton Rand, the group escapes to the planet Telos IV. While hiding out on Telos, they encounter Atris, a surviving member of the Jedi Council who sentenced the protagonist to exile ten years prior. After settling a dispute regarding the Exile's past sentence, Atris forms an uneasy alliance with them, instructing them to seek out other surviving Jedi in order to rally against the Sith. The Exile then travels to four worlds to find reclusive Jedi Masters and either beg for their aid or kill them in revenge for being exiled, depending on player choice. As the Exile continues their journey, they are joined by several individuals in their quest.[17]
+After finding all the Masters, the Exile travels back to Dantooine and learns that the countless deaths at Malachor V resulted in the Exile unconsciously giving up their connection to the Force, which then became the teachings of the new Sith. If the player aided the Jedi Masters, they prepare to strip the Exile of their Force connection permanently, as the Masters fear that these teachings could result in the actual death of the Force, but Kreia reveals herself to be the former leader of the Sith and murders them all in retribution. If the player killed the Jedi Masters, Kreia attacks the Exile and leaves. Tracking Kreia to Telos, the Exile fights and defeats a corrupted Atris, from whom it is learned that Kreia plans to strengthen a massive "wound" in the Force made ten years prior. This "wound" had been created by the Exile during the Mandalorian Wars, when they activated a gravitational superweapon, the Mass Shadow Generator, in order to end the battle on the planet Malachor V, causing mass death and destruction. Before following her to Malachor V, where Kreia had since rejoined the Sith as Darth Traya, the Exile stops a Sith invasion of Telos, defeating one of Traya's former apprentices, the Sith Lord Darth Nihilus. On Malachor V, the Exile is separated from their companions and fights through hordes of monsters on the planet's surface and the inhabitants of a large Sith Academy who survived the cataclysm. On the final floor of the academy, the Exile kills the Sith Lord Darth Sion and confronts Darth Traya in the planet's core.[17]
+The Exile defeats the Sith Lord, but before Traya dies, she delivers a prophetic vision of the future pertaining to the player's companions and the worlds that were visited over the course of the story. Depending on the Exile's alignment, they either order the destruction of Malachor V, escaping before it is destroyed, and travel into the Unknown Regions in search of Revan (light side), or remain on Malachor V as the new Dark Lord of the Sith (dark side).[17]
+
+Development[edit]
+Chris Avellone (pictured) was the lead designer of Knights of the Old Republic II: The Sith Lords.
+Knights of the Old Republic II was developed by Obsidian Entertainment and published by LucasArts.[20] It is the sequel to BioWare's Knights of the Old Republic,[20] and it uses the same Odyssey Engine as the original game.[21] BioWare suggested that Obsidian should be offered the Knights of the Old Republic license due to their familiarity with Obsidian's past work and the good relationship between the two developers, as well as due to finding LucasArts' development schedule for the sequel to be too tight.[22][23] The game was released in PC and Xbox versions, but due to the Xbox version being released two months prior to the PC version, it has multiple unfixed bugs.[24]
+Development of the game began in October 2003.[25] The overview of the game's story was originally drafted before the first Knights of the Old Republic was released, after which it saw many revisions and also some major redrafts.[26] In preparation to write Knights of the Old Republic II, lead designer Chris Avellone tried to learn as much about the Star Wars universe as possible. He read many books, guides, modules, and graphic novels, and the Obsidian team also relied on the first Knights of the Old Republic and the original Star Wars films for inspiration.[2] Avellone said that Obsidian recognized one of the things that made Knights of the Old Republic great was the story and the companions, and that they tried to expand upon this by adding more depth to them.[25]
+Knights of the Old Republic II uses the same d20 System as the first Knights of the Old Republic with some changes, and the level cap has also been removed.[2] For the most part, the team didn't want to redo any of the design elements from the first game, as they felt that there was no need to change anything that had already proved successful; instead, they opted to look for areas that could be improved and expanded upon them in a way that retained the base style of Knights of the Old Republic.[27] Obsidian put much work into the game's graphics, including the appearances of non-player characters.[2] Other technological improvements include the lighting and weather effects, in addition to increasing the level sizes.[2][28] Knights of the Old Republic II's lead artist was Aaron Meyers; he decided which people would join the art team after looking through "tons of applications, resumes, and demo reels", and he said that he was pleased with the number of people who wanted to work for Obsidian.[29] Meyers also complained about the short deadline the development team had to deal with.[29] Obsidian's COO, Chris Parker, said that the schedule set for the development team was "extremely aggressive", and that the team felt a lot of pressure because they were "making a sequel to the game of the year for 2003".[25]
+For the music, the development team felt that symphony orchestra would work best for Knights of the Old Republic II.[30] The musical score was composed by Mark Griskey, who developed music and themes for characters and places, including the Jedi's theme, Darth Sion's theme and Darth Nihilus's theme (which both have many similarities with the Emperor's theme from Return of the Jedi). He also created a theme for the main character, which is heard occasionally when the player experiences internal conflict. The ~55-minute score was recorded by the Sinfonia Orchestra in Seattle.[31] The opening crawl utilizes the version of John Williams' main Star Wars theme that was re-recorded for the prequel trilogy.
+When Obsidian was preparing to present Knights of the Old Republic II at E3 2004, they tried to fit as much information as they could, saying that it would need to be a duration of 30 minutes as it was the only E3 event it would be showcased at; however, due to the limited time frame, they would have to cut it down to a five- to ten-minute presentation.[26] During this time, none of the levels Obsidian designed were ready to be shown, so they picked three levels and put them through a schedule to finish them on time.[26] The demo was finished a few days before the event,[26] and the game was presented in May 2004.[32] The first trailer for Knights of the Old Republic II was later unveiled in July 2004,[33] and the official website was launched in October.[34]
+When looking back at Knights of the Old Republic II in a 2013 interview, Avellone said that because of LucasArts forcing Obsidian to finish the game in a short time frame of 14 to 16 months, the game ended up being in an "unfinished" state.[22] However, Avellone said that Obsidian was at fault for this due to not cutting out enough things; he noted that all minigames should have been removed, and also said that there were too many in-engine cutscenes.[22] Obsidian's co-founder, Feargus Urquhart, said that the game was originally going to be released in 2005, but it was later moved up to December 2004 after E3; according to him, Obsidian had to choose between "get[ting] in trouble or get[ting] it done".[35] Due to this, several cuts had to be made; one of the most major was the droid planet M4-78, which was entirely removed from the game after the 2004 E3 event when the team realized that they wouldn't be able to fit it into the schedule.[36] M4-78's designer, Kevin Saunders, explained that he moved assets from that planet to Nar Shaddaa's yacht level in order to complete it on time, which was prior also likely to be cut from the game.[37]
+The Xbox version of Knights of the Old Republic II went gold on November 23, 2004;[38] it was later released on December 6, 2004 in the United States,[38][39][40] and the PC version was released on February 8, 2005.[41] In Europe, the game was released simultaneously for both platforms on February 11.[40] The game was later re-released in August 2012 on the digital distribution platform, Steam,[42] and in January 2015 on GOG.com.[43]  On July 21, 2015, OS X and Linux versions were released along with new support for Steam Workshop and other Steamworks features, controller input, and modern widescreen resolutions up to 5K.[44] Backward compatibility for the Xbox One was announced in April 2018.[45] An iOS and Android version was released on December 18, 2020.[46]
+Along with several official patches, a notable fan-made mod called The Sith Lords Restored Content Modification or TSLRCM serves as an unofficial patch by fixing around 500 remaining bugs,[47] along with restoring most of the content that was cut from the game.[48] There were also methods found by the community for improving compatibility on modern PC operating systems.[49]
+
+Reception[edit]
+Commercial performance[edit]
+According to The NPD Group, Knights of the Old Republic II sold 458,000 copies in North America during the month of December 2004. It entered their chart for the month at number 11, and at number 3 on the Xbox-only chart.[50][51] After its North American release on Windows, it debuted at number 2 on the PC chart for the month of February.[52] In the United Kingdom, the game debuted at the top of the weekly chart, beating Blizzard Entertainment's much-anticipated online game World of Warcraft, which was released in the same week. Eurogamer reported that in the UK Knights of the Old Republic II sold much more in its first week than the first game, which the website speculates was helped by the former's simultaneous release on Windows and Xbox in PAL regions, as opposed to the latter's initial Xbox-only release.[53] During 2005 alone, the Xbox version sold more than 60,000 copies in the region.[54]
+By early 2006, Knights of the Old Republic II had sold almost 1.5 million copies.[55] Its sales in the United States alone reached 1.275 million by 2008.[56]
+
+Critical reception[edit]
+ReceptionAggregate scoresAggregatorScorePCXboxGameRankings86%[64]86%[65]Metacritic85/100[66]86/100[67]Review scoresPublicationScorePCXbox1Up.comB[10]Computer Gaming World90/100[57]Eurogamer8/10[58]GamePro4.5/5[8]4.5/5[59]GameSpot8.5/10[60]8.5/10[1]GameSpy4/5[61]GameZone8.9/10[7]9.3/10[62]IGN8.7/10[14]9.3/10[63]
+Knights of the Old Republic II was met with positive reception upon its release; on Metacritic, it has an aggregate score of 85/100 and 86/100 on the PC and Xbox versions respectively, indicating "generally favorable reviews" according to the site.[66][67] IGN said that there is a bulk of pressure involved with developing the sequel to a game from a different developer which won several "Game of the Year" awards, and that Obsidian delivered.[63] The review also said that it will not disappoint fans of the original game and that it is mostly similar to it in terms of the model.[14][63] GamePro praised both the first and second Knights of the Old Republic and said that the second game continues the series' tradition of not fixing what is not broken.[59] GameSpot echoed this statement, also saying that both the good things and the shortcomings from the first game are present in Knights of the Old Republic II.[1]
+GameSpy compared the game to The Empire Strikes Back from the original Star Wars film trilogy in that it is the best of the series in terms of story, and also said that the game has the best story in a video game since Planescape: Torment.[61] 1UP.com wrote that Obsidian surpassed the original Knights of the Old Republic in terms of the writing, saying that the plot is more consistent, the dialogue is edgier and the moral choices are more significant;[10] Computer Gaming World agreed, writing, "your decision making, as you pursue a light or dark path, is more ambiguous, with more unexpected consequences".[57] Eurogamer said that compared to the original game, Knights of the Old Republic II's plot is "far more grey".[58] The review also said that planets are "better developed and paced".[58] GameZone wrote that the game is a "Must Buy" for people who like well-written characters and story.[62]
+The combat was generally well-received, with some reviewers noting that it is mostly unchanged from the original Knights of the Old Republic.[6][7][8] GameSpot compared the combat from the first Knights of the Old Republic to the second, saying that it is not well-balanced in both; however, the reviewer wrote that it helps the combat remain spontaneous.[60] GameZone said that the combat is not changed from the first Knights of the Old Republic to the second, but that this is a good thing since the combat in the original was enjoyable.[62] IGN praised the game's AI, saying that it is easy to control the main character alone without controlling the party members.[14] GameSpy's reviewer, on the other hand, said that he encountered problems with the combat AI that were not present in the original Knights of the Old Republic.[61]
+GameSpot criticized Knights of the Old Republic II's graphics, calling them "lackluster".[1][60] GameSpy's reviewer felt that the game's graphics were disappointing, calling them "a little dated" and "half-baked".[61] The reviewer further criticized the graphics for looking the same as they were in the first game of the series, saying that they could only be considered "good" during the release of that game.[61] GameZone said that the game looks exactly the same as the original Knights of the Old Republic[62] and that it does not compare to the majority of mainstream games released at the time.[7] GameSpy called the music in the game "excellent"; however, the reviewer noted that some of it is re-used from the first game of the series.[61] The GameSpy reviewer also said that while the majority of the voice-acting is good, there are "a few more examples of bad voice-acting" than in the first Knights of the Old Republic.[61] GameZone said that the "top-notch" voice acting complements the game's very well-written dialogue, and also praised the game's sound effects.[62]
+The game was criticized for its glitches; several players reported having problems with pathfinding bugs.[14] 1UP.com's reviewer condemned Knights of the Old Republic II for having the same bugs and technical issues as in the first game, saying that his party "still had a tendency to warp and skip around the map at times", and he also criticized the pathfinding in the game.[10] GameSpy said that the game's bugs are "hard to forgive", and that these issues did not occur in the first Knights of the Old Republic.[61] In a different article, GameSpy said that the game is incomplete, and attributed this to its rushed deadline.[68]
+GameSpy called Kreia the best video game character of 2005, saying that she was "easily the most intriguing, complicated, enigmatic, well-designed and nuanced character in a video game this year".[69] The game received runner-up placements in GameSpot's 2004 "Best Role-playing Game", "Best Voice Acting", "Best New Character" and "Best Game Based on a TV or Film Property" award categories across all platforms.[70] In 2010, the game was included as one of the titles in the book 1001 Video Games You Must Play Before You Die.[71]
+
+References[edit]
+Footnotes
+
+
+
+^ Aspyr ported the game to Linux and OS X, as well as serving as developers of the 2015 re-release on Steam, and the 2022 port for Nintendo Switch.
+
+
+Citations
+
+
+
+^ a b c d e f g Kasavin, Greg (December 6, 2004). "Star Wars Knights of the Old Republic II: The Sith Lords Review". GameSpot. Archived from the original on November 15, 2013. Retrieved June 13, 2015.
+
+^ a b c d e "Knights of the Old Republic II: The Sith Lords Interview". GameSpy. November 10, 2004. Archived from the original on September 11, 2015. Retrieved June 16, 2015.
+
+^ a b Torres, Ricardo (November 10, 2004). "Star Wars Knights of the Old Republic II: The Sith Lords Updated Hands-On". GameSpot. Archived from the original on May 24, 2016. Retrieved June 16, 2015.
+
+^ "Star Wars: Knights of the Old Republic II: The Sith Lords Mini-preview at 411Mania". IGN. June 21, 2004. Archived from the original on December 27, 2019. Retrieved June 16, 2015.
+
+^ Duke (February 5, 2005). "Star Wars: Knights of the Old Republic II - The Sith Lords". Game Revolution. Archived from the original on February 15, 2005. Retrieved June 21, 2015.
+
+^ a b "PC Reviews: Star Wars Knights of the Old Republic II: The Sith Lords". Computer and Video Games. March 30, 2005. Archived from the original on June 24, 2007. Retrieved June 14, 2015.
+
+^ a b c d Hopper, Steven (February 22, 2005). "Star Wars Knights Old Republic II: Sith Lord by LucasArts Entertainment". GameZone. Archived from the original on February 23, 2005. Retrieved June 13, 2015.
+
+^ a b c Vicious Sid (February 11, 2005). "PC / Review / Star Wars: Knights of the Old Republic II". GamePro. Archived from the original on February 15, 2005. Retrieved June 13, 2015.
+
+^ Goldstein, Hilary (November 4, 2004). "KotOR II: Lightsabers". IGN. Archived from the original on May 28, 2015. Retrieved June 16, 2015.
+
+^ a b c d e f g h Maragos, Nich (December 7, 2004). "Star Wars: KOTOR: The Sith Lords (XBOX): A great story trapped in lacking technology". 1UP.com. Archived from the original on June 15, 2014. Retrieved June 14, 2015.
+
+^ a b Hodgson, David; Hogwood, James (December 21, 2004). Star Wars Knights of the Old Republic II: The Sith Lords: Prima Official Game Guide. DK Games. ISBN 9780761547488.
+
+^ Young, Billy. "Star Wars Episode II: Attack of the Sith". RPGamer. Archived from the original on 2015-04-01. Retrieved June 16, 2015.
+
+^ "Star Wars: Knights of the Old Republic II - The Sith Lords". CBS Interactive. Archived from the original on January 25, 2016. Retrieved February 25, 2017.
+
+^ a b c d e Butts, Steve (February 8, 2005). "Star Wars: Knights of the Old Republic II, The Sith Lords". IGN. Archived from the original on October 26, 2012. Retrieved June 13, 2015.
+
+^ Bramwell, Tom (June 1, 2002). "Star Wars Knights of the Old Republic". Eurogamer. Archived from the original on September 20, 2015. Retrieved June 21, 2015.
+
+^ Reiner. "Long Live the Sith". Game Informer. Archived from the original on November 18, 2005. Retrieved June 16, 2015.
+
+^ a b c d e f g h i j k l m n o p q r s t u Obsidian Entertainment (December 6, 2004). Star Wars Knights of the Old Republic II: The Sith Lords. LucasArts.
+
+^ Torres, Ricardo (May 4, 2004). "Star Wars Knights of the Old Republic II: The Sith Lords First Look". GameSpot. Archived from the original on January 2, 2016. Retrieved June 16, 2015.
+
+^ Goldstein, Hilary (November 30, 2004). "KotOR 2: Meet Your Team". IGN. Archived from the original on July 17, 2015. Retrieved June 16, 2015.
+
+^ a b Thorsen, Tor (May 4, 2004). "KOTOR sequel leading LucasArts' E3 charge". GameSpot. Archived from the original on August 15, 2018. Retrieved June 16, 2015.
+
+^ Thorsen, Tor (August 5, 2004). "BioWare trademarks new game engine". GameSpot. Archived from the original on August 15, 2018. Retrieved June 16, 2015.
+
+^ a b c Purchese, Robert (July 31, 2013). "Fear is the path to the dark side". Eurogamer. Archived from the original on August 3, 2013. Retrieved June 16, 2015.
+
+^ Thorsen, Tor (August 11, 2004). "Q&A: Obsidian Entertainment's Feargus Urquhart". GameSpot. Archived from the original on November 29, 2013. Retrieved June 16, 2015.
+
+^ Parker, Chris (February 4, 2005). "In the Home Stretch". GameSpy. Archived from the original on December 25, 2005. Retrieved June 16, 2015.
+
+^ a b c "Star Wars Knights of the Old Republic II: The Sith Lords Wrap Report, Part 1". IGN. December 23, 2004. Archived from the original on September 24, 2015. Retrieved June 16, 2015.
+
+^ a b c d "Star Wars Knights of the Old Republic II: The Sith Lords Designer Diary #1". GameSpot. July 8, 2004. Archived from the original on May 18, 2016. Retrieved June 16, 2015.
+
+^ Saunders, Kevin (April 2005). "Postmortem: Jedi Mind Tricks – Choice and Consequence In Star Wars: Knights of the Old Republic II" (PDF). Game Developer. 12 (4): 30–36. Archived from the original on September 28, 2013. Retrieved June 20, 2017.{{cite journal}}:  CS1 maint: bot: original URL status unknown (link)
+
+^ Bramwell, Tom (April 26, 2004). "Knights of the Old Republic: The Sith Lords preview". Eurogamer. Archived from the original on March 4, 2016. Retrieved June 20, 2017.
+
+^ a b "Star Wars Knights of the Old Republic II: The Sith Lords Designer Diary #3". GameSpot. November 16, 2004. Archived from the original on September 30, 2015. Retrieved June 16, 2015.
+
+^ "Star Wars Knights of the Old Republic II: The Sith Lords Designer Diary #5 – Music". GameSpot. February 8, 2005. Archived from the original on December 27, 2019. Retrieved June 16, 2015.
+
+^ Interview with Mark Griskey Archived 2008-04-24 at the Wayback Machine
+
+^ Tal, Blevins (May 12, 2004). "E3 2004: Knights of the Old Republic: The Sith Lords". IGN. Archived from the original on October 6, 2014. Retrieved June 16, 2015.
+
+^ Tuttle, Will (July 28, 2004). "The First Trailer for KOTOR II - The Sith Lords". GameSpy. Archived from the original on September 11, 2015. Retrieved June 16, 2015.
+
+^ "KOTOR II Web site goes live". GameSpot. October 31, 2004. Archived from the original on December 27, 2019. Retrieved June 20, 2017.
+
+^ Schreier, Jason (December 17, 2012). "The Knights of New Vegas". Kotaku. Archived from the original on March 7, 2014. Retrieved June 16, 2015.
+
+^ "Star Wars Knights of the Old Republic II: The Sith Lords Wrap Report, Part 2". IGN. December 27, 2004. Archived from the original on December 27, 2019. Retrieved June 20, 2017.
+
+^ "Star Wars: KotOR II M4-78EP Planet Restoration Mod Released". GameBanshee. January 2, 2013. Archived from the original on May 2, 2014. Retrieved June 20, 2017.
+
+^ a b Thorsen, Tor (November 23, 2004). "Xbox KOTOR II goes gold". GameSpot. Archived from the original on September 27, 2019. Retrieved June 16, 2015.
+
+^ Thorsen, Tor (December 6, 2004). "Xbox KOTOR II slashes its way into retail". GameSpot. Archived from the original on June 29, 2017. Retrieved June 16, 2015.
+
+^ a b Reed, Kristan (January 5, 2005). "Xbox Games To Watch in 2005". Eurogamer. Archived from the original on 2019-07-08. Retrieved July 26, 2018.
+
+^ Adams, David (February 8, 2005). "The Sith Lords Invade Retail". IGN. Archived from the original on March 25, 2016. Retrieved June 16, 2015.
+
+^ Nelson, Mike (August 23, 2012). "Knights of the Old Republic II is Finally on Steam". GameSpy. Archived from the original on March 4, 2016. Retrieved June 16, 2015.
+
+^ Suszek, Mike (January 20, 2015). "GOG.com adds six Star Wars games, including KOTOR 2". Engadget. Archived from the original on March 31, 2016. Retrieved June 16, 2015.
+
+^ Dyer, Mitch (July 21, 2015). "Knights of the Old Republic 2 Coming to Mac, SteamOS With Massive Update". IGN. Archived from the original on December 27, 2019. Retrieved July 21, 2015.
+
+^ Tyrrel, Brandin (April 10, 2018). "Morrowind, KOTOR 2, Jade Empire Headline New Wave of Original Xbox Backwards Compatible Games". IGN. Archived from the original on April 11, 2018. Retrieved April 21, 2018.
+
+^ Romano, Sal (December 8, 2020). "Star Wars Knights of the Old Republic II: The Sith Lords coming to iOS, Android on December 18". Gematsu. Archived from the original on December 8, 2020. Retrieved December 8, 2020.
+
+^ Grayson, Nathan (August 24, 2012). "Get These: KOTOR 2 And Its Restored Content Mod". Rock, Paper, Shotgun. Archived from the original on August 25, 2012. Retrieved September 5, 2013.
+
+^ Wilde, Tyler (July 26, 2012). "Community heroes: modders debug and restore cut content in Knights of the Old Republic II". PC Gamer. Archived from the original on October 10, 2014. Retrieved June 16, 2015.
+
+^ Tsai, Andrew (January 3, 2013). "The Fixer: How To Restore Knights of the Old Republic II". Rock, Paper, Shotgun. Archived from the original on January 6, 2013. Retrieved June 16, 2015.
+
+^ NPD sales figures report, December 2004.
+
+^ "Top Videogame Sales – Month Ended 12/31/2004". VideoBusiness.com. Archived from the original on January 20, 2009. Retrieved June 20, 2017.
+
+^ Thorsen, Tor (March 29, 2005). "ChartSpot: February 2005". GameSpot. Archived from the original on September 5, 2015. Retrieved June 20, 2017.
+
+^ Fahey, Rob (February 16, 2005). "UK Charts: KOTOR II beats World of Warcraft to No.1". Eurogamer. Archived from the original on March 4, 2016. Retrieved June 20, 2017.
+
+^ Reed, Kristan (May 3, 2005). "2005 UK Sales Review". Eurogamer. Archived from the original on April 10, 2007.
+
+^ Butts, Steve (February 1, 2006). "Developer Profile: Obsidian". IGN. Archived from the original on October 27, 2007.
+
+^ Thorsen, Tor (Oct 21, 2008). "Star Wars: The Old Republic revealed". GameSpot. Archived from the original on September 18, 2009.
+
+^ a b Green, Jeff (February 8, 2005). "Star Wars: Knights of the Old Republic: The Sith Lords". Computer Gaming World. Archived from the original on February 18, 2005. Retrieved July 26, 2018.
+
+^ a b c Gillen, Kieron (January 14, 2005). "Star Wars Knights of the Old Republic II: The Sith Lords". Eurogamer. Archived from the original on January 26, 2009. Retrieved June 14, 2015.
+
+^ a b Clockwork Crow (December 6, 2004). "Xbox / Review / Star Wars: Knights of the Old Republic II". GamePro. Archived from the original on December 9, 2004. Retrieved June 13, 2015.
+
+^ a b c Kasavin, Greg (February 7, 2005). "Star Wars Knights of the Old Republic II: The Sith Lords Review". GameSpot. Archived from the original on October 23, 2013. Retrieved June 13, 2015.
+
+^ a b c d e f g h Rausch, Allen (February 4, 2005). "Star Wars Knights of the Old Republic II: The Sith Lords (PC)". GameSpy. Archived from the original on February 7, 2005. Retrieved June 13, 2015.
+
+^ a b c d e Zacarias, Eduardo (March 6, 2005). "Star Wars Knights Old Republic II: Sith Lord by LucasArts Entertainment". GameZone. Archived from the original on March 10, 2005. Retrieved June 13, 2015.
+
+^ a b c Goldstein, Hilary (December 3, 2004). "Star Wars Knights of the Old Republic II: The Sith Lords". IGN. Archived from the original on January 10, 2013. Retrieved June 13, 2015.
+
+^ "Star Wars: Knights of the Old Republic II - The Sith Lords for PC". GameRankings. CBS Interactive. Archived from the original on December 5, 2019. Retrieved June 10, 2018.
+
+^ "Star Wars: Knights of the Old Republic II - The Sith Lords for Xbox". GameRankings. CBS Interactive. Archived from the original on December 5, 2019. Retrieved June 10, 2018.
+
+^ a b "Star Wars: Knights of the Old Republic II - The Sith Lords for PC Reviews". Metacritic. CBS Interactive. Archived from the original on February 5, 2019. Retrieved June 13, 2015.
+
+^ a b "Star Wars: Knights of the Old Republic II: The Sith Lords for Xbox Reviews". Metacritic. CBS Interactive. Archived from the original on November 30, 2018. Retrieved June 13, 2015.
+
+^ Buecheler, Christopher (February 15, 2005). "The Resident Cynic: A Rush and A Push". GameSpy. Archived from the original on February 16, 2005. Retrieved June 15, 2015.
+
+^ "Best Character -- Kreia from KotOR II". GameSpy. 2005. Archived from the original on December 23, 2005. Retrieved June 15, 2015.
+
+^ The GameSpot Editors (January 5, 2005). "Best and Worst of 2004". GameSpot. Archived from the original on March 7, 2005. {{cite web}}: |author= has generic name (help)
+
+^ Mott, Tony (2010). 1001 Video Games You Must Play Before You Die. London: Quintessence Editions. p. 586. ISBN 9781741730760.
+
+
+External links[edit]
+Star Wars Knights of the Old Republic II: The Sith Lords at IMDb
+Star Wars Knights of the Old Republic II: The Sith Lords at MobyGames
+Star Wars: Knights of the Old Republic II: The Sith Lords on Wookieepedia, a Star Wars wiki
+Portals: Dungeons & Dragons Speculative fiction Film Video games
+vteStar Wars: Knights of the Old Republic
+Star Wars
+Video games
+Knights of the Old Republic (2003)
+Knights of the Old Republic II: The Sith Lords (2004)
+The Old Republic (2011–present)
+Rise of the Hutt Cartel (2013)
+Characters
+HK-47
+Kreia
+Comics
+Knights of the Old Republic (2006–2010)
+The Old Republic (2010–2011)
+Novels
+The Old Republic: Fatal Alliance (2010)
+The Old Republic: Revan (2011)
+The Old Republic: Annihilation (2012)
+Related
+Star Wars: Galaxy of Heroes (2015)
+The Sith Lords Restored Content Modification
+The High Republic
+The Acolyte
+
+ Category
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteObsidian EntertainmentGamesThe World of Eora
+Pillars of Eternity
+The White March
+Pillars of Eternity II: Deadfire
+Avowed
+Other games
+Star Wars: Knights of the Old Republic II
+Neverwinter Nights 2
+Mask of the Betrayer
+Storm of Zehir
+Alpha Protocol
+Fallout: New Vegas
+Dungeon Siege III
+South Park: The Stick of Truth
+Skyforge
+Tyranny
+The Outer Worlds
+Grounded
+Pentiment
+Characters
+Kreia
+Parvati Holcomb
+PeopleCurrent
+Feargus Urquhart
+Josh Sawyer
+Tim Cain
+Leonard Boyarsky
+Former
+Chris Avellone
+Brian Mitsoda
+Kevin Saunders
+Annie VanderMeer
+George Ziets
+Related
+Armored Warfare
+Black Isle Studios
+inXile Entertainment
+Troika Games
+Xbox Game Studios
+
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Knights_of_the_Old_Republic_II:_The_Sith_Lords&oldid=1248354963"

@@ -1,0 +1,607 @@
+Collectible card game
+This article is about Decipher's Star Wars card game. For the card game published by Wizards of the Coast, see Star Wars Trading Card Game.
+
+
+Star Wars: Customizable Card Game Card backs to Star Wars Customizable Card GameDesignersTom Braunlich, Rollie Tesh, Warren Holland, and Jerry DarcyPublishersDecipher, Inc.Players2Setup timeunder 1 minutePlaying timeApprox. 1 hourChanceLowSkillsDeck manipulation,deck optimization,planning, critical decisions, strategy
+Star Wars: Customizable Card Game (SW:CCG) is an out-of-print customizable card game based on the Star Wars fictional universe.[1] It was created by Decipher, Inc., which also produced the Star Trek Customizable Card Game and The Lord of the Rings Trading Card Game. The game was produced from December 1995 until December 2001.[2] Since 2002, the game has been maintained by the Star Wars CCG Players Committee, with new virtual cards being released every few months and the capability to play both in person and online.
+
+
+History[edit]
+Star Wars CCG was first released in December 1995. Over the years, Decipher added 11 full expansions to the original card base, as well as numerous smaller expansions, special purpose sets, and promotional releases. The last set, Theed Palace, was offered in the fall of 2001. The original game spanned all of the classic Star Wars trilogy (A New Hope, The Empire Strikes Back, and Return of the Jedi). During several years of the game's run, between 1995 and 1998, it was a top-selling CCG, second only to Magic: The Gathering and occasionally surpassing Magic, according to both InQuest and Scrye magazines.[citation needed]
+Lucasfilm renewed Decipher's license in 1998 to include intellectual property from The Phantom Menace, the first film in the Star Wars prequel trilogy.[3] In addition to expansion sets based on the films, Decipher planned to release sets based on the novels and computer games, and a new trading card game base on the prequel trilogy films.[3] At the end of 2001, after much negotiation, Lucasfilm chose not to renew Decipher's license to use the Star Wars intellectual property.  The license was granted to Wizards of the Coast, which used it to create their own game, the Star Wars Trading Card Game. Decipher could no longer legally create new expansions to SWCCG; many cards that were in development were never released to the public.
+In January 2002, Decipher CEO Warren Holland announced the formation of a "Players' Committee".[4] Decipher would turn over stewardship of the game to this group, originally composed of six player advocates, who would continue to organize sanctioned tournaments, as well as designing and releasing new "virtual cards" to keep the game fresh. Over two decades later, the Players' Committee still supports an active player base around the world, organizing several major tournaments each year, providing a platform for online play, and releasing new sets of virtual cards every few months.[5]
+
+Gameplay[edit]
+Dark and Light Side card fronts and backs; these two are character cards
+Each game requires one player to play the light side of the Force while the other plays the dark side. In friendly play, a player can specialize in one side or the other, but for tournaments, players need both Dark and Light decks. This two-sided aspect is rare in customizable card games (Star Wars: The Card Game and Netrunner being the other notable examples). The action of the game occurs at various "Location" cards (both interstellar and planet-bound) familiar from the Star Wars Universe. Locations can be deployed as the game progresses; furthermore, most locations come in both Dark and Light-side versions, and an on-the-table location can be "converted" (changed to the other side) at any time. Most locations affect game play in some way; all also provide "Force icons", which represent the amount of "Force" a player can activate per turn.
+Force is the game's resource and its defining trait. Each unit of "Force" is simply a card from the top of a player's deck, placed off to one side in the "Force Pile". When used to deploy something, each unit of Force is placed on the "Used Pile", which then cycles back to the bottom of the deck. Unused Force remains in the Force Pile, and can be conserved for the next turn or drawn into the player's hand. The objective of the game is to force the opponent to discard all of their Life Force (consisting of Reserve Deck, Force pile and Used pile). This is accomplished via "Force Drains" (forcing the opponent to discard cards by controlling, unopposed, a location with their Force Icons on it), battling opposing characters, and resolving certain climatic situations (for instance, freezing a character in carbonite, winning a pod race, dueling a Jedi).
+The game system also features "Destiny draws", which represent the elements of chance, uncertainty, luck, random chance and the Force. Each card has a destiny number, from 0 to 7, at the top-right corner (except locations, which count as destiny 0), and rather than using dice for generating random numbers, players "draw destiny" from the top of their deck, revealing the top card and using its destiny number as the result. This is used for a variety of purposes, from determining weapon hits to mandatory losses incurred by the opponent to resolving whether a character passes a Jedi Test. The drawn Destiny card goes to the Used Pile and is recycled into the deck. Through this system, a skillful player can legally count cards, remembering where the high-destiny cards are in the deck. Stronger (or rarer) cards generally have lower Destiny values (with some exceptions); as a result, less-experienced (or economically challenged) players are more likely to find that "The Force is with [them]".
+
+Sets[edit]
+Full expansion sets[edit]
+The following full sets were created by Decipher:
+
+Premiere (1995) - This was the first set for the Star Wars CCG and included the characters of Luke Skywalker, Han Solo, Leia Organa, C-3PO, Obi-Wan Kenobi, and Darth Vader as well as many other cards that formed the core of the game. Perhaps the most potent strategies was to pair Vader and Grand Moff Tarkin at an important location. Acting in concert, they can cancel an opponent's destiny draw (unless Vader is targeted by Uncontrollable Fury, which was released in the Cloud City expansion). All of the card art images from this set were derived from A New Hope. This set, along with A New Hope and Hoth, were sold in booster packs of 15 cards that retailed for US$3.00.[6]
+A New Hope (1996) - This 121-card set featured additional cards taken from the first Star Wars movie. Important debuts in this set included Chewbacca and R2-D2. Also of note were the introduction of the Death Star as a system card, the introduction of creatures, and a new mechanic that allowed for the destruction of entire planets.[6] It was sold in 15-card booster packs.[7]: 21 
+Hoth (November 1996) - This was the first set to include images from The Empire Strikes Back. It was also the first set to introduce the mechanic of a "persona", a version of a main character with alternate abilities (e.g., Commander Luke Skywalker vs. Luke Skywalker). Also included in this set were the immense AT-AT walkers.[8] Another new rule was the "Hoth Energy Shield Rules" which prevents the Dark Side player from deploying his cards on the first four "marker" Hoth sites, and all interior Hoth sites; unless the Main Power Generators is "blown away".[9] It was a 162-card set.[10]
+Dagobah (April 1997) - This set featured cards from the middle part of The Empire Strikes Back. Significant cards included Yoda, another new version of Luke (Son of Skywalker) and all of the bounty hunters (except Boba Fett), their ships, and weapons. This set was also the first to be sold in packs of 9 cards with an original retail price of US$2.50 per pack, where the last card in the pack would always be the rare card. This was to ensure that players and collectors could acquire more rare cards and fewer common and uncommon cards. When originally released, this set developed a bad reputation among players because of the introduction of many new strategies that focused the game on deck manipulation at the expense of the intense battling that had originally made the game so popular.[11]
+Cloud City (1997) - This set is based on the final third of The Empire Strikes Back[12] and included new versions of Han Solo and Leia and also introduced Lando Calrissian as a character card in the game. He was also unique in that he had both Light Side and Dark Side personas. It also added Boba Fett to the game (although he had been available as a preview card in the First Anthology released earlier in the year). This set also introduced "dueling" as a major strategic mechanic for the Dark Side and provided for the possibility that Luke could be turned to the Dark Side. Cloud City also attempted to correct the abusive "numbers" strategies[clarification needed] prevalent since the release of Dagobah. Due to a large print run, this set, as of 2009, is still very easy to acquire.[13] Willrow Hood, a previously unknown character who made a two-second cameo in The Empire Strikes Back acquired a short backstory in this deck.[14] There were 180 cards in the set (50 common, 50 uncommoon, and 80 rare) sold in 9-card booster packs.[15]
+Jabba's Palace (1998) - This was the first set to feature cards from Return of the Jedi and focused on the opening scenes of the film where the heroes tried to rescue Han Solo from Jabba the Hutt. Jabba himself was an important card, as was the new version of R2-D2 (Artoo), but overall this set was seen as being weak, especially from a tournament perspective, by players who complained that there were simply too many aliens that had little or no competitive use. This is, as of 2009, the cheapest and easiest set to purchase.[16] The 180-card set was sold in 9-card booster packs.[17]
+Special Edition (1998) - This was the largest set since Premiere and the first to introduce new starter decks (which included many cards that could only be found in them). This set was seen as something of an overhaul of the game since it changed some game terms and attempted to make the entire play experience more streamlined through the release of a comprehensive rulebook and glossary. The most notable addition in this set was the introduction of the "objective" mechanic. These cards allowed a player to start many more cards and provided a movie-based goal for a player's deck. Many players praised this addition, arguing that it made little-used strategies (like freezing people in carbonite) useful. Others argued that it limited creativity and led to cookie-cutter decks based around various objectives that all looked and played the same. This set introduced the widely popular "Darth Vader, Dark Lord of the Sith" persona.
+Endor (1999[18]) - This was the first of two sets to focus on the latter two-thirds of Return of the Jedi. It included a vast number of characters and vehicles that were designed to be useful in battles. Upon release, this set garnered a poor reputation because of the sheer number of ostensibly new but seemingly redundant characters and vehicles contained therein. However, its reputation improved over time, as later expansions have allowed for new decks featuring large amounts of Endor cards, and it is, as of 2009, one of the more valuable and expensive sets to purchase.
+Death Star II (2000) - This set was the second to focus on the end of Return of the Jedi and along with Endor forms a stand-alone environment, in which all of the cards from those two expansions can be played independently of the other sets. This was also the first set to feature ultra-rare cards (Luke Skywalker, Jedi Knight and Emperor Palpatine). The inclusion of these two very powerful and iconic characters, in addition to many useful supplementary cards, coupled with general praise for its elegant design, has given the set lasting appeal and led to it being, as of 2009, one of the more expensive sets to purchase. This set, and all after it, were sold in 11-card packs for a retail price of US$3.29.
+Tatooine (2001) - Tatooine was originally scheduled to be a set based on the Skywalker family; this idea, however, was abandoned when Decipher decided to allow for elements of the film Star Wars: Episode I – The Phantom Menace, the first of the prequels, to mix with the "Classic Trilogy" cards, at the request of Lucasfilm. Thus, this set includes Qui-Gon Jinn, Darth Maul, Padmé Naberrie, as well as a younger version of Obi-Wan, and was heavily focused on "pod racing". Anakin Skywalker was not included either in this set or the following ones to avoid problems with having both him and Darth Vader in the game (ultimately, no Anakin card was ever printed). This set, which contained fewer total cards than previous expansions, seems to have had a relatively large print run, and thus it is relatively easy and inexpensive to acquire.
+Coruscant (2001[19]) - Coruscant focuses on events from the middle of Star Wars: Episode I – The Phantom Menace, especially Senatorial conflict. A very limited print run along with powerful strategies has made it by far the most expensive set and hardest to acquire. There are a number of notable cards in this set, including new versions of Queen Amidala, Qui-Gon, and Darth Maul as well as the introduction of Mace Windu.
+Theed Palace (2001) - This was the last set produced for Star Wars CCG. The most popular and notable card in this set is Darth Sidious who was, at that time, not considered by Decipher to be the same person as Emperor Palpatine or Senator Palpatine in the "game universe". For gameplay reasons, these three cards remained separate personas for over 20 years, until the persona rules were overhauled in November, 2021.[20] This set is also somewhat difficult to acquire.
+Unlimited white-border editions of the sets A New Hope, Hoth, and Dagobah were released in August 1998 after their original limited edition print run had sold out.[21]
+
+World Champions[edit]
+
+
+Year[22]
+Champion
+Nationality
+Runner-up
+Nationality
+Worlds Location
+Round 1 Participants
+
+
+2024
+Joe Olson (3)
+ USA
+Emil Wallin
+ SWE
+Bochum, Germany
+53
+
+
+2023
+Hayes Hunter
+ USA
+Casey Anis
+ USA
+Morristown, New Jersey, USA
+69
+
+
+2022
+Justin Desai (3)
+ USA
+Matthew Harrison-Trainor
+ CAN
+Atlanta, Georgia, USA
+51
+
+
+2021
+Joe Olson (2)
+ USA
+Matt Scott
+ USA
+Crystal City, Virginia, USA
+60
+
+
+2020
+Joe Olson
+ USA
+Quirin Fürgut
+ GER
+Online
+97
+
+
+2019
+Bastian Winkelhaus (3)
+ GER
+Bryan Mischke
+ USA
+Bochum, Germany
+69
+
+
+2018
+Bastian Winkelhaus (2)
+ GER
+Tom Kelly
+ USA
+Morristown, New Jersey, USA
+69
+
+
+2017
+Phillip Aasen
+ USA
+Jonathan Chu
+ USA
+Bloomington, Minnesota, USA
+59
+
+
+2016
+Tom Haid
+ USA
+Reid Smith
+ USA
+Princeton, New Jersey, USA
+62
+
+
+2015
+Justin Desai (2)
+ USA
+Jonathan Chu
+ USA
+Philadelphia, Pennsylvania, USA
+61
+
+
+2014
+Emil Wallin (2)
+ SWE
+Brian Terwilliger
+ USA
+Toronto, Ontario, Canada
+31
+
+
+2013
+Justin Desai
+ USA
+Reid Smith
+ USA
+Boston, Massachusetts, USA
+60
+
+
+2012
+Emil Wallin
+ SWE
+Angelo Consoli
+ GER
+Bochum, Germany
+54
+
+
+2011
+Kevin Shannon (2)
+ USA
+Brian Herold
+ USA
+Washington, D.C., USA
+63
+
+
+2010
+Dan Kim
+ USA
+Kyle Krueger
+ USA
+Philadelphia, Pennsylvania, USA
+61
+
+
+2009
+Brian Hunter
+ USA
+Justin Desai
+ USA
+Princeton, New Jersey, USA
+53
+
+
+2008
+Kevin Shannon
+ USA
+Kyle Krueger
+ USA
+Minneapolis, Minnesota, USA
+60
+
+
+2007
+Jonathan Chu (2)
+ USA
+Justin Desai
+ USA
+Chicago, Illinois, USA
+45
+
+
+2006
+Nate Meeker
+ USA
+Brian Hunter
+ USA
+Chicago, Illinois, USA
+34
+
+
+2005
+Drew Scott
+ USA
+James Booker
+ USA
+GenCon, Indianapolis, Indiana, USA
+
+
+
+2004
+Brandon Schele
+ USA
+Reid Smith
+ USA
+GenCon, Indianapolis, Indiana, USA
+
+
+
+2003
+Jonathan Chu
+ USA
+Greg Shaw
+ USA
+DragonCon, Atlanta, Georgia, USA
+
+
+
+2002
+Angelo Consoli
+ GER
+Greg Shaw
+ USA
+DecipherCon, Virginia Beach, Virginia, USA
+
+
+
+2001
+Bastian Winkelhaus
+ GER
+Martin Akesson
+ SWE
+FreedomCon, Virginia Beach, Virginia, USA
+
+
+
+2000
+Matt Sokol
+ USA
+Yannick Lapointe
+ CAN
+DecipherCon, Kissimmee, Florida, USA
+72
+
+
+1999
+Gary Carman
+ GBR
+Steven Lewis
+ USA
+Virginia Beach,  Virginia, USA
+32
+
+
+1998
+Matt Potter
+ USA
+Michael Riboulet
+ GBR
+Virginia Beach, Virginia, USA
+56
+
+
+1997
+Philipp Jacobs
+ GER
+Michael Riboulet
+ GBR
+Norfolk, Virginia, USA
+52
+
+
+1996
+Raphael Asselin
+ CAN
+Bjørn Sørgjerd
+ NOR
+Vail, Colorado, USA
+32
+
+Reception[edit]
+In the April 1996 edition of Arcane (Issue 5), Andy Butcher gave the game a top rating of 10 out of 10 despite stating that "Star Wars is let down by two things: its rulebook and the distribution of the cards.".[23]
+In the June 1996 edition of Dragon (Issue 230), Rick Swan liked the "first-rate presentation" of the cards. But he was disappointed with gameplay, saying "if only Star Wars played as good as it looked. But alas, it is merely okay." He found the rules "a bit clunky". The game "loses steam toward the end, when the outcome becomes all but inevitable." And he felt that the starter packs of only 60 cards made for a limited game, stating "You'll need a much larger pool – I'd guess at least 100 Dark Side cards and 100 Light Siders – to make Star Wars come alive." He concluded by giving it an average rating of 3 out of 6, saying, "In today's deck-drenched market... it's just another card game, eminently playable but nothing to squander the rent money on."[24]
+In 2006, Trading Card Games For Dummies highlighted that the "Decipher Star Wars: Customizable Card Game enjoyed a huge following, spawning world tournaments, gorgeous trophies, dedicated fans and a great card game. Then Decipher's Star Wars license expires and this game, too, faded into near-obscurity. Although cards are no longer available, Star Wars still enjoys a devoted, albeit small, following. Players organize tournaments, trade, and talk about deck design, which is quite a commendation for a game that's been out of print for several years. [...] Decipher's Star Wars game plays very differently than its namesake published by Wizards of the Coast".[25]
+
+Reviews[edit]
+Backstab #7 (Cloud City)[26]
+Backstab #10 (Jabba's Palace)[27]
+References[edit]
+
+
+^ Owens, Thomas S.; Helmer, Diana Star (1996). Inside Collectible Card Games. p. 121.
+
+^ Miller, John Jackson (2003). Scrye Collectible Card Game Checklist & Price Guide (Second ed.). pp. 569–587.
+
+^ a b Varney, Allen (May 1998). "Game news & updates". The Duelist. No. 25. Wizards of the Coast. p. 82.
+
+^ "The Star Wars Players' Committee". Decipher. January 2002. Archived from the original on 2018-01-01.
+
+^ "The Force Is Strong With This 'Star Wars' Subculture". The Ringer. May 2018.
+
+^ a b Varney, Allen (May 1996). "Reports on Trading Card Games". The Duelist. No. #10. p. 9.
+
+^ Varney, Allen (February 1996). "Reports on trading card games". The Duelist. Vol. 3, no. 1. pp. 19–21.
+
+^ "Game news & updates". The Duelist. No. 13. Wizards of the Coast. October 1996. p. 74.
+
+^ "Inside the Industry". The Duelist. No. #12. September 1996. p. 74.
+
+^ "Game news & updates". The Duelist. No. 14. Wizards of the Coast. December 1996. p. 78.
+
+^ Varney, Allen (February 1997). "Inside the Industry". The Duelist. No. #15. p. 84.
+
+^ Varney, Allen (December 1997). "Game news & updates". The Duelist. No. 20. Wizards of the Coast. p. 90.
+
+^ Varney, Allen (October 1997). "Inside the Industry". The Duelist. No. #19. p. 78.
+
+^ "Tibanna Gas Miner". Star Wars Customizable Card Game Database.
+
+^ Varney, Allen (October 1997). "Game news & updates". The Duelist. No. 19. Wizards of the Coast. p. 78.
+
+^ "Game News & Updates". The Duelist. No. #21. January 1998. p. 87.
+
+^ Robinette, Jason (July 1998). "Jabba's Palace". InQuest. No. 39. Wizard Entertainment. p. 28.
+
+^ Scherman, Heath (May 1999). "Star Wars: The Phantom Menace CCGs". InQuest. No. 49. Wizard Entertainment. p. 24.
+
+^ "Best buys: Star Wars CCG: Coruscant". InQuest Gamer. No. 79. Wizard Entertainment. November 2001. p. 27.
+
+^ "SIGNIFICANT RULE CHANGES ON PERSONAS ANNOUNCED". starwarsccg.org. 6 November 2021. Retrieved 2 February 2022.
+
+^ Herndon, Cory (August 1998). "Game news & updates". The Duelist. No. 28. Wizards of the Coast. p. 70.
+
+^ "Awards and Hall of Fame". starwarsccg.org. Retrieved 17 August 2023.
+
+^ Butcher, Andy (April 1996). "Games Reviews". Arcane (5). Future Publishing: 70.
+
+^ Swan, Rick (June 1996). "Roleplaying Reviews". Dragon (230). TSR, Inc.: 112–113.
+
+^ Kaufeld, John; Smith, Jeremy (2006). "Some games are like Elvis: Dead but still popular". Trading Card Games For Dummies. John Wiley & Sons. p. 182. ISBN 9780470044070.
+
+^ "Backstab Magazine (French) Issue 07".
+
+^ "Backstab Magazine (French) Issue 10".
+
+
+Further reading[edit]
+Hildebrand, Myles S. (June 1996). "Basic training: Simple strategies and deck designs for beginners". InQuest. No. 14. Wizard Entertainment. pp. 57–60.
+Smith, Lester (April 1997). "Star Wars: Hoth". The Duelist. No. 16. Wizards of the Coast. pp. 86–88.
+Herndon, Cory (June 1997). "Cold creature comfort". The Duelist. No. 18. Wizards of the Coast. pp. 93–94.
+Herndon, Cory (October 1997). "Reborn on the bayou". The Duelist. No. 19. Wizards of the Coast. pp. 84–85.
+Herndon, Cory (March 1998). "Balance and confrontation in Cloud City". The Duelist. No. 23. Wizards of the Coast. pp. 70–72.
+Herndon, Cory (June 1998). "Atten-Hutt!". The Duelist. No. 26. Wizards of the Coast. pp. 76–78.
+Herndon, Cory (August 1998). "Decipher plays the palace". The Duelist. No. 28. Wizards of the Coast. pp. 74–77.
+Strategy in Scrye #52
+Strategy in Scrye #58
+Preview in Scrye #68
+Article in The Duelist #9
+External links[edit]
+Player's Committee / Official Website
+Star Wars Customizable Card Game  on Wookieepedia, a Star Wars wiki
+vteStar WarsFilmsSkywalker SagaOriginal trilogy
+Star Wars (1977)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Prequel trilogy
+The Phantom Menace (1999)
+Attack of the Clones (2002)
+Revenge of the Sith (2005)
+Sequel trilogy
+The Force Awakens (2015)
+The Last Jedi (2017)
+The Rise of Skywalker (2019)
+Animated
+The Clone Wars (2008)
+Other
+Rogue One (2016)
+Solo (2018)
+The Mandalorian & Grogu (2026)
+Television
+Holiday Special (1978)
+The Ewok Adventure (1984)
+Ewoks: The Battle for Endor (1985)
+Television seriesAnimated
+Droids (1985)
+Ewoks (1985)
+Clone Wars (2003)
+The Clone Wars (2008)
+episodes
+Detours (unaired)
+Rebels (2014)
+episodes
+Forces of Destiny (2017)
+Resistance (2018)
+The Bad Batch (2021)
+Visions (2021)
+Tales (2022)
+Young Jedi Adventures (2023)
+episodes
+Live-action
+The Mandalorian (2019)
+season 1
+2
+3
+The Book of Boba Fett (2021)
+Obi-Wan Kenobi (2022)
+Andor (2022)
+Ahsoka (2023)
+The Acolyte (2024)
+Skeleton Crew (2024)
+Characters
+Rebels
+The Mandalorian
+The Book of Boba Fett
+Legends
+Knights of the Old Republic
+Music and audioAudio dramas
+The Story of Star Wars
+Audio novels
+Radio dramatizations of the films
+Compositions
+"Main Title"
+"The Imperial March"
+"Ewok Celebration"
+"Duel of the Fates"
+"Star Wars Theme/Cantina Band"
+Soundtracks
+Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Ewoks
+The Phantom Menace
+Attack of the Clones
+Revenge of the Sith
+The Clone Wars
+The Force Awakens
+Rogue One
+The Last Jedi
+Solo
+The Rise of Skywalker
+Obi-Wan Kenobi
+Andor
+Other mediaAttractions
+A Galactic Spectacular
+Jedi Training: Trials of the Temple
+Star Tours
+The Adventures Continue
+Path of Jedi
+Galaxy's Edge
+Millennium Falcon – Smugglers Run
+Rise of the Resistance
+Galactic Starcruiser
+Hyperspace Mountain
+Launch Bay
+Star Wars Weekends
+Where Science Meets Imagination
+Star Wars Celebration
+In Concert
+Hyperspace Lounge
+Documentaries
+The Making of Star Wars
+SP FX: The Empire Strikes Back
+Classic Creatures: Return of the Jedi
+From Star Wars to Jedi: The Making of a Saga
+Empire of Dreams: The Story of the Star Wars Trilogy
+Science of Star Wars
+The Legacy Revealed
+Star Wars Tech
+Lego
+Droid Tales
+The Resistance Rises
+The Freemaker Adventures
+Rebuild the Galaxy
+Merchandise
+Action figures
+Kenner
+list
+Hasbro
+Vintage Collection
+Transformers
+Pez
+Force Trainer
+Shepperton Design Studios
+Trading cards
+Vinylmation
+Other
+Video games
+list
+Books
+reference books
+Star Wars Insider
+Comics
+list
+manga
+Legends
+characters
+Thrawn trilogy
+Shadows of the Empire
+Galaxies
+Knights of the Old Republic
+The Force Unleashed
+The Old Republic
+The High Republic
+Production
+George Lucas
+Lucasfilm
+Cast
+film
+television series
+Changes in film re-releases
+Han shot first
+Filming locations
+Opening crawl
+Art
+Sources and analogues
+comparison to Star Trek
+Accolades
+The Force Awakens
+Special effects of The Empire Strikes Back
+Duel of the Fates
+Light & Magic
+Cultural impact
+Star Wars fandom
+501st Legion
+Rebel Legion
+Religion
+Chewbacchus
+Jediism
+Jedi census phenomenon
+Star Wars Day
+Star Wars and Other Galactic Funk
+Fan websites
+Wookieepedia
+TheForce.Net
+Spaceballs
+Force for Change
+Chewbacca defense
+Yoda conditions
+Death Star (business)
+Strategic Defense Initiative
+List of organisms named after the Star Wars series
+Robot Chicken: Star Wars
+The Family Guy Trilogy
+"The Saga Begins"
+Space Janitors
+The Simpsons Disney+ shorts
+The Force Awakens from Its Nap
+Rogue Not Quite One
+May the 12th Be with You
+
+
+ Category
+
+vteDecipher, Inc.Collectible card games
+Austin Powers
+Beyblade Trading Card Game
+Boy Crazy
+Fight Klub
+.hack//Enemy
+Jedi Knights
+The Lord of the Rings
+Star Trek
+Star Wars
+Tribbles
+WARS
+Young Jedi
+Other games
+CODA System
+How to Host a Murder
+The Lord of the Rings Roleplaying Game
+Star Trek Roleplaying Game
+Star Trek: The Next Generation Interactive VCR Board Game
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Customizable_Card_Game&oldid=1249540057"

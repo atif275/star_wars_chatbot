@@ -1,0 +1,99 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+|name    = Star Wars Trilogy
+|title   = ''[[Star Wars]]'' [[Star Wars original trilogy|original trilogy]]
+|state   = {{{state|autocollapse}}}
+|bodyclass = hlist
+
+| group1 = Films
+| list1  = {{navbox|subgroup
+      | group1 = Theatrical
+      | list1  =
+* ''[[Star Wars (film)|Star Wars]]'' (1977)
+* ''[[The Empire Strikes Back]]'' (1980)
+* ''[[Return of the Jedi]]'' (1983)
+      | group2 = Television
+      | list2  =
+* ''[[Star Wars Holiday Special|Holiday Special]]'' (1978)
+* ''[[Caravan of Courage: An Ewok Adventure|Caravan of Courage]]'' (1984)
+* ''[[Ewoks: The Battle for Endor|The Battle for Endor]]'' (1985)
+}}
+
+| group2 = [[List of Star Wars characters|Characters]]
+| list2 =
+* [[Admiral Ackbar]]
+* [[Admiral Piett]]
+* [[Bib Fortuna]]
+* [[Boba Fett]]
+* [[C-3PO]]
+* [[Chewbacca]]
+* [[Darth Vader]]
+* [[R2-D2]]
+* [[Grand Moff Tarkin]]
+* [[Greedo]]
+* [[Han Solo]]
+* [[Jabba the Hutt]]
+* [[Lando Calrissian]]
+* [[Princess Leia|Princess Leia Organa]]
+* [[Luke Skywalker]]
+* [[Mon Mothma]]
+* [[Obi-Wan Kenobi]]
+* [[Palpatine|Emperor Palpatine]]
+* [[Wedge Antilles]]
+* [[Yoda]]
+
+| group3 = Novelizations
+| list3 =
+* ''[[Star Wars: From the Adventures of Luke Skywalker]]''
+* ''[[The Empire Strikes Back (novel)|The Empire Strikes Back]]''
+* ''[[Return of the Jedi (novel)|Return of the Jedi]]''
+{{navbox|subgroup
+| group1 = Related novels
+| list1 =
+* ''[[Splinter of the Mind's Eye]]''
+}}
+| group4 = Soundtracks
+| list4 =
+* ''[[Star Wars (soundtrack)|Star Wars]]''
+** "[[Star Wars (Main Title)|Main Title]]"
+* ''[[The Empire Strikes Back (soundtrack)|The Empire Strikes Back]]''
+** "[[The Imperial March]]"
+* ''[[Return of the Jedi (soundtrack)|Return of the Jedi]]''
+** "[[Ewok Celebration]]"
+
+| group5 = [[List of Star Wars video games|Video games]]
+| list5 = {{navbox|subgroup
+| group1 = ''Episode IV''
+| list1 =
+* ''[[Star Wars (1983 video game)|Star Wars]]'' (1983)
+* ''[[Star Wars (1987 video game)|Star Wars]]'' (1987)
+* ''[[Star Wars (1991 video game)|Star Wars]]'' (1991)
+* ''[[Super Star Wars]]'' (1992)
+| group2 = ''Episode V''
+| list2 =
+*''[[Star Wars: The Empire Strikes Back (1982 video game)|The Empire Strikes Back]]'' (1982)
+*''[[Star Wars: The Empire Strikes Back (1985 video game)|The Empire Strikes Back]]'' (1985)
+*''[[Star Wars: The Empire Strikes Back (1992 video game)|The Empire Strikes Back]]'' (1992)
+*''[[Super Star Wars: The Empire Strikes Back]]'' (1993)
+| group3 = ''Episode VI''
+| list3 =
+*''[[Return of the Jedi: Death Star Battle]]'' (1983)
+*''[[Star Wars: Return of the Jedi: Ewok Adventure|Return of the Jedi: Ewok Adventure]]'' (cancelled)
+*''[[Star Wars: Return of the Jedi (1984 video game)|Return of the Jedi]]'' (1984)
+*''[[Super Star Wars: Return of the Jedi]]'' (1994)
+
+|group4 = Other 
+|list4 =
+* ''[[Star Wars: Jedi Arena|Jedi Arena]]'' (1983)
+* ''[[Star Wars Arcade]]'' (1993)
+* ''[[Star Wars: Yoda Stories|Yoda Stories]]'' (1997)
+* ''[[Star Wars Trilogy Arcade]]'' (1998)
+* ''[[Star Wars: Flight of the Falcon|Flight of the Falcon]]'' (2003)
+* ''[[Star Wars Trilogy: Apprentice of the Force]]'' (2004)
+* ''[[Lego Star Wars II: The Original Trilogy]]'' (2006)
+}}
+
+}}<noinclude>
+{{italic title|string=Star Wars}}
+{{collapsible option}}
+[[Category:Star Wars navigational boxes|Original trilogy]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars Trilogy.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_Trilogy"

@@ -1,0 +1,275 @@
+1982 video gameStar Wars: The Empire Strikes BackAtari 2600 cover artDeveloper(s)Parker BrothersPublisher(s)Parker BrothersProgrammer(s)Rex Bradford[1]Platform(s)Atari 2600, IntellivisionRelease1982: 26001983: IntellivisionGenre(s)Scrolling shooterMode(s)One or two players
+Star Wars: The Empire Strikes Back is a scrolling shooter video game programmed by Rex Bradford for the Atari 2600 and published by Parker Brothers in 1982. It was the first licensed Star Wars video game.[2] An Intellivision version was released in 1983.
+
+
+Gameplay[edit]
+Intellivision screenshot
+The player must control Luke Skywalker in a snowspeeder to battle against Imperial AT-AT walkers on the planet Hoth. The objective is to hold off the walkers as long as possible before they blow up the power generator at the Rebels' Echo Base. The difficulty levels included several variables, including the initial speed of the walkers, whether or not the walkers were solid, and whether or not the walkers included a "smart bomb".
+The player can destroy a walker by shooting it repeatedly in the head or torso; shots to the legs are ineffective. As the walker is damaged, it changes colors - transitioning from black (undamaged) through various shades of gray, red, and orange to yellow (critically damaged). The player can also destroy the walkers by shooting a small flashing spot that randomly appears during gameplay. On the Intellivision, the walkers require thirty hits to take down, compared to forty-eight hits on the Atari.
+The walkers shoot back at the player, whose speeder also changes colors as it receives damage. The player can land a damaged speeder to repair it. On some game levels, the walkers are solid, meaning that the player can crash into them, damaging them and destroying the player. Other levels include a smart bomb which periodically launches from the flashing port on a walker and follows the player for a time. If the player is hit by the smart bomb his speeder is destroyed. If the player survives for 2 minutes the speeder is granted the power of the Force for 20 seconds. When this happens, the speeder flashes colorfully and becomes invulnerable for a short time.
+The game ends when the player's fifth speeder is destroyed or when the lead walker reaches Echo Base, destroying it. As the game progresses, the walkers move more rapidly, increasing the difficulty level.
+
+Reception[edit]
+The game was a commercial success, becoming one of the year's two best-selling video games of 1982 for Parker Brothers, along with Frogger. In 1982, it was reported that both games had sold a combined 3 million cartridges.[3]
+Star Wars: The Empire Strikes Back received mixed reviews. It was reviewed in Video magazine shortly after its release. Reviewers praised the game's "zingy graphics" and noted that "the audio-visual effects are absolutely first-rate". Overall they characterized it as "an entertaining fast-paced contest that belongs in the cartridge libraries of most (Atari)VCS owners".[4] That same month, rival publication Video Review magazine ran a review of the game written by science fiction author Harlan Ellison. Ellison blasted the game as a "shamelessly exploitative little toy", "the latest icon of the Imbecile Industry", and a "time-wasting enterprise" with "the potential to emerge as the most virulent electronic botulism of all". According to Ellison, the game has "extremely simple-minded parameters" and it "bore[d] [his] ass off"; however, the brunt of Ellison's criticism came from his dissatisfaction with the game's ending. Because the game's two end-conditions are both failure conditions (either all of the player's units are destroyed or the lead enemy reaches the player's base), Ellison suggested that the game cannot be won and is thus "an analogue for the Myth of Sisyphus" providing "one dreadful life-lesson in those of a youthful intelligence who play it. ... You can only waste your life struggling and struggling".[5]
+Ed Driscoll reviewed The Empire Strikes Back in The Space Gamer No. 55.[6] Driscoll commented that "I'd have to say that the good points outweigh the bad, and it is fun to play.  I'd say that this is an excellent start for a company new to the VCS scene.  May the Force be with you!"[6] Computer and Video Games reviewed the game in 1989, giving it a 46% score.[7]
+
+Reviews[edit]
+Jeux & Stratégie #19[8]
+References[edit]
+
+
+^ Montfort, Nick; Bogost, Ian (2009). Racing the Beam. MIT Press. p. 166. ISBN 978-0-262-01257-7.
+
+^ Bogost, Ian; Montfort, Nick (2009). Racing the Beam: The Atari Video Computer System. The MIT Press. ISBN 978-0-262-01257-7.
+
+^ Rosenberg, Ron (December 11, 1982). "Competitors Claim Role in Warner Setback". The Boston Globe. p. 1. Archived from the original on 2012-11-07. Retrieved 6 March 2012.
+
+^ Kunkel, Bill; Katz, Arnie (September 1982). "Arcade Alley: Star Wars and Space Caverns". Video. Vol. 6, no. 6. Reese Communications. pp. 30 and 106. ISSN 0147-8907.
+
+^ Ellison, Harlan (September 1982). "Rolling That Ole Debbil Stone". Video Review. Vol. 3, no. 6. IPC Business Press. ISSN 0261-3263. (reprinted in The Comics Journal. No.85. Pg.108. October 1983. ISSN 0194-7869; later reprints in Ellison collections Sleepless Nights in the Procrustean Bed (1984) and An Edge in My Voice (1985)).
+
+^ a b Driscoll, Ed (September 1982). "Capsule Reviews". The Space Gamer (55). Steve Jackson Games: 41–42.
+
+^ "Complete Games Guide" (PDF). Computer and Video Games (Complete Guide to Consoles): 46–77. 16 October 1989.
+
+^ "Jeux & stratégie 19". February 1983.
+
+
+External links[edit]
+Star Wars: The Empire Strikes Back at Atari Mania
+The Empire Strikes Back at AtariAge
+The Empire Strikes Back at Intellivision Lives
+Gametrailers' Star Wars Retrospective Episode I
+Behind The Scenes of Star Wars: The Empire Strikes Back on gamestm
+The Atari 2600 version of Star Wars: The Empire Strikes Back can be played for free in the browser at the Internet Archive
+Atari 2600 Manual: Star Wars - The Empire Strikes Back
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar Wars original trilogyFilmsTheatrical
+Star Wars (1977)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Television
+Holiday Special (1978)
+Caravan of Courage (1984)
+The Battle for Endor (1985)
+Characters
+Admiral Ackbar
+Admiral Piett
+Bib Fortuna
+Boba Fett
+C-3PO
+Chewbacca
+Darth Vader
+R2-D2
+Grand Moff Tarkin
+Greedo
+Han Solo
+Jabba the Hutt
+Lando Calrissian
+Princess Leia Organa
+Luke Skywalker
+Mon Mothma
+Obi-Wan Kenobi
+Emperor Palpatine
+Wedge Antilles
+Yoda
+Novelizations
+Star Wars: From the Adventures of Luke Skywalker
+The Empire Strikes Back
+Return of the Jedi
+Related novels
+Splinter of the Mind's Eye
+
+Soundtracks
+Star Wars
+"Main Title"
+The Empire Strikes Back
+"The Imperial March"
+Return of the Jedi
+"Ewok Celebration"
+Video gamesEpisode IV
+Star Wars (1983)
+Star Wars (1987)
+Star Wars (1991)
+Super Star Wars (1992)
+Episode V
+The Empire Strikes Back (1982)
+The Empire Strikes Back (1985)
+The Empire Strikes Back (1992)
+Super Star Wars: The Empire Strikes Back (1993)
+Episode VI
+Return of the Jedi: Death Star Battle (1983)
+Return of the Jedi: Ewok Adventure (cancelled)
+Return of the Jedi (1984)
+Super Star Wars: Return of the Jedi (1994)
+Other
+Jedi Arena (1983)
+Star Wars Arcade (1993)
+Yoda Stories (1997)
+Star Wars Trilogy Arcade (1998)
+Flight of the Falcon (2003)
+Star Wars Trilogy: Apprentice of the Force (2004)
+Lego Star Wars II: The Original Trilogy (2006)
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_The_Empire_Strikes_Back_(1982_video_game)&oldid=1254585733"

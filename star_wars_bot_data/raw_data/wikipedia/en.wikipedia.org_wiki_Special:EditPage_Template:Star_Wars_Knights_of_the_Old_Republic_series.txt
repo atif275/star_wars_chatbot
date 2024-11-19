@@ -1,0 +1,48 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+| name      = Star Wars Knights of the Old Republic series
+| title     = ''[[Star Wars: Knights of the Old Republic]]''
+| state     = {{{state|autocollapse}}}
+| bodyclass = hlist
+| listclass = hlist
+| above     =
+*'''''[[Star Wars]]'''''
+
+| group1    = Video games
+| list1     =
+* ''[[Star Wars: Knights of the Old Republic (video game)|Knights of the Old Republic]]'' (2003)
+* ''[[Star Wars Knights of the Old Republic II: The Sith Lords|Knights of the Old Republic II: The Sith Lords]]'' (2004)
+* ''[[Star Wars: The Old Republic|The Old Republic]]'' (2011–present)
+** ''[[Star Wars: The Old Republic – Rise of the Hutt Cartel|Rise of the Hutt Cartel]]'' (2013)
+
+| group2    = [[Characters of the Star Wars: Knights of the Old Republic series|Characters]] <!-- Only characters that originate in this series belong here. -->
+| list2     =
+* [[HK-47]]
+* [[Kreia]]
+
+| group3    = Comics
+| list3     =
+* ''[[Star Wars: Knights of the Old Republic (comics)|Knights of the Old Republic]]'' (2006–2010)
+* ''[[Star Wars: The Old Republic (comics)|The Old Republic]]'' (2010–2011)
+
+| group4    = Novels
+| list4     =
+* ''[[Star Wars: The Old Republic: Fatal Alliance|The Old Republic: Fatal Alliance]]'' (2010)
+* ''[[Star Wars: The Old Republic: Revan|The Old Republic: Revan]]'' (2011)
+* ''[[Star Wars: The Old Republic: Annihilation|The Old Republic: Annihilation]]'' (2012)
+
+| group5    = Related
+| list5     =
+* ''[[Star Wars: Galaxy of Heroes]]'' (2015)
+* [[The Sith Lords Restored Content Modification]]
+* ''[[Star Wars: The High Republic|The High Republic]]''
+** ''[[The Acolyte (TV series)|The Acolyte]]''
+
+| belowclass = hlist
+| below      =
+* {{Icon|Category}} [[:Category:Star Wars: Knights of the Old Republic|Category]]
+
+}}<noinclude>{{collapsible option}}{{italic title|string=Star Wars Knights of the Old Republic}}
+[[Category:Star Wars navigational boxes|Knights of the Old Republic]]
+[[Category:Star Wars literature navigational boxes]]
+[[Category:Star Wars video game navigational boxes]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars Knights of the Old Republic series.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_Knights_of_the_Old_Republic_series"

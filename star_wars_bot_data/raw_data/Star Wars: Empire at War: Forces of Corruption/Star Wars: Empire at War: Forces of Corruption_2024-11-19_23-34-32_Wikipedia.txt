@@ -1,0 +1,299 @@
+2006 video gameStar Wars: Empire at War:Forces of CorruptionOriginal CD-ROM box artDeveloper(s)PetroglyphPublisher(s)LucasArtsDirector(s)Joseph BosticProducer(s)Michael Duane FettermanDesigner(s)Christopher M. RubyorProgrammer(s)André ArsenaultArtist(s)Gary CoxWriter(s)Patrick PannulloComposer(s)Frank KlepackiSeriesStar WarsEngineAlamoPlatform(s)Microsoft WindowsReleaseNA: October 24, 2006AU: October 25, 2006EU: October 27, 2006Genre(s)Real-time strategyMode(s)Single-player, Multiplayer
+Star Wars: Empire at War: Forces of Corruption is an expansion pack for the computer game Star Wars: Empire at War released in October 2006. It adds the "Zann Consortium" as a third faction in addition to a number of new features.
+
+
+Gameplay[edit]
+For further information see Star Wars: Empire at War Gameplay
+
+A screenshot of the Galactic map during gameplay (playing as the Zann Consortium) showing multiple planets under an effect of corruption
+Star Wars: Empire at War: Forces of Corruption adds the organized crime syndicate the Zann Consortium as a third faction. Pirates had previously been present in the game, but as a type of moderately-armed "speed bump" to progression in the war between Empire and Rebellion. The Zann Consortium is a new faction, neither good or evil, but willing to go to any lengths for a profit.
+The Consortium has a full-fledged campaign that is set in the background of the original film trilogy. Its specialty is "corruption": it can conquer planets traditionally, but also gain bonuses from enemy-controlled worlds by having its infiltrators conduct any of several kinds of missions such as bribery, sabotage or piracy. Several mission types cause a small battle. It also has a mish-mash set of original units: A ring of raiders, renegades and ruffians eventually expands to eclectic exotic equipment as the Consortium appropriates everything it can lay its hands on. Crowd-pleasers include Rancor riders, surviving Droidekas and, if a "slavery" mission is performed on the forest moon of Endor, suicide bomber Ewoks.
+The Rebel Alliance and the Empire receive new units and changes to existing ones. Corruption also introduces the ability to position structures and units on a planet's surface, pre-select starting units during space or ground battles, mobile build pads and transport ships for ground battles, the ability to repair space station hardpoints, and orbital bombardment from capital ships.[1]
+The Galactic conquest mode includes new planets, with the added feature of non-conquest goals.[1] The skirmish mode includes maps for the new planets alongside the previous maps, with the optional feature of having a third player on the map.[1] Corruption includes 12 new planets: Dathomir, Mandalore, Hypori, Myrkr, Felucia, Honoghr, Kamino, Mustafar, Muunilinst, Saleucami, The Maw, and Utapau.[2] Alderaan is now an asteroid field and Bespin has a new ground landscape. Some planets now have infantry- and light vehicle-only terrain, and damaging terrain. New vehicles are also available, most drawn from the books and comics taking place after or between the original saga. These include three phases of the Empire's Dark Trooper, Lancet Aerial Artillery, the TIE Defender, and the Super Star Destroyer Executor. Many of the new units and planets included in the game are incorporated from the Star Wars expanded universe.
+
+Plot[edit]
+The campaign story begins just prior to the Battle of Yavin; as the game progresses, events from the Star Wars films occur, such as the Battle of Endor. The tutorial mission sets up the main campaign plot, showing Tyber Zann's imprisonment for stealing a Sith artifact from Jabba the Hutt. The actual campaign story begins with Tyber Zann, the leader of the Zann Consortium, being rescued from imprisonment on Kessel with help from Urai Fen, his loyal friend and lieutenant of the mercenary army he built over the years; Fen himself arrived on Kessel with the help of Han Solo and Chewbacca. The four of them then escape aboard the Millennium Falcon.
+While re-establishing his headquarters, Tyber goes to Yavin IV after the Death Star destruction, where he learns of the Emperor's hidden treasury vaults and designs for a new Super Star Destroyer. After renewed conflict with Jabba the Hutt, Tyber sends Urai to capture Jabba's communications outpost on Saleucami and then goes to the factory world of Hypori, where he takes control of Jabba's Droideka factory, bribes the bounty hunter Bossk, and negotiates a truce with Jabba (both sides cease attacks, plus Jabba withdraws his bounty on Tyber and surrenders the planets Saleucami and Hypori). To unlock the secrets of the artifact, Tyber and Urai Fen go to Dathomir to find a dark-side Force user. They eventually free the witch Silri along with the other Nightsisters (both of whom are adept at the dark side of the Force). After killing the imperial governor, Tyber, Urai and Silri escape the planet and return to the Consortium's stronghold on Ryloth. Prince Xizor, the head of Black Sun crime syndicate, agrees to arrange a meeting between Tyber and an Imperial contact to sell the artifact. In return, Tyber is to steal some valuable Tibanna gas from the planet Bespin; with help from the bounty hunter IG-88, Tyber implicates the Black Sun, and watches Darth Vader finish them off.
+Later, Grand Admiral Thrawn and Tyber (in his new flagship, the Merciless) clash in space above Imperial planet Carida. During the battle, Bossk steals the artifact and heads towards Thrawn's ship, the Star Destroyer Admonitor. Thrawn retreats shortly after, however Tyber planted a tracking device on the artifact earlier, allowing him to track it to Coruscant where he, Urai, and Silri raid the Emperor's personal data center, retrieving the Sith artifact and obtaining passcodes for the Emperor's flagship, the under-construction Eclipse-class Super Star Destroyer.
+After the destruction of the Death Star II, Tyber and his forces assault the Eclipse over Kuat; he is joined by the Rebel Alliance fleet who want to destroy the Eclipse, but he boards it and uses it to repel both Imperial and Rebel forces. Despite a malfunction with the Eclipse’s super-laser and the arrival of the Imperial Super Star Destroyer Annihilator, Consortium forces repel all opposition and eventually defeat both enemy fleets; he then uses the Eclipse’s computer to track the Emperor's vaults, before abandoning the ship. Meanwhile, Silri uses the Sith artifact to locate an ancient Sith army frozen in carbonite; the story ends with Silri piloting a Consortium shuttle to an unknown world, and uncovering the Sith army. The army itself seems to be from Revan’s infinite army in Star Wars: Knights of the Old Republic, making it over 4,000 years old.
+
+Development and marketing[edit]
+Forces of Corruption uses Alamo, the same game engine as the original Star Wars: Empire at War. Higher resolution textures for better graphics are included in the expansion, and larger maps (30% - 40% bigger) have been included.[3]
+Following the announcement of the game, Star Wars: Empire at War: Forces of Corruption was shown at LucasArts' booth during E3 2006. A single player demo was made available, which featured a single tutorial-mission; the player had to corrupt the planet of Mandalore, establish a black market on Nal Hutta, and take over the planet of Kamino.[4] The game was later released on October 24, 2006 in the United States.
+
+Post-release[edit]
+Following the release of Forces of Corruption, LucasArts and Petroglyph released the first patch for the game, which included many minor fixes.[5]
+Following the acquisition of Lucasfilm by The Walt Disney Company in 2012, most of the licensed Star Wars Expanded Universe material produced between 1977 and 2014 was rebranded as Star Wars Legends and declared non-canon to the franchise. The Legends works comprise a separate narrative universe.[a]
+On May 31, 2014, online functionality, including network multiplayer and wireless chat, was discontinued after Glu Mobile's purchase of GameSpy and the subsequent shutdown of all game servers.[10] In 2017, multiplayer was re-enabled on the Steam version with Workshop support added.[11]
+Petroglyph has continued to support Star Wars: Empire at War for several years after its release.[11][12] In 2017, Petroglyph released an update that added support for windowed mode and removed its dependency on GameSpy for multiplayer, among other changes.[13][12] A 2021 update prevented the planet Coruscant from crashing the game, while a 2022 update added several multiplayer maps.[12] In November 2023, Petroglyph issued a patch that converted both Empire at War and Forces of Corruption to 64-bit applications, which it said was done to "solve many out-of-memory bugs and crashes that players were experiencing", as well as several bug fixes.[11][12][14]
+An active modding community exists for the game.[15][16] One such mod, "Thrawn's Revenge", allows the player to play as Grand Admiral Thrawn to fight the New Republic.[17][18]
+
+Reception[edit]
+This section needs expansion. You can help by adding to it.  (September 2008)
+ReceptionAggregate scoresAggregatorScoreGameRankings77%[19]Metacritic75/100[20]Review scoresPublicationScoreEurogamer7/10[21]Game Informer7.5/10[22]GamePro[23]GameSpot8.1/10[24]GameSpy[25]GameZone8.3/10[26]IGN8.5/10[27]PALGN8/10[28]PC Gamer (US)68%[29]X-Play[30]
+Forces of Corruption was met with positive reception, as GameRankings gave it a score of 77%,[19] while Metacritic gave it 75 out of 100.[20]
+The Australian video game talk show Good Game's two reviewers gave the game a 6/10 and 7/10.[31]
+
+
+Notes[edit]
+
+
+^ Attributed to multiple references: [6][7][8][9]
+
+
+References[edit]
+
+
+^ a b c Info taken from game
+
+^ List of new planets from game manual
+
+^ All information taken from the Forces of Corruption trailer and starwars.com
+
+^ "WorthPlaying :: Star Wars Empire at War: Forces of Corruption - Demo". Archived from the original on 2016-03-03. Retrieved 2006-10-06.
+
+^ Forces of Corruption 1.1 download[permanent dead link‍]
+
+^ McMilian, Graeme (April 25, 2014). "Lucasfilm Unveils New Plans for Star Wars Expanded Universe". The Hollywood Reporter. Archived from the original on April 29, 2016. Retrieved May 26, 2016.
+
+^ "The Legendary Star Wars Expanded Universe Turns a New Page". StarWars.com. April 25, 2014. Archived from the original on September 10, 2016. Retrieved May 26, 2016.
+
+^ "Disney and Random House announce relaunch of Star Wars Adult Fiction line". StarWars.com. April 25, 2014. Archived from the original on May 14, 2016. Retrieved May 26, 2016.
+
+^ Dinsdale, Ryan (2023-05-04). "The Star Wars Canon: The Definitive Guide". IGN. Archived from the original on May 3, 2024. Retrieved 2024-05-31.
+
+^ Farokhmanesh, Megan (May 6, 2014). "Star Wars Battlefront 2, Empire at War going offline due to GameSpy shutdown". Polygon. Vox Media. Archived from the original on May 11, 2014. Retrieved May 16, 2014.
+
+^ a b c Yin-Poole, Wesley (2023-11-21). "RTS Star Wars: Empire at War Still Getting Updates 17 Years After Launch". IGN. Archived from the original on 2023-12-04. Retrieved 2024-07-03.
+
+^ a b c d Lane, Rick (2023-11-23). "17 years after its release, the best Star Wars strategy game gets converted to 64-bit". PC Gamer. Archived from the original on 2023-12-12. Retrieved 2024-07-03.
+
+^ "Patch Details and Message From Petroglyph :: STAR WARS™ Empire at War: Gold Pack". Steam Community. Retrieved 2024-07-03.
+
+^ Smith, Graham (2023-11-21). "17 years after release, Star Wars: Empire At War just got patched to support 64-bit". Rock, Paper, Shotgun. Archived from the original on 2024-05-21. Retrieved 2024-07-03.
+
+^ Robinson, Joe (2021-04-24). "The best Star Wars: Empire at War mods". PCGamesN. Archived from the original on 2023-11-21. Retrieved 2024-07-04.
+
+^ Lane, Rick (2023-11-23). "17 years after its release, the best Star Wars strategy game gets converted to 64-bit". PC Gamer. Archived from the original on 2023-12-12. Retrieved 2024-07-03.
+
+^ "Home". Thrawn's Revenge. Archived from the original on 2024-06-30. Retrieved 2024-07-04.
+
+^ McMullen, Chris (2023-10-12). "Star Wars: Empire at War Mod Is Its Own Ahsoka Sequel". The Escapist. Archived from the original on 2024-06-30. Retrieved 2024-07-03.
+
+^ a b "Star Wars: Empire at War: Forces of Corruption for PC". GameRankings. CBS Interactive. Archived from the original on July 20, 2014. Retrieved August 30, 2014.
+
+^ a b "Star Wars: Empire at War: Forces of Corruption for PC Reviews". Metacritic. CBS Interactive. Archived from the original on June 30, 2024. Retrieved August 30, 2014.
+
+^ Rossignol, Jim (December 7, 2006). "Star Wars Empire At War: Forces Of Corruption". Eurogamer. Archived from the original on September 20, 2015. Retrieved August 30, 2014.
+
+^ Miller, Matt (December 2006). "Star Wars: Empire at War: Forces of Corruption". Game Informer. No. 164. Archived from the original on April 17, 2009. Retrieved August 30, 2014.
+
+^ The Watcher (November 1, 2006). "Review: Star Wars: Empire at War - Forces of Corruption". GamePro. Archived from the original on May 15, 2007. Retrieved August 30, 2014.
+
+^ Ocampo, Jason (October 25, 2006). "Star Wars: Empire at War: Forces of Corruption Review". GameSpot. Archived from the original on December 18, 2013. Retrieved August 30, 2014.
+
+^ Rausch, Allen "Delsyn" (October 31, 2006). "GameSpy: Star Wars: Empire at War -- forces of Corruption". GameSpy. Archived from the original on January 22, 2014. Retrieved August 30, 2014.
+
+^ Knutson, Michael (November 1, 2006). "Star Wars Empire at War: Forces of Corruption - PC - Review". GameZone. Archived from the original on October 4, 2008. Retrieved August 30, 2014.
+
+^ Butts, Steve (October 24, 2006). "Star Wars: Empire at War - Forces of Corruption Review". IGN. Archived from the original on November 25, 2014. Retrieved August 30, 2014.
+
+^ Kalogeropoulos, Tristan (November 22, 2006). "Star Wars Empire at War: Forces of Corruption Review". PALGN. Archived from the original on June 16, 2007. Retrieved August 30, 2014.
+
+^ "Star Wars: Empire at War: Forces of Corruption". PC Gamer: 83. January 2007.
+
+^ Bemis, Greg (2006). "Star Wars: Empire at War: Forces of Corruption". X-Play. Archived from the original on December 8, 2006. Retrieved August 30, 2014.
+
+^ "Good Game stories - Empire at War - Forces of Corruption". Australian Broadcasting Corporation. November 7, 2006. Archived from the original on January 23, 2010. Retrieved June 11, 2010.
+
+
+External links[edit]
+
+Video games portal
+Petroglyph Games page: SWEAWFOC
+Lucasarts page: SWEAWFOC
+Official website
+Star Wars: Empire at War: Forces of Corruption at MobyGames
+Star Wars: Empire at War: Forces of Corruption at Wookieepedia
+vtePetroglyph GamesStrategy games
+Star Wars: Empire at War
+Forces of Corruption
+Universe at War
+Panzer General: Allied Assault
+Guardians of Graxia
+Grey Goo
+8-Bit Armies
+8-Bit Hordes
+8-Bit Invaders!
+Command & Conquer Remastered Collection
+Other games
+Mytheon
+Battle for Graxia
+People
+Chuck Kroegel
+Frank Klepacki
+Related
+Westwood Studios
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Empire_at_War:_Forces_of_Corruption&oldid=1251789893"

@@ -1,0 +1,420 @@
+2003 video game
+
+
+2003 video gameStar Wars Jedi Knight: Jedi AcademyNorth American Windows cover artDeveloper(s)Raven Software[a][b]Publisher(s)NA: LucasArtsWW: Activision[c]Director(s)Steve RaffelJon ZukDesigner(s)Christopher FosterProgrammer(s)James MonroeArtist(s)Les DorscheidSeriesStar Wars: Jedi KnightEngineid Tech 3Platform(s)WindowsXboxMac OS XNintendo SwitchPlayStation 4Release
+September 16, 2003
+WindowsNA: September 16, 2003[2]EU: September 19, 2003[1]AU: September 24, 2003[3]XboxNA: November 18, 2003[5]EU: November 21, 2003[4]AU: December 4, 2003[6]Mac OS XNA: December 16, 2003[7]Switch, PS4WW: March 26, 2020[8]
+Genre(s)First-person shooterthird-person shooterhack and slashMode(s)Single-player, multiplayer
+Star Wars Jedi Knight: Jedi Academy is a first- and third-person shooter video game developed by Raven Software and published by LucasArts for Windows, Mac OS X and Xbox in 2003. Vicarious Visions was responsible for the development of the Xbox version. The game is a sequel to 2002's Star Wars Jedi Knight II: Jedi Outcast and the fourth and final installment in the Star Wars: Jedi Knight series. The single-player story, set in the fictional Star Wars expanded universe two years after Jedi Outcast, follows Jaden Korr, a new student at Luke Skywalker's Jedi Academy under the tutelage of the previous games' protagonist, Kyle Katarn. As Jaden, players are tasked with investigating a Dark Jedi cult called the Disciples of Ragnos, while slowly learning the ways of the Force and committing themselves to either the light side or the dark side.
+Jedi Academy uses the same game engine as Jedi Outcast, the id Tech 3, but features several technical improvements. Like Jedi Outcast, the game combines shooter elements with hack and slash combat, allowing players to wield blasters, lightsabers and a variety of Force powers. The lightsaber combat has been slightly improved and both the player and enemies can now wield standard, double-bladed or dual lightsabers. In addition to customizing their lightsaber and Force powers, players can also modify Jaden's appearance, choosing their species, gender and clothing. Jedi Academy also features a multiplayer mode that allows players to compete in several different game modes online or over a local area network.
+Jedi Academy received positive reviews upon release. In September 2009, the game was re-released onto Steam and Direct2Drive alongside the rest of the Jedi Knight series. A Nintendo Switch[11] and PlayStation 4 port was announced in September 2019 and published by Aspyr in March 2020.
+
+
+Gameplay[edit]
+As a first and third-person shooter set in the Star Wars expanded universe, Jedi Academy puts the player into combat wielding a variety of firearms from that universe, as well as lightsabers and Force powers. The player can choose perspective for every weapon except for the lightsaber, which must be wielded in a third person view. The shooter aspects of the game are standard, including a variety of projectile and energy weapons and explosives. Players have a health meter and a shield meter, which are replenished separately.
+In both single-player and multiplayer, the player character is a Force-user, who has access to a variety of Force powers in addition to their lightsaber(s). Powers include Push, Pull, Jump, Heal, Lightning and other abilities from the Star Wars universe. Force powers are categorized into core, Light Side and Dark Side, and each Force power has three ranks, with the power increasing in effectiveness with each rank. In both single-player and multiplayer, players choose how to rank up their powers, adding a layer of customization. During gameplay, the player has a "force meter" which is depleted when powers are used and recharges when no powers are in use.
+Jedi Academy places a heavy emphasis on lightsaber combat. The player can create a custom lightsaber by selecting a hilt and one of five blade colors.[12] After the first few missions, the player is allowed to choose a new lightsaber fighting style ("fast" or "strong") and can switch between that style and the original "medium" style at any time. Later in the game, the player can choose to learn the third fighting style, or wield one saber in each hand, or wield a "saber staff" similar to the double ended lightsaber Darth Maul used in The Phantom Menace[13] which also adds a kicking ability unavailable with any other lightsaber. The different sabers and fighting styles each have unique strengths, weaknesses and special moves. If using dual sabers, the player can switch off the second saber and use the "Fast"-style single-saber stance, or if using a saber staff, the player can switch one of the blades off and use it as a single-bladed saber in the "Medium"-style stance.
+
+Single-player[edit]
+The player initially chooses the character's species and gender, and begins the game with a single lightsaber. Most of the game is divided into three batches of five missions each. Out of each batch, the player may skip one mission and do the other four in any order, or may do all five in any order. These batches of missions are preceded by a mandatory training course and connected by mandatory missions: Acts 1 and 2 are connected by missions set on Hoth while Acts 2 and 3 are connected by missions set in Bast castle on the planet V'jun. At the end of the Hoth missions, the player may choose a new single-bladed lightsaber fighting style, and at the end of the V'jun/Bast missions, the player is allowed access to dual-wielding or to a saber staff.[14] At the beginning of each optional mission, the player can choose one of their Force skills to upgrade. This will increase the impact of that Force power, thus making the character more powerful as the game progresses. This also encourages players to skip as few missions as possible.[15] The game also introduces player-controllable vehicles and a single vehicle-based level.[16] After the last batch of optional missions, there is a final string of missions which are mandatory, but which give the player a choice to turn to the Dark Side or not, and which feature important differences depending on which choice the player makes.
+
+Multiplayer[edit]
+A multiplayer game where a flag carrier redirects a rocket using the Force
+In multiplayer mode, one can play online or via a local area network (LAN) with other players, as well as computer-controlled bots. The player can create their avatar using a series of options, similar to the character creation in single-player. Alternatively the player can choose to play as one of almost all of the characters from Jedi Outcast and Jedi Academy. Before a match begins, the server specifies the Force ranking to be used; this controls how many points the players have to invest in different Force powers. Players can then customize their powers for the match. The server can also disable normal weapons to create a lightsaber-only game. There are different multiplayer modes such as "Capture the flag", "Power Duel" and "Siege". Depending on the mode, players can play on their own or as part of a team. In comparison with the single-player gameplay, multiplayer requires a high level of skill and can have a steep learning curve, as stated by many. There are six multiplayer modes in total, but the most popular and most willingly modified is the "Free For All".[17][18]
+Since 2011 the online community has started to slowly decline. As of May 2019, there were around 250 active players, with less than a third online at one time. A number of multiplayer modifications have been released, some of the most popular being Movie Battles II, JA+ and Lugormod.
+
+Plot[edit]
+Jedi Academy is set in 14 ABY, a decade after Return of the Jedi and two years after Jedi Outcast. Players take on the role of Jaden Korr (voiced by Philip Tanzini if male and Jennifer Hale if female), a talented Jedi Padawan who, after building their own lightsaber, travels to the Jedi Academy on Yavin IV to learn the ways of the Force. En route to the Academy, Jaden befriends fellow student Rosh Penin (Jason Marsden), but the students' shuttle is suddenly shot down by an unknown enemy. Jaden and Rosh make their way to the Academy, where the former witnesses a woman using a staff to drain energy from the Temple; Jaden subsequently gets knocked out. Jaden is woken by Luke Skywalker (Bob Bergen) and Kyle Katarn (Jeff Bennett), who welcome them to the Academy. Jaden and Rosh are assigned to study under Kyle, but during their first training session, Rosh's over-competitiveness endangers Jaden. After the Jedi students complete their initial training, they are assigned various peace-keeping missions across the galaxy. During this time, Rosh becomes jealous of Jaden and begins to believe Kyle is trying to hold him back.
+After several successful missions, Luke calls the students back to the Academy to tell them he has identified the Dark Jedi who attacked the Temple as members of a Sith cult called the Disciples of Ragnos. A member of the cult, the Twi'lek Alora (Grey DeLisle), infiltrated the Academy during the attack and stole Luke's journal, containing the locations of numerous places strong with the Force. Believing the cult is looking to drain their Force energy, Luke sends the students to investigate each location. Jaden travels to Hoth, where they find Imperial presence at the Rebel Alliance's abandoned Echo Base and encounter Alora, who flees after a brief duel. Returning to the Academy, Jaden reports their findings, but is saddened to learn Rosh never returned from his mission to Byss.
+After Jaden completes more missions and has several run-ins with the Disciples, they and Kyle travel to Darth Vader's abandoned fortress on Vjun—one of the few places strong with the Force supposedly unvisited by the Disciples—and find it crawling with stormtroopers and Dark Jedi. The pair fight them, but are eventually separated. Jaden encounters Rosh, who has fallen to the dark side and joined the Disciples to avoid being killed after they had captured him. Jaden defeats Rosh as Kyle arrives, but both are incapacitated by Tavion Axmis (Kath Soucie), the Disciples' leader and Rosh's new master.[d] Tavion uses the Scepter of Ragnos, which can absorb and release Force energy, to trap Jaden and Kyle under debris, but the pair manage to escape, though the former's lightsaber is destroyed in the process. At the Academy, Jaden and Kyle inform Luke of their findings, and the former is honored for their actions by being promoted to the rank of Jedi Knight.
+After building a new lightsaber, Jaden begins dismantling the Disciples' operations as they complete more missions, while Luke discovers that Tavion plans to use the stolen Force energy to resurrect the ancient Sith Lord Marka Ragnos (Peter Lurie), who is buried on Korriban. While the Jedi prepare to go there, Kyle convinces Jaden to accompany him to a mining facility on Taspir III, from where Rosh has sent a distress signal. The pair split up and Jaden eventually finds Rosh, who claims he wants to redeem himself, but Jaden's feelings of betrayal quickly manifest into anger. Alora tries to goad them into killing Rosh and joining the Disciples, while Kyle senses Jaden's anger and tries to telepathically dissuade them. If the player chooses the light side, Jaden forgives Rosh, but an enraged Alora attacks them and cuts off the latter's arm. If the player chooses the dark side, Jaden kills Rosh, but refuses to join the Disciples, instead seeking the Scepter's power for themselves. Either way, Jaden kills Alora and leaves for Korriban.
+Jaden fights their way to Ragnos' tomb, where they confront Tavion and defeat her. If Jaden is light-sided, they spare Tavion, who completes the resurrection process, causing Ragnos' spirit to possess her. Jaden destroys the Scepter and defeats Ragnos, who leaves Tavion's lifeless body and returns to his tomb. At the Academy, Jaden reunites with Rosh, who has been outfitted with a prosthetic arm, and is honored by Luke, Kyle and the other Jedi. If Jaden is dark-sided, they kill Tavion and claim the Scepter as Kyle arrives to confront them, but Jaden defeats him and buries him under debris. They later take command of Tavion's Star Destroyer, while Kyle is rescued by Luke and vows to hunt Jaden down, though Luke assures him that there is still good in their fallen apprentice.[19]
+
+History[edit]
+Development[edit]
+After Jedi Outcast was completed, LucasArts immediately approached Raven Software to develop a sequel. Production began and Raven was given a one-year development cycle.[20] Like Jedi Outcast, Jedi Academy uses a heavily modified Quake III: Team Arena game engine, and the development team was made up of people who worked on Jedi Outcast, as well as Star Trek: Voyager – Elite Force.[21]
+
+At the start of the game players choose the gender, alien race and clothing of their character.
+An early decision made during development was whether or not to have Kyle Katarn as the playable character. This was due to the character already being a powerful Jedi Knight, and, as such, starting off with the Force skills would affect the gameplay.[20] To resolve this issue, Raven chose to make the playable character a student in the Jedi Academy. By using a completely new character, the developers were able to insert features that allowed the player to customize the character, including race and gender, as well as the lightsaber color, hilt and type. The Kyle Katarn character was then made an instructor in the academy so as to remain integral to the plot, to ensure Jedi Academy built upon the existing Jedi Knight series storyline.[20] Raven extended the customization further as the game progresses by allowing the player to choose specific Force powers to train upon completion of missions. This was done with the intention of giving freedom to choose the way and style the game is played.[22]
+Another decision made early on was to include locations and aspects from the Star Wars movies. The designers wanted to use locations such as Tatooine and Hoth, as well as the Rancor creature.[20] To develop the map for Hoth, the designers obtained as much source material from The Empire Strikes Back as possible so to create an authentic reproduction. Level Designer Justin Negrete says that Hoth was one of the most challenging areas to design.[23] The general level design process started by planning out the level on paper. These ideas were then "fleshed out" to get the size and flow of the level. Once this had been done, features of the Quake III engine were used to add more detail such as lighting effects. The final stage of level design was adding aspects that improved the gameplay and fun of the level.[24]
+The mission based format of Jedi Academy was used by Raven to reduce the linearity of the game, allowing the players to progress through levels mostly in the order they desire. The reduction in linearity was also achieved by requiring 80% of levels to be completed before the plot can move on.[14] Raven provided modding tools with Jedi Academy, but the company specified that such tools are unsupported by customer support, so to avoid receiving calls on the subject. Brett Tosti, a producer for LucasArts, stated that the customization of the player that is provided by the game out of the box will mean that people are less likely to need to create their own "skins".[22] Additional textures and skins nevertheless became popular leading Mike Gummelt, who designed the lightsaber combat system in Outcast and Academy, to declare "the community really owns the game now". The community's continued interest has led some more recent reviews to conclude that Jedi Academy has a lightsaber engine superior to those developed before or since.[25]
+
+Release[edit]
+The game was published and distributed within North America by LucasArts. Activision took control of publishing and distributing the game in all other territories worldwide.[26] The game was released for Windows and Mac OS X (published by Aspyr) on September 16, 2003, and for Xbox (developed by Vicarious Visions) in November 2003, and received positive reviews.
+In September 2009, the game was re-released with the other Star Wars: Jedi Knight games (Star Wars: Dark Forces, Star Wars Jedi Knight: Dark Forces II, Star Wars Jedi Knight: Mysteries of the Sith and Star Wars Jedi Knight II: Jedi Outcast) through the digital distributor Steam and Direct2Drive.[27][28][29]
+The original Xbox version of Jedi Academy was one of the six Star Wars titles made available on Xbox One via backward compatibility in April 2018.[30] On January 29, 2019, Major Nelson announced that Jedi Academy will be available as part of Xbox's Games with Gold program from February 16 to February 28.[31]
+On September 19, 2019, it was announced that Jedi Academy would be rereleased on PlayStation 4 and the Nintendo Switch in "early" 2020, to follow the rerelease of Jedi Outcast for the same platforms in December 2019.[8] On March 26, 2020, Jedi Academy was released on PlayStation 4 and the Nintendo Switch with updated controls for modern hardware and a fully functional multiplayer component directly mirroring the original's.[32]
+
+Source-code release[edit]
+Following Disney's decision to close LucasArts on April 3, 2013, the developers at Raven Software released the source code for the game on SourceForge under GNU GPL-2.0-only.[33][34] A few days after release, the source code disappeared from SourceForge without explanation. SourceForge later explained to media outlet Kotaku that Raven Software had requested its removal. Kotaku speculated this was due to the presence of licensed code, such as for the Bink Video format from Rad Game Tools, that was not intended to be made public.[35] Based on the source release from Raven, Jedi Academy is maintained by the JACoders group as OpenJK.[36]
+
+Critical reception[edit]
+ReceptionAggregate scoresAggregatorScorePCXboxGameRankings80%[37]75%[38]Metacritic81/100[39]76/100[40]Review scoresPublicationScorePCXbox1Up.comB−[41]Eurogamer7/10[42]6/10[43]Game Informer8.5/10[44]8/10[45]GameSpot8.4/10[46]8.1/10[47]GameZone9/10[48]8.2/10[49]IGN8.8/10[50]8/10[51]Official Xbox Magazine (UK)7.7./10[45]Official Xbox Magazine (US)7/10[45]PC Gamer (UK)70/100[52]PC Gamer (US)86/100[44]PC Zone89/100[44]TeamXbox[45]
+Both the PC and Xbox versions of the game were well received. The PC version holds an aggregate score of 81 out of 100 on Metacritic based on 34 reviews,[39] and 80% on GameRankings based on 51 reviews.[37] The Xbox version holds aggregate scores of 76 out of 100 on Metacritic based on 30 reviews,[40] and 75% on GameRankings based on 45 reviews.[38]
+
+PC[edit]
+Positive reviews praised the fact that, unlike in Dark Forces II and Jedi Outcast, players could use a lightsaber from the beginning. Game Over Online scored the game 92% and commented that "You start instantly with your lightsaber, rather than wading through six painfully bland FPS levels to get your lightsaber as you did in Jedi Outcast".[53] Critics lauded the lightsaber interface and player customization options. Ernie Halal of Gaming Age gave the game an A−, writing, "You choose not only the gender and race of your character, but also which powers and fighting styles to develop [...] Third person adventure games rarely offer that much customization."[54]
+Critics noted that, despite its age, the Quake III engine was used well.[48] PC Gamer UK, which scored the game 70 out of 100, wrote "the engine, which although hardly groundbreaking any more, perfectly evokes the glow of the lightsaber and the grimy, metallic backgrounds of the films."[52] Some critics did, however, note that the engine was starting to look dated.[48][53][54]
+The multiplayer, in particular the objective-based Siege mode, was well received.[46][50] The music,[52] sound effects[50] and voice acting[48] also received acclaim, although some critics found it odd that all aliens spoke English.[49][50]
+The story and level design received mixed reactions. Some critics commended the levels as varied (both in terms of length and content). GameZone scored the game 9 out of 10, writing "Some are a fast blast that can be beat in ten or so minutes. Others [...] can take as long as hours [...] The change of pace is very refreshing."[48][54] The story was described as "great" by GameZone[49] and as "strong" by Gaming Age.[54] IGN's Steve Butts, however, disliked the plot, feeling that "Jedi Outcast was more satisfying in terms of involvement with the story. Jedi Academy dishes out more action sooner but fails to put it in as solid a context as the previous game."[50]
+Game Over Online was critical of the mission structure, writing "This kind of free-form mission assignment [...] only serves to weaken the plotline. It also leads to a disjointedness to the missions [...] it seems more like roaming than any actual story advancement."[53] GameSpot's Craig Beers, however, praised the mission structure; "Jedi Academy does an excellent job of balancing its missions."[46] IGN also defended the system; "It's nice that the game offers a series of fairly short, relatively unconnected missions at the start. It's a great way to get your feet wet and ease you in to the environments and the saber fighting before the challenge level ramps up."[50]
+The AI was criticized by PC Gamer UK as "laughable"; "Every encounter you have is filled with people too stupid to realise that running away or taking some sort of cover would be the best option. [Jedi Academy] requires little to no skill to play through."[52] This opinion was echoed by GameSpot: "Stormtroopers usually just stand there shooting away at you [...] Dark Jedi rush at you, even after watching four of their brethren plummet to a horrible death. Occasionally, you'll see an enemy accidentally commit suicide by falling off a cliff or falling into lava, enemies will not even dive for cover or try and throw it back if you throw an uncooked thermal detonator at them."[46]
+Despite his criticism of the AI, GameSpot's Craig Beers scored the game 8.4 out of 10, writing "It manages to take all the fun parts from its predecessor and greatly expands them to create an engaging, new action game in its own right."[46] IGN's Steve Butts scored the game 8.8 out of 10, giving it an "Editor's Choice Award" and writing "If you like Star Wars and think flipping around chopping up Stormtroopers and flinging Dark Jedi off of conveniently placed precipices is fun, then this game is definitely for you."[50] Eurogamer's Kristan Reed was less impressed, scoring the game 7 out of 10, writing "The harsh reality is, for all the plentiful additions, there's much work to be done before LucasArts can boast it has created the ultimate Star Wars FPS. Sure, it's the best one yet, but with some often laughable AI and creaking tech underpinning it, the flaws are there for all to see."[42]
+
+Xbox[edit]
+Kevin Gifford of 1Up.com scored the Xbox version a B−. He lauded the addition of Xbox Live support and the ability to use a lightsaber from the opening, two of biggest criticisms of Jedi Outcast. However, he called the graphics "worryingly out of date by current Xbox standards", saying that when playing in first-person mode "the game looks more like a two-year-old PC shooter than a modern Star Wars game." He concluded that "The Xbox Live games make Jedi Academy worth at least a rental to online players, but otherwise, this game's worth it to Star Wars fans only."[41] Eurogamer's Kristan Reed was also somewhat unimpressed, scoring the game 6 out of 10 and criticizing the controls; "In common with the PC version, you still find yourself going into battle and fumbling furiously through cyclical menus while numerous baddies are busy blasting seven shades out of you." She was also critical of the AI and the graphics, concluding that "It's good to see Live make the package this time around, but we're disappointed that after all these years LucasArts is still scratching around abusing the Star Wars brand in this way. There are some good ideas here that haven't been realised, and we're once again left waiting for the definitive Star Wars FPS to appear."[43]
+IGN were more impressed, scoring the game 8 out of 10. Although they were critical of the graphics and frame rate and found the game to be inferior to Jedi Outcast, reviewer Steve Butts concluded, "For the 15 or so hours that it lasted, I enjoyed Jedi Academy."[51] GameSpot's Craig Beers scored the game 8.1 out of 10. He praised the mapping of the PC version's controls to the Xbox Controller and the implementation of Xbox Live, but like IGN, he was critical of the frame rates. He concluded that "The game may not look great, but it translates well to the Xbox--for those who would prefer to play it on a console. It even caters to those who aren't familiar with the Star Wars universe and just want pure action. In general, Jedi Knight: Jedi Academy is highly recommendable."[47] GameZone's Nick Valentino scored the game 8.2 out of 10 and was especially impressed with the use of Xbox live; "the biggest draw--and the one that has me playing this one very often--is the fact that the multiplayer modes can also be played online using the Xbox Live service. That's right, you read it correctly. You can duel against other Xbox gamers out there using any of the seven multiplayer modes and even talk trash using your Xbox Communicator. Here's your chance to see if you're truly good with the lightsaber."[49]
+
+See also[edit]
+
+Free and open-source software portal
+List of formerly proprietary software
+List of open source games
+Notes[edit]
+
+
+^ Additional development for the multiplayer component by Threewave Software.[9]
+
+^ Vicarious Visions developed the Xbox version, while Aspyr developed the Mac OS X, Nintendo Switch, and PlayStation 4 versions.
+
+^ Aspyr published the Mac OS X, Nintendo Switch, and PlayStation 4 versions. THQ Nordic published the retail Nintendo Switch and PlayStation 4 versions.[10]
+
+^ Tavion was also featured as a secondary antagonist in Jedi Outcast. She was the apprentice of the main antagonist, Desann, whom Kyle defeated and spared, leading her to swear revenge on him for humiliating her.
+
+
+References[edit]
+
+
+^ Bramwell, Tom (September 19, 2003). "What's New?". Eurogamer. Retrieved July 9, 2024.
+
+^ "Star Wars Jedi Knight: Jedi Academy". GameSpy. Retrieved July 9, 2024.
+
+^ "Star Wars Jedi Knight: Jedi Academy". Gameplanet. Archived from the original on October 13, 2003. Retrieved July 9, 2024. Release date: 24th September, 2003
+
+^ Bramwell, Tom (November 21, 2003). "What's New?". Eurogamer. Retrieved July 9, 2024.
+
+^ "Star Wars Jedi Knight: Jedi Academy (Xbox)". GameSpy. Retrieved October 20, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy". Gameplanet. Archived from the original on January 1, 2004. Retrieved July 9, 2024. Release date: 4th December, 2003
+
+^ "Aspyr ships Raven Shield, Jedi Academy". Macworld. Retrieved December 4, 2023.
+
+^ a b "Jedi Knight II: Jedi Outcast and Jedi Knight: Jedi Academy Coming to Nintendo Switch". Star Wars. September 4, 2019. Retrieved September 4, 2019.
+
+^ Remo, Chris (December 3, 2009). "Report: CTF Pioneer Threewave Software Lays Off, Reorganizes". Game Developer. Retrieved July 9, 2024.
+
+^ "Star Wars Jedi Knight Collection". THQ Nordic. Retrieved April 1, 2022.
+
+^ "Star Wars: Jedi Knight: Jedi Academy For Switch Might Launch Around March 26, 2020 – NintendoHill". nintendohill.com. March 22, 2020. Retrieved July 21, 2021.
+
+^ Ham, Tom (September 21, 2003). "The Bat 2.0; Star Wars Jedi Knight: Jedi Academy; Cabela's Deer Hunt: 2004 Season". The Washington Post. Retrieved November 24, 2008.
+
+^ "Jedi Academy Can't Feel the Force". Wired.com. November 26, 2003. Retrieved November 14, 2008.
+
+^ a b Bevins, Tal (May 15, 2003). "E3 2003: Star Wars Jedi Knight: Jedi Academy". IGN. Archived from the original on May 27, 2003. Retrieved April 29, 2008.
+
+^ Miles, Stuart (December 16, 2003). "Star Wars Jedi Knight: Jedi Academy - PC. Full Review". Pocket-Lint.co.uk. Archived from the original on December 27, 2008. Retrieved November 24, 2008.
+
+^ Baker, Eric T. (October 27, 2003). "Star Wars Jedi Knight: Jedi Academy". scifi.com. Archived from the original on March 4, 2009. Retrieved August 19, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy". Xbox.com. Archived from the original on August 4, 2008. Retrieved December 6, 2008.
+
+^ Morrison, Bruce (August 29, 2003). "Same Ole' Game, Brand New Title". thetigernews.com. Archived from the original on September 29, 2013. Retrieved September 29, 2013.
+
+^ Raven Software (2003). Star Wars Jedi Knight: Jedi Academy. LucasArts.
+
+^ a b c d "Star Wars Jedi Knight: Jedi Academy Designer Diary #1". GameSpot. August 25, 2003. Retrieved April 30, 2017.
+
+^ Sulic, Ivan (March 30, 2003). "Jedi Knight III Preview". IGN. Archived from the original on August 3, 2003. Retrieved April 26, 2008.
+
+^ a b "Jedi Knight: Jedi Academy Developer Interview". GameSpot. August 5, 2003. Archived from the original (WMV) on January 23, 2013. Retrieved April 29, 2008.
+
+^ "Star Wars Jedi Knight: Jedi Academy Designer Diary #2". GameSpot. September 4, 2003. Retrieved April 30, 2017.
+
+^ "Star Wars Jedi Knight: Jedi Academy Designer Diary #3". GameSpot. September 12, 2003. Retrieved April 30, 2017.
+
+^ Bailey, Kat (May 4, 2020). "The 35 year quest for the perfect video game lightsaber". US Gamer. Retrieved September 14, 2020.
+
+^ Keller, Matt (April 3, 2003). "LucasArts announce Jedi Knight: Jedi Academy". palgn.com.au. Archived from the original on December 23, 2008. Retrieved September 14, 2011.
+
+^ Bailey, Kat (September 16, 2009). "Jedi Knight Collection Now Available On Steam". 1UP.com. Retrieved August 18, 2013.
+
+^ "Star Wars Jedi Knight Collection". Steam. Retrieved August 16, 2013.
+
+^ Bailey, Kat (September 16, 2009). "Jedi Knight Collection Now Available On Steam". 1UP.com. Archived from the original on July 19, 2012. Retrieved August 16, 2013.
+
+^ Warren, Tom (April 10, 2018). "Microsoft is bringing 19 more original Xbox games to the Xbox One, including Star Wars classics". Retrieved January 19, 2021.
+
+^ "Xbox Live Games With Gold For February 2019". January 29, 2019. Retrieved January 29, 2019.
+
+^ Moon, Mariella (March 26, 2020). "'Star Wars Jedi Knight: Jedi Academy' is now available on Switch and PS4". Engadget. Retrieved January 19, 2021.
+
+^ "Jedi Academy Source Code". SourceForge. Archived from the original on April 7, 2013. Retrieved June 18, 2016.
+
+^ Plunkett, Luke (April 3, 2013). "Lucasarts' Closure Convinces Developers To Release Awesome Star Wars Source Code". Kotaku. Retrieved April 4, 2013. In the wake of LucasArts' closure today, Raven - the developers of the thoroughly excellent Jedi Outcast - have decided to release the source code for the game. Oh, and the code for its sequel, Jedi Academy, as well.
+
+^ Booker, Logan (April 13, 2013). "Just Like That, Jedi Knight Code Has Been Removed From SourceForge". Kotaku. Archived from the original on June 9, 2013. Retrieved August 19, 2013.
+
+^ "Community effort to maintain and improve Jedi Academy + Jedi Outcast released by Raven Software". GitHub. Retrieved June 16, 2017.
+
+^ a b "Star Wars Jedi Knight: Jedi Academy for PC". GameRankings. Archived from the original on December 9, 2019. Retrieved August 19, 2013.
+
+^ a b "Star Wars Jedi Knight: Jedi Academy for Xbox". GameRankings. Archived from the original on December 9, 2019. Retrieved August 19, 2013.
+
+^ a b "Star Wars Jedi Knight: Jedi Academy for PC Reviews". Metacritic. Retrieved September 9, 2021.
+
+^ a b "Star Wars Jedi Knight: Jedi Academy for Xbox Reviews". Metacritic. Retrieved August 19, 2013.
+
+^ a b Gifford, Kevin (January 1, 2004). "Star Wars Jedi Knight: Jedi Academy Xbox review". 1UP.com. Archived from the original on July 11, 2012. Retrieved November 19, 2014.
+
+^ a b Reed, Kristan (October 2, 2003). "Star Wars Jedi Knight: Jedi Academy PC review". Eurogamer. Retrieved August 19, 2013.
+
+^ a b Reed, Kristan (December 16, 2003). "Star Wars Jedi Knight: Jedi Academy Xbox review". Eurogamer. Retrieved August 19, 2013.
+
+^ a b c "Star Wars Jedi Knight: Jedi Academy (PC) Reviews". GameRankings. Retrieved September 5, 2013.
+
+^ a b c d "Star Wars Jedi Knight: Jedi Academy (Xbox) Reviews". GameRankings. Retrieved September 5, 2013.
+
+^ a b c d e Beers, Craig (September 15, 2003). "Star Wars Jedi Knight: Jedi Academy PC review". GameSpot. Retrieved April 30, 2017.
+
+^ a b Beers, Craig (November 20, 2003). "Star Wars Jedi Knight: Jedi Academy Xbox review". GameSpot. Retrieved April 30, 2017.
+
+^ a b c d e Rgerbino (September 23, 2003). "Jedi Academy PC review". GameZone. Archived from the original on April 8, 2008. Retrieved April 26, 2008.
+
+^ a b c d Valentino, Nick (November 28, 2003). "Jedi Academy Xbox review". GameZone. Archived from the original on March 31, 2008. Retrieved April 26, 2008.
+
+^ a b c d e f g Butts, Steve (September 15, 2003). "Star Wars Jedi Knight: Jedi Academy PC Review". IGN. Archived from the original on September 19, 2003. Retrieved April 26, 2008.
+
+^ a b Butts, Steve (November 19, 2003). "Star Wars Jedi Knight: Jedi Academy Xbox review". IGN. Retrieved August 19, 2013.
+
+^ a b c d Pearson, Craig (October 2003). "Star Wars Jedi Knight: Jedi Academy review". PC Gamer UK. pp. 88–90.
+
+^ a b c Rorschach (September 26, 2003). "Jedi Academy PC review". Game Over Online. Retrieved April 26, 2008.
+
+^ a b c d Halal, Ernie (September 17, 2003). "Jedi Academy PC review". Gaming Age. Archived from the original on October 10, 2011. Retrieved August 19, 2013.
+
+
+External links[edit]
+
+
+
+Wikiquote has quotations related to Star Wars Jedi Knight: Jedi Academy.
+
+Official site via Internet Archive
+Jedi Academy source code mirror at GitHub
+Star Wars Jedi Knight: Jedi Academy at MobyGames
+vteStar Wars: Jedi KnightVideo games
+Dark Forces (1995)
+Jedi Knight (1997)
+Mysteries of the Sith
+Jedi Outcast (2002)
+Jedi Academy (2003)
+Related
+Movie Battles (mod)
+
+ Category
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteRaven SoftwareCall of Duty
+Black Ops
+Modern Warfare 3
+Black Ops II
+Ghosts
+Advanced Warfare
+Online
+Black Ops III
+Modern Warfare Remastered
+Infinite Warfare
+Black Ops Cold War
+Black Ops 6
+Heretic and Hexen
+Heretic
+Hexen: Beyond Heretic
+Hexen II
+Heretic II
+Marvel
+X-Men Legends
+X-Men Legends II: Rise of Apocalypse
+Marvel: Ultimate Alliance
+X-Men Origins: Wolverine
+Soldier of Fortune
+Soldier of Fortune
+Soldier of Fortune II: Double Helix
+Star Wars
+Jedi Knight II: Jedi Outcast
+Jedi Knight: Jedi Academy
+Other titles
+Black Crypt
+ShadowCaster
+CyClones
+Necrodome
+MageSlayer
+Take No Prisoners
+Star Trek: Voyager – Elite Force
+Quake 4
+Wolfenstein
+Singularity
+
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Jedi_Knight:_Jedi_Academy&oldid=1257009401"

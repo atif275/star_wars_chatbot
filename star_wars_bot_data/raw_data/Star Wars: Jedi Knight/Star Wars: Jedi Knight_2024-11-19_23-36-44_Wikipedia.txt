@@ -1,0 +1,321 @@
+Series of video games
+
+
+Video game seriesStar Wars: Jedi KnightThe logo for Jedi Knight games, used in Jedi Outcast and Jedi AcademyGenre(s)First-person shooter, third-person shooterDeveloper(s)LucasArtsRaven SoftwarePublisher(s)LucasArtsActivisionPlatform(s)Microsoft Windows, MS-DOS, Macintosh, PlayStation, Linux, GameCube, Mac OS X, Xbox, Nintendo Switch, PlayStation 4First releaseStar Wars: Dark Forces1995Latest releaseStar Wars Jedi Knight: Jedi Academy2003Parent seriesStar Wars video games
+Star Wars: Jedi Knight is a series of first- and third-person shooter video games set in the fictional Star Wars expanded universe. The series focuses primarily on Kyle Katarn, a former Imperial officer who becomes a mercenary working for the Rebel Alliance, and later a Jedi and instructor at Luke Skywalker's Jedi Academy. While the first game is set a year after the events of A New Hope, the sequels take place in the decade following Return of the Jedi.
+The Jedi Knight series began in 1995 with the release of Star Wars: Dark Forces for DOS, Macintosh, and PlayStation. This was followed in 1997 by Star Wars Jedi Knight: Dark Forces II for Microsoft Windows, in which Katarn learns the ways of a Jedi. In 1998, Star Wars Jedi Knight: Mysteries of the Sith was released as an expansion pack for Dark Forces II, this time giving the player control of Mara Jade as well as Katarn. In 2002, Star Wars Jedi Knight II: Jedi Outcast was released. Jedi Outcast was developed by Raven Software and powered by the id Tech 3 game engine. It was released for Windows, Mac, Xbox and GameCube. Star Wars Jedi Knight: Jedi Academy followed in 2003 on Windows, Mac and Xbox. It was powered by the same game engine as its predecessor. Jedi Academy was the first game in the series where the player does not control Katarn at any point, although he is featured prominently in the storyline.
+The games in the Jedi Knight series have received generally favorable reviews. Multiple publications have commented on the quality of the series as a whole. The use of the lightsaber in the series, a prominent gameplay element in all but the first game, has received specific praise for its implementation.
+
+
+Games[edit]
+Release timeline1995Star Wars: Dark Forces19961997Star Wars Jedi Knight: Dark Forces II1998Star Wars Jedi Knight: Mysteries of the Sith1999200020012002Star Wars Jedi Knight II: Jedi Outcast2003Star Wars Jedi Knight: Jedi Academy
+Star Wars: Dark Forces was developed and published by LucasArts, and released in North America on February 28, 1995 for MS-DOS and Macintosh,[1] and on November 30, 1996 for PlayStation.[2] It was the first officially produced first-person shooter set in the Star Wars universe.
+Star Wars Jedi Knight: Dark Forces II was again developed and published by LucasArts, and released in North America on October 10, 1997 for Microsoft Windows.[3][4][5]
+Star Wars Jedi Knight: Mysteries of the Sith is an expansion pack for Dark Forces II. Developed and published by LucasArts, it was released on February 24, 1998 for Microsoft Windows.[6] The expansion includes a single-player mode and fifteen multiplayer maps.
+Star Wars Jedi Knight II: Jedi Outcast was developed by Raven Software for PC and Vicarious Visions for the Xbox and GameCube. LucasArts published the Windows version worldwide and the Xbox and GameCube versions in North America,[7][8][9] Activision published the Xbox and GameCube versions in Europe,[8][9] and Aspyr published the Mac version worldwide.[10] The PC version was released in North America on March 26, 2002,[11] the Mac version on November 5,[12] and the Xbox and GameCube versions on November 19.[13][14]
+Star Wars Jedi Knight: Jedi Academy was developed by Raven Software for PC and Vicarious Visions for the Xbox. LucasArts published the Windows and Xbox versions in North America,[15][16] Activision published them in Europe,[15][16] and Aspyr published the Mac version worldwide.[17] Jedi Academy was released on September 16, 2003 for Mac,[18] on September 17 for Windows,[19] and on November 18 for Xbox.[20]
+Overview[edit]
+Gameplay[edit]
+The Jedi Knight series is composed primarily of first/third-person shooter gameplay elements, with a number of variation on the norms of the genre within each game. All of the games use a level based system which contains a series of objectives that must be completed before the player can continue.[21][22][23][24] From Dark Forces II onwards, the games have included lightsaber combat and the use of Force powers,[25] which have been tweaked and modified as the series has progressed.[26]
+In the first game, Dark Forces, the focus is on combat against various creatures and characters from the Star Wars universe, and includes environmental puzzles and hazards, whilst following a central storyline outlined in mission briefings and cutscenes.[27] For combat, the player may use fists, explosive land mines and thermal detonators, as well as blasters and other ranged weapons, with the gameplay leaning more towards ranged combat.
+In Dark Forces II, the player has the option of a third-person view, plus an option to switch automatically to third-person when the lightsaber is the selected weapon.[25] Three types of Force powers are introduced in this game: Light powers provide non violent advantages, Dark powers provide violent ones, while Neutral powers enhance athletic abilities.[28] The game has two endings, depending on whether the player chooses to focus on the Light Side or the Dark Side.[29]
+Unlike its predecessor, Mysteries of the Sith has a single, morally positive course,[30] as the player progresses through the game in a linear fashion. The game includes most of the enemies featured in Dark Forces II, plus some new monsters.[31] The player has access to Force powers and projectile weapons such as a blaster or railgun, as well as a lightsaber.
+Jedi Outcast's gameplay is similar to that of its predecessors, with some small additions, such as access to gun turrets, or the use of combos unique to each of the three lightsaber styles in the game; fast, medium and strong. As with Dark Forces II and Mysteries of the Sith, the use of Force powers is restricted by a "Force Meter", which depletes when the powers are used.[32]
+Jedi Academy features very similar gameplay to Jedi Outcast, although one new feature is that the player may customize their lightsaber at the outset of the game.[33] Later, the player has the option of choosing dual sabers, or a "saber staff", similar to Darth Maul's double ended lightsaber in The Phantom Menace.[34] Instead of moving linearly from one level to the next, the player chooses from a selection of different missions which can be played in any order.[35] The game also introduces player-controllable vehicles and vehicle-based levels.[36]
+Starting with Jedi Knight, a multiplayer mode has been included in every game, in which up to eight people can compete with one another via a LAN or up to four people online.[25][37] In Jedi Knight, the player creates an avatar, and then selects a ranking, with higher rankings having access to more Force powers. There are two types of multiplayer game available; "Capture the flag" and "Jedi Training".[25] Mysteries of the Sith includes fifteen multiplayer maps,[38] four of which only allow players to battle with lightsabers,[39] and a ranking system that tracks the player's experience. The multiplayer mode allows the use of pre-set characters featured in both Jedi Knight and Mysteries of the Sith,[40] as well as characters from the Star Wars films, such as Luke Skywalker, Darth Vader and Boba Fett. In Mysteries, the "Capture the flag" mode is altered, with the gradual reduction of the Force powers of the player who is carrying the flag.[39]
+Jedi Outcast features several multiplayer modes, which, in the PC and Mac versions, can be played over a LAN or the internet. Multiplayer mode is limited to two players on the Xbox and GameCube versions of the game.[41][42] Game modes include "Free-For-All", "Team Deathmatch", "Capture the Flag", "Power Duel" and "Siege", all of which can be played with other players, bots, or both.[43][44][45] Jedi Academy introduces several multiplayer modifications, such as Movie Battles II which allows players to take part in lightsaber duels that featured in the Star Wars films.[46] Movie Battles also lets players choose different classes of character, ranging from Jedi Knight to Wookiee.[47] Another popular modification, Evolution of Combat, allows players to use more movie-realistic saber combat along with other additions such as a movie accurate class system featuring tens of new characters.[48]
+
+Story[edit]
+The Jedi Knight video games are set in the Star Wars universe. For the majority of the series, the player controls Kyle Katarn, who begins as a mercenary, eventually learning the ways of The Force, becoming a Jedi Master and teaching at the Jedi Academy.[49]
+
+The Jedi Knight storyline revolves around the character Kyle Katarn (seen here portrayed by Jason Court in Jedi Knight: Dark Forces II).
+Prior to the events of Dark Forces, Katarn was a student studying to follow in his father's career of agricultural mechanics. However, while at an academy, he was told by officials that the Rebel Alliance had killed his parents. His anger led him to enlist in the Imperial army, where he soon met Jan Ors, an undercover double agent working for the Alliance. Ors uncovered the real information about Katarn's parents; they had actually been killed by the Empire. Shortly thereafter, Ors' cover was blown, and she was taken prisoner. Katarn helped her escape, thus ending his career with the Empire. He then became a mercenary, and due to his hatred for the Empire, regularly took on jobs for the Alliance.[50]
+In the first level of Dark Forces, which is set prior to A New Hope, Katarn recovers the plans to the Death Star, a heavily armed space station capable of destroying entire planets. The Rebel Alliance uses the plans to find a weakness in and then destroy the Death Star. Katarn then aids the Rebels in stopping the threat of the Imperial "Dark Trooper" project. Despite the successful missions on behalf of the Alliance, however, Katarn does not join their cause.[51] Dark Forces II begins several years after the destruction of the second Death Star in Return of the Jedi, when Katarn is informed of the exact details of his father's death. His father, Morgan Katarn, had discovered the location of "The Valley of the Jedi", a source of great Force power, but a Dark Jedi named Jerec murdered Morgan in an attempt to find the location. Katarn travels to the Valley of the Jedi while learning the ways of the Jedi himself. Eventually, he confronts and defeats Jerec, avenging his father's death.[51] However, Katarn still does not join the Jedi Order, instead using his powers for the New Republic, and taking on an apprentice with a similar history to himself; Mara Jade. During this time, Katarn learns of a Sith temple on the planet Dromund Kaas. There, Katarn is corrupted by the Dark Side of the Force. However, Jade is able to convince him to return to the Light and they leave together.
+This incident causes Katarn to distance himself from the Force and return to mercenary missions with Jan Ors.[49] In Jedi Outcast, Ors is captured by Desann, a former pupil of Luke Skywalker who has turned to the Dark Side. Katarn believes Desann to have killed Ors, and so he returns to the Valley of the Jedi in an attempt to reconnect to the Force so as to stop Desann.[52] Eventually, it is revealed that Ors' death is a ruse by Desann for the express purpose of having Katarn return to the Valley, so Desann may learn of its location. Desann, in league with the Imperial Remnant, uses the power of the Valley to endow his troops with Force power, before using them to launch an attack on the Jedi Academy. However, Katarn defeats Desann and discovers his true path, becoming a tutor at the Academy. In Jedi Academy, Katarn takes on two students: Jaden Korr and Rosh Penin.[53] The protagonist of the game is Jaden, who is dispatched on various peace-keeping missions across the galaxy, sometimes with Katarn, sometimes alone. Jaden eventually encounters a Sith cult led by Tavion (Desann's former apprentice) who plans to restore the Sith to power by using stolen Force energy to resurrect an ancient Sith Lord, Marka Ragnos.[54] After learning that Rosh has betrayed the Jedi and joined Tavion, Jaden may either kill him and turn to the Dark Side or let him live and remain on the Light Side.[53] If Jaden chooses the Dark Side, they kill Tavion, defeats Katarn, and flees with Tavion's staff, which is capable of absorbing the Force. The game ends with Katarn setting out in pursuit of Jaden. If Jaden chooses to spare Rosh, they ultimately defeat both Tavion and the spirit of Ragnos, and is lauded for their actions by Katarn and Luke.
+
+Development[edit]
+Production of Star Wars: Dark Forces began in September 1993, with Daron Stinnett as project leader and Justin Chin as lead writer. The developers wanted to adapt the first-person shooter format to include strategy and puzzles, which at the time, had never been done. Dark Forces thus features numerous logic puzzles and parts of the game requires a strategic method to progress, often involving manipulation of the environment. This style of gameplay has remained constant in all Jedi Knight games.[27] Another aspect that has remained the same since Dark Forces is the use of John Williams' soundtrack from the Star Wars films. In Dark Forces the music was implemented using iMuse,[27] software that alters the music depending on what is happening at any given moment in the game.[55] Lucasarts developed the Jedi game engine to power Dark Forces, adding features to the first-person shooter genre that were uncommon at the time, such as multi-level floors and free look, as well as athletic abilities such as running, jumping, ducking and swimming.[56] Original plans for the game had Luke Skywalker as the main character, but due to the limitations this would impose on the story, the developers designed a new character, Kyle Katarn.[51]
+Even before the release of Dark Forces, Justin Chin had planned out Katarn's role in Dark Forces II, indicating that Katarn would face a "big trial" in a game that would be a "rite of passage."[27] Chin became project leader for Dark Forces II.[57] In the game, the digital audio from Dark Forces was replaced with CD audio. Dark Forces II adds two "Jedi" aspects to the series; the use of The Force and the lightsaber. The Force plays an integral role in how the player plays the game.[28] The method of allocating credits to Force powers was designed with an RPG style in mind, allowing the player the choice of which powers to improve. Chin said in an early interview that progress through the game is based upon the abilities the player develops.[58] A new game engine, the Sith engine, was developed for Dark Forces II, which uses both 3D graphics and sound.[59] It was one of the first games to adopt the use of 3D graphics hardware acceleration using Microsoft Direct3D.[60] Another development was that Dark Forces II moved on from the static images between levels used in Dark Forces to full motion video cutscenes. The characters are represented by live actors while the backgrounds are pre-rendered.[61] The cutscenes included the first lightsaber footage filmed since Return of the Jedi in 1983.[62] Dark Forces II also introduced multiplayer gaming to the series, allowing players to play online or via a LAN.
+Nearly four years after the release of Dark Forces II, LucasArts announced at E3 2001 that Jedi Knight II: Jedi Outcast would be released in 2002.[63] Unlike previous games in the series, Jedi Outcast was not developed in-house by LucasArts, but by Raven Software. The subsequent success of Outcast led LucasArts to continue the partnership with Raven, leading to the development of Jedi Knight: Jedi Academy a year later; "With the overwhelming success and critical acclaim of Star Wars: Jedi Outcast, continuing an alliance with Activision and Raven Software was a clear and very easy decision," said then-president of LucasArts, Simon Jeffery.[64] Jedi Outcast and Jedi Academy are both powered by the Quake III: Team Arena game engine, with modifications for the use of a lightsaber and The Force.[63] Jedi Academy is the only game in the Jedi Knight series that does not give the player control of Katarn at any point. Instead the focus is on Jaden Korr, a student of the Force under Katarn. The decision to change protagonist was made by the developers for gameplay reasons.[65]
+Many years later, games from the series were remastered for later high-definition generations of video games, starting with remasters of Jedi Outcast and Jedi Academy for Nintendo Switch and PlayStation 4 in 2019 and 2020 respectively by Aspyr.  In 2024, the first game in the series, Dark Forces, was remastered on all major eighth and ninth-generation consoles released after the Wii U by Nightdive Studios, currently leaving the PC-exclusive Jedi Knight: Dark Forces II to be the last, only game in the series to not be available on any consoles or remastered for later platforms.
+
+Reception[edit]
+
+Aggregate review scoresAs of August 22, 2013.
+
+
+Game
+
+GameRankings
+
+Metacritic
+
+
+Star Wars: Dark Forces (PC) 
+
+77%[1]
+
+
+
+
+Star Wars: Dark Forces (PS) 
+
+60%[2]
+
+
+
+
+Star Wars Jedi Knight: Dark Forces II (PC) 
+
+89%[4]
+
+91/100[5]
+
+
+Star Wars Jedi Knight: Mysteries of the Sith (PC) 
+
+76%[66]
+
+
+
+
+Star Wars Jedi Knight II: Jedi Outcast (PC) 
+
+87%[67]
+
+89/100[68]
+
+
+Star Wars Jedi Knight II: Jedi Outcast (Xbox) 
+
+79%[69]
+
+81/100[70]
+
+
+Star Wars Jedi Knight II: Jedi Outcast (GameCube) 
+
+75%[71]
+
+75/100[72]
+
+
+Star Wars Jedi Knight: Jedi Academy (PC) 
+
+80%[73]
+
+81/100[74]
+
+
+Star Wars Jedi Knight: Jedi Academy (Xbox) 
+
+75%[75]
+
+76/100[76]
+
+The Jedi Knight series as a whole has been well received. The series itself has been described as "highly acclaimed,"[77] and has been noted by IGN as one of few Star Wars themed video game franchises that is of consistently high quality on the PC.[78] GamersMark.com called the series "rather entertaining,"[79] whilst GameNOW rated it as "consistently great."[80]
+Individually, each game in the series has been generally well received. In 1995, Dark Forces became LucasArts' highest sell-in with more than 300,000 copies accounted for at launch.[81] Games in the series have achieved consistently favorable review scores from most publications, and hold high aggregate scores on both Metacritic and GameRankings. The only exceptions are the PlayStation version of Dark Forces, which was perceived to have graphical problems[82] and the GameCube version of Jedi Outcast, which was seen as considerably inferior to the PC and Xbox versions.[83]
+Games in the Jedi Knight series have also received specific commendation and awards. Dark Forces II was judged the best game of the year for 1997 by five publications, and was number one in PC Gamer's "50 best games ever" list in 1998.[84] Jedi Outcast was a finalist in the Academy of Interactive Arts & Sciences "Interactive Achievement Awards" in the 2002 Computer Action/Adventure Game of the Year category. The game also received commendations from PC Gamer and Computer Gaming World.[84]
+Gameplay aspects of the series have also been well received. The lightsaber charted at number 7 in UGO Networks's countdown of the 50 best weapons in video games. The publication commented that using such a weapon in a game was "extremely satisfying," and stated that lightsaber usage had been refined as the series continued.[26]
+Kyle Katarn has also received a positive reception. IGN placed him as their 22nd top Star Wars character, praising him as "a gamer's reliable blank state," a feature which they felt made him one of the most "human" Star Wars characters. They also stated that Katarn's endearence with fans was because of his "mishmash of quirks and dispositions."[85] In GameSpot's vote for the all-time greatest videogame hero, Katarn was eliminated in round two when faced against Lara Croft, garnering 27.5% of the votes.[86] In round one he defeated Dig Dug, with 67.6% of the votes.[87] Previewing the PlayStation version of Star Wars: Dark Forces, Electronic Gaming Monthly called Katarn "a perfect character to star in a first-person shoot-'em-up in the Star Wars universe", and said the character has the same rogue-with-a-heart appeal as Han Solo.[88] On the other hand, GamesRadar was critical of Katarn, calling him the third worst character in video gaming, saying "he's bearded, he's boring, he's bland and his name is Kyle Katarn," comparing his outfit to that of a "beige-obsessed disco cowboy." They also commented that while "originally a genuinely interesting character in the Han Solo mold," they felt that the character had become "emotionless" after he gained force powers.[89]
+
+References[edit]
+
+
+^ a b "Star Wars Dark Forces for PC". GameRankings. Retrieved August 22, 2013.
+
+^ a b "Star Wars: Dark Forces for PlayStation". GameRankings. Retrieved August 22, 2013.
+
+^ Staff (October 10, 1997). "Now Shipping". PC Gamer. Archived from the original on February 18, 1998. Retrieved December 5, 2019."In stores today [is] LucasArts' Jedi Knight..."
+
+^ a b "Star Wars Jedi Knight: Dark Forces II". GameRankings. Retrieved August 22, 2013.
+
+^ a b "Star Wars Jedi Knight: Dark Forces II". Metacritic. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight: Mysteries of the Sith". GameSpy. Retrieved October 20, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (PC) release data". GameFAQs. Retrieved August 19, 2013.
+
+^ a b "Star Wars Jedi Knight II: Jedi Outcast (Xbox) release data". GameFAQs. Retrieved August 19, 2013.
+
+^ a b "Star Wars Jedi Knight II: Jedi Outcast (GameCube) release data". GameFAQs. Retrieved August 19, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (Mac) release data". GameFAQs. Retrieved August 19, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (PC) Release Summary". GameSpot. Archived from the original on June 5, 2013. Retrieved August 19, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (Mac)". GameSpot. Archived from the original on November 2, 2011. Retrieved October 13, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (Xbox)". GameSpy. Retrieved October 20, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (GameCube)". GameSpy. Retrieved October 20, 2013.
+
+^ a b "Star Wars Jedi Knight: Jedi Academy (PC) release data". GameFAQs. Retrieved August 20, 2013.
+
+^ a b "Star Wars Jedi Knight: Jedi Academy (Xbox) release data". GameFAQs. Retrieved August 19, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy (Mac) release data". GameFAQs. Retrieved August 20, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy (Mac)". GameSpot. Archived from the original on July 30, 2012. Retrieved August 20, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy (PC) Release Summary". GameSpot. Archived from the original on July 30, 2012. Retrieved August 20, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy (Xbox)". GameSpy. Retrieved October 20, 2013.
+
+^ Chin, Elliott; Kasavin, Greg. "GameSpot's History of Star Wars Games". GameSpot. Archived from the original on October 7, 2012. Retrieved October 20, 2013.
+
+^ Kong Lui, Chi (February 12, 1998). "Star Wars Jedi Knight: Dark Forces II – Review". GameCritics. Retrieved December 17, 2008.
+
+^ Reiner, Andrew. "Star Wars Jedi Knight II: Jedi Outcast Review". Game Informer. Archived from the original on June 16, 2004. Retrieved December 17, 2008.
+
+^ Toose, Dan (October 18, 2003). "Something to saber". The Age. Retrieved December 17, 2008.
+
+^ a b c d Boero, Mollie; Yunker, Jason; Gilstrap, Doyle; Tosti, Brett; Gleason, Barbara (1997). Star Wars Jedi Knight: Dark Forces II Manual. LucasArts.
+
+^ a b "Top 50 Video Game Weapons of All Time: 7. Lightsaber". UGO Networks. Archived from the original on August 16, 2009. Retrieved December 18, 2008.
+
+^ a b c d Mizell, Leslie (October 1994). "Star Wars: Dark Forces preview". PC Gamer. Future Publishing: 34–37.
+
+^ a b Li, Kenneth (October 26, 1997). "Jedi Game A Force to be Reckoned With". New York Daily News. Retrieved December 14, 2008.[dead link‍]
+
+^ Dulin, Ron (October 9, 1997). "Star Wars Jedi Knight: Dark Forces II Review". GameSpot. Retrieved April 30, 2017.
+
+^ Curtiss, Aaron (March 23, 1998). "PERSONAL TECHNOLOGY; Gamers' Corner; The Sound and the Story: 'Quake' Sequel Rocks". LA Times. Archived from the original on January 11, 2013. Retrieved December 10, 2008.
+
+^ "Official LucasArts Mysteries of the Sith website". LucasArts. Archived from the original on August 24, 2005. Retrieved December 12, 2008.
+
+^ Star Wars Jedi Knight II: Jedi Outcast PC Manual. LucasArts. 2002.
+
+^ Ham, Tom (September 21, 2003). "The Bat 2.0; Star Wars Jedi Knight: Jedi Academy; Cabela's Deer Hunt: 2004 Season". The Washington Post. Retrieved November 24, 2008.
+
+^ "Jedi Academy Can't Feel the Force". Wired.com. November 26, 2003. Archived from the original on December 23, 2008. Retrieved November 14, 2008.
+
+^ Miles, Stuart (December 16, 2003). "Star Wars Jedi Knight: Jedi Academy - PC. Full Review". Pocket-Lint.co.uk. Archived from the original on December 27, 2008. Retrieved November 24, 2008.
+
+^ Baker, Eric T. (October 27, 2003). "Star Wars Jedi Knight: Jedi Academy". scifi.com. Archived from the original on March 4, 2009. Retrieved August 22, 2013.
+
+^ Evenson, Laura (December 18, 1997). "The Name of the Game is the Same: Video and computer game sequels stay with what works". sfgate.com. Retrieved December 14, 2008.
+
+^ Mallinson, Paul (August 13, 2001). "Jedi Knight: Mysteries Of The Sith Review". PC Zone. Archived from the original on September 14, 2007. Retrieved August 17, 2013.
+
+^ a b Ryan, Michael E. (February 17, 1998). "Mysteries of the Sith Review". GameSpot. Retrieved April 30, 2017.
+
+^ "Star Wars: Jedi Knight -- Mysteries of the Sith". Allgame. Retrieved December 12, 2008.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (Xbox)". IGN. Archived from the original on June 6, 2002. Retrieved June 15, 2007.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (Gamecube)". IGN. Archived from the original on May 18, 2007. Retrieved June 15, 2007.
+
+^ Ajami, Amer. "Star Wars Jedi Knight II: Jedi Outcast PC review". GameSpot. Retrieved June 15, 2007.
+
+^ "Star Wars Jedi Knight: Jedi Academy (Xbox.com)". Xbox.com. Archived from the original on August 4, 2008. Retrieved December 6, 2008.
+
+^ Morrison, Bruce (August 29, 2003). "Same Ole' Game, Brand New Title". thetigernews.com. Retrieved November 24, 2008.[dead link‍]
+
+^ Nagata, Tyler (December 19, 2007). "20 Kickass Mods". GamesRadar. Retrieved November 14, 2008.
+
+^ Turpin, Darren (August 31, 2004). "The Importance Of Mods". sky.com. Archived from the original on April 8, 2009. Retrieved November 14, 2008.
+
+^ "EoCIV - Preview 4 news - Evolution of Combat IV mod for Star Wars: Jedi Academy". Mod DB. Retrieved December 8, 2015.
+
+^ a b "Head to Jedi Academy". xbox.com. Archived from the original on June 18, 2008. Retrieved December 17, 2008.
+
+^ Ashburn, Jo; Cartwright, Mark (1995). Star Wars: Dark Forces Manual. LucasArts.
+
+^ a b c "Katarn, Kyle". starwars.com. Archived from the original on September 12, 2011. Retrieved August 22, 2013.
+
+^ Raven Software. Star Wars Jedi Knight II: Jedi Outcast. LucasArts.
+
+^ a b Raven Software (2003). Star Wars Jedi Knight: Jedi Academy. LucasArts.
+
+^ Beers, Craig (April 30, 2017). "Star Wars Jedi Knight: Jedi Academy PC review". GameSpot. Retrieved August 22, 2013.
+
+^ Pham, Alex (December 27, 2001). "Game Design; Music Takes on a Hollywood Edge". Los Angeles Times. Archived from the original on May 25, 2011. Retrieved December 18, 2008.
+
+^ Staten, James (December 4, 1995). "Dark Forces". MacWEEK. Archived from the original on July 19, 2009. Retrieved August 22, 2013. – via AccessMyLibrary (subscription required) 
+
+^ Tom, Chick (October 16, 2000). "PC Retroview: Jedi Knight". IGN. Retrieved December 11, 2008.
+
+^ Dulin, Ron (September 24, 1996). "Jedi Knight: Dark Forces II Preview". GameSpot. Retrieved April 30, 2017.
+
+^ "Interview With Sound Designer Dave Levison". GoodDealGames. Retrieved April 2, 2008.
+
+^ "Microsoft Direct3D Scores Big With Game Developers" (Press release). Microsoft. April 28, 1997. Archived from the original on January 25, 2009. Retrieved December 14, 2009.
+
+^ Waggoner, Ben (January 3, 2000). "The State of the Industry". Gamasutra. Archived from the original on December 1, 2008. Retrieved December 16, 2008.
+
+^ Emeran, Riyad (September 12, 2006). "TrustedReviews Top 5 Games Of All Time". TrustedReviews. Retrieved April 2, 2008.
+
+^ a b Ajami, Amer (May 17, 2001). "E3 2001: LucasArts announces Jedi Outcast: Jedi Knight II". GameSpot. Retrieved June 20, 2007.
+
+^ Varanini, Giancarlo (April 3, 2003). "Jedi Academy announced for the Xbox, PC". GameSpot. Retrieved December 18, 2008.
+
+^ "Star Wars Jedi Knight: Jedi Academy Designer Diary #1". GameSpot. August 25, 2003. Retrieved April 26, 2008.
+
+^ "Star Wars Jedi Knight: Mysteries of the Sith". GameRankings. Retrieved December 18, 2008.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast for PC". GameRankings. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (PC)". Metacritic. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast for Xbox". GameRankings. Archived from the original on October 25, 2013. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (Xbox)". Metacritic. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast for GameCube". GameRankings. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight II: Jedi Outcast (GameCube)". Metacritic. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy for PC". GameRankings. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy (PC)". Metacritic. Retrieved August 22, 2013.[permanent dead link‍]
+
+^ "Star Wars Jedi Knight: Jedi Academy for Xbox". GameRankings. Retrieved August 22, 2013.
+
+^ "Star Wars Jedi Knight: Jedi Academy (Xbox)". Metacritic. Retrieved August 19, 2013.
+
+^ Rgerbino (September 23, 2003). "Jedi Academy PC review". GameZone. Archived from the original on April 8, 2008. Retrieved August 22, 2013.
+
+^ Boulding, Aaron (November 19, 2002). "Star Wars Jedi Knight II: Jedi Outcast Xbox review". IGN. Archived from the original on December 10, 2002. Retrieved June 16, 2007.
+
+^ Dounis, Elias (December 7, 2005). "Quake 4 Review". GamersMark.com. Archived from the original on May 10, 2007. Retrieved December 18, 2008.
+
+^ "Jedi Knight: Jedi Academy". GameNOW. Ziff Davis. November 1, 2003.
+
+^ "LucasArts Milestones". LucasArts. Retrieved December 18, 2008.
+
+^ Wiggins, Wiley (December 23, 1996). "Star Wars Dark Forces Review (PlayStation)". GameSpot. Retrieved April 30, 2017.
+
+^ Boulding, Aaron (November 19, 2002). "Star Wars Jedi Knight II: Jedi Outcast GameCube review". IGN. Retrieved August 19, 2013.
+
+^ a b "LucasArts Awards". LucasArts. Archived from the original on May 7, 2008. Retrieved December 18, 2008.
+
+^ "Top 100 Star Wars Characters". IGN. Archived from the original on June 3, 2012. Retrieved April 2, 2011.
+
+^ "All Time Greatest Game Hero". GameSpot. September 16, 2009. Archived from the original on October 18, 2012. Retrieved October 20, 2013.
+
+^ "All Time Greatest Game Hero". GameSpot. September 8, 2009. Archived from the original on October 18, 2012. Retrieved October 20, 2013.
+
+^ "Dark Forces: No One Will Force You to Play this One". Electronic Gaming Monthly. No. 85. Ziff Davis. August 1996. pp. 70–71.
+
+^ "Getting into characters..." GamesRadar. June 23, 2012. Retrieved August 20, 2013.
+
+
+vteStar Wars: Jedi KnightVideo games
+Dark Forces (1995)
+Jedi Knight (1997)
+Mysteries of the Sith
+Jedi Outcast (2002)
+Jedi Academy (2003)
+Related
+Movie Battles (mod)
+
+ Category
+
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Jedi_Knight&oldid=1253431945"

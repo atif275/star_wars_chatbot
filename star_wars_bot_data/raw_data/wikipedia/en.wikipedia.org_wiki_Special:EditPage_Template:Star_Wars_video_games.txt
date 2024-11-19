@@ -1,0 +1,215 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+|name = Star Wars video games
+|title = ''[[Star Wars]]'' [[Star Wars video games|video games]]
+|state = {{{state|collapsed}}}
+|bodyclass = hlist
+|above =
+* [[List of Star Wars video games|List]]
+** [[List of Star Wars video game actors|actors]]
+
+| group1 = Action
+| list1 =
+* ''[[Star Wars: Droids (video game)|Droids]]''
+* ''[[Star Wars: Shadows of the Empire (video game)|Shadows of the Empire]]''
+* ''[[Star Wars: Masters of Teräs Käsi|Masters of Teräs Käsi]]''
+* ''[[Star Wars: Demolition|Demolition]]''
+* ''[[Star Wars Episode I: Battle for Naboo|Episode I: Battle for Naboo]]''
+* ''[[Star Wars: The Clone Wars (video game)|The Clone Wars]]''
+* ''[[Star Wars: Bounty Hunter|Bounty Hunter]]''
+* ''[[Kinect Star Wars]]''
+* ''[[Vader Immortal: A Star Wars VR Series|Vader Immortal]]''
+* ''[[Star Wars: Hunters|Hunters]]''
+{{navbox|subgroup
+| group1 = [[Atari 2600]]
+| list1 =
+* ''[[Star Wars: The Empire Strikes Back (1982 video game)|The Empire Strikes Back]]'' (1982)
+* ''[[Star Wars: Jedi Arena|Jedi Arena]]''
+* ''[[Return of the Jedi: Death Star Battle]]''
+| group2 = [[Nintendo Entertainment System|NES]]
+| list2 =
+* ''[[Star Wars (1987 video game)|Star Wars]]'' (1987)
+* ''[[Star Wars (1991 video game)|Star Wars]]'' (1991)
+* ''[[Star Wars: The Empire Strikes Back (1992 video game)|The Empire Strikes Back]]'' (1992)
+| group3 = ''Super Star Wars''
+| list3 =
+* ''[[Super Star Wars]]''
+* ''[[Super Star Wars: The Empire Strikes Back|The Empire Strikes Back]]''
+* ''[[Super Star Wars: Return of the Jedi|Return of the Jedi]]''
+| group4 = ''Rebel Assault''
+| list4 =
+* ''[[Star Wars: Rebel Assault|Rebel Assault]]''
+* ''[[Star Wars: Rebel Assault II: The Hidden Empire|II: The Hidden Empire]]''
+| group5 = ''[[Star Wars: Rogue Squadron (series)|Rogue Squadron]]''
+| list5 =
+* ''[[Star Wars: Rogue Squadron]]''
+* ''[[Star Wars Rogue Squadron II: Rogue Leader|II: Rogue Leader]]''
+* ''[[Star Wars Rogue Squadron III: Rebel Strike|III: Rebel Strike]]''
+| group6 = ''Starfighter''
+| list6 =
+* ''[[Star Wars: Starfighter|Starfighter]]''
+* ''[[Star Wars: Jedi Starfighter|Jedi Starfighter]]''
+| group7 = [[Game Boy Advance]]
+| list7 =
+* ''[[Star Wars: The New Droid Army|The New Droid Army]]''
+* ''[[Star Wars: Flight of the Falcon|Flight of the Falcon]]''
+* ''[[Star Wars Trilogy: Apprentice of the Force|Apprentice of the Force]]''
+| group8 = ''[[Star Wars: Battlefront|Battlefront]]''
+| list8 =
+* ''[[Star Wars: Battlefront (2004 video game)|Battlefront]]'' (2004)
+* ''[[Star Wars: Battlefront II (2005 video game)|Battlefront II]]'' (2005)
+* ''[[Star Wars Battlefront: Renegade Squadron|Renegade Squadron]]''
+* ''[[Star Wars Battlefront#Star Wars Battlefront: Mobile Squadrons|Mobile Squadrons]]''
+* ''[[Star Wars Battlefront: Elite Squadron|Elite Squadron]]''
+* ''[[Star Wars Battlefront (2015 video game)|Battlefront]]'' (2015)
+* ''[[Star Wars Battlefront II (2017 video game)|Battlefront II]]'' (2017)
+}}
+
+| group2 = Action-adventure
+| list2 =
+* ''[[Star Wars: Yoda Stories|Yoda Stories]]''
+* ''[[Star Wars Episode I: Jedi Power Battles|Episode I: Jedi Power Battles]]''
+* ''[[Star Wars Episode I: Obi-Wan's Adventures|Episode I: Obi-Wan's Adventures]]''
+* ''[[Star Wars: Obi-Wan|Obi-Wan]]''
+* ''[[Star Wars: Lethal Alliance|Lethal Alliance]]''
+* ''[[Star Wars Outlaws|Outlaws]]''
+
+{{navbox|subgroup
+| group2 = Film adaptations
+| list2  =
+* ''[[Star Wars: Episode I – The Phantom Menace (video game)|Episode I – The Phantom Menace]]''
+* ''[[Star Wars: Episode II – Attack of the Clones (video game)|Episode II – Attack of the Clones]]''
+* ''[[Star Wars: Episode III – Revenge of the Sith (video game)|Episode III – Revenge of the Sith]]''
+| group3 = ''The Clone Wars''
+| list3  =
+* ''[[Star Wars: The Clone Wars – Jedi Alliance|Jedi Alliance]]''
+* ''[[Star Wars: The Clone Wars – Lightsaber Duels|Lightsaber Duels]]''
+* ''[[Star Wars: The Clone Wars – Republic Heroes|Republic Heroes]]''
+* ''[[Clone Wars Adventures]]''
+| group4 =  ''The Force Unleashed''
+| list4  =
+* ''[[Star Wars: The Force Unleashed|The Force Unleashed]]''
+* ''[[Star Wars: The Force Unleashed II|The Force Unleashed II]]''
+| group5 =  ''Star Wars Jedi''
+| list5  =
+* ''[[Star Wars Jedi: Fallen Order|Jedi: Fallen Order]]''
+* ''[[Star Wars Jedi: Survivor|Jedi: Survivor]]''
+}}
+
+| group3 = Arcade
+| list3 =
+* ''[[Star Wars (1983 video game)|Star Wars]]'' (1983)
+* ''[[Star Wars: Return of the Jedi (video game)|Return of the Jedi]]''
+* ''[[Star Wars: The Empire Strikes Back (1985 video game)|The Empire Strikes Back]]'' (1985)
+* ''[[Star Wars Arcade|Arcade]]''
+* ''[[Star Wars Trilogy Arcade|Trilogy Arcade]]''
+* ''[[Star Wars: Racer Arcade|Racer Arcade]]''
+* ''[[Star Wars Battle Pod|Battle Pod]]''
+
+| group4 = Educational
+| list4 =
+* ''[[Star Wars: Droid Works|Droid Works]]''
+* ''[[Star Wars Episode I: The Gungan Frontier|Episode I: The Gungan Frontier]]''
+* ''[[Star Wars: Pit Droids|Pit Droids]]''
+* ''[[Star Wars Math: Jabba's Game Galaxy|Math: Jabba's Game Galaxy]]''
+
+| group5 = Racing
+| list5 =
+* ''[[Star Wars Episode I: Racer|Episode I: Racer]]''
+* ''[[Star Wars: Racer Arcade|Racer Arcade]]''
+* ''[[Star Wars: Super Bombad Racing|Super Bombad Racing]]''
+* ''[[Star Wars Racer Revenge|Racer Revenge]]''
+
+| group6 = Role-playing
+| list6 =
+* ''[[Star Wars Galaxies|Galaxies]]''
+** ''[[Star Wars Galaxies: Jump to Lightspeed|Jump to Lightspeed]]''
+* ''[[Star Wars: Uprising|Uprising]]''
+* ''[[Star Wars: Galaxy of Heroes|Galaxy of Heroes]]''
+
+{{navbox|subgroup
+| group1 = ''[[Star Wars: Knights of the Old Republic|Knights of the Old Republic]]''
+| list1 =
+* ''[[Star Wars: Knights of the Old Republic (video game)|Knights of the Old Republic]]''
+* ''[[Star Wars Knights of the Old Republic II: The Sith Lords|II: The Sith Lords]]''
+* ''[[Star Wars: The Old Republic|The Old Republic]]''
+}}
+
+| group7 = Simulation
+| list7 =
+* ''[[Star Wars Episode I: The Gungan Frontier|Episode I: The Gungan Frontier]]''
+* ''[[Star Wars: Tiny Death Star|Tiny Death Star]]''
+* ''[[Star Wars: Squadrons|Squadrons]]''
+{{navbox|subgroup
+| group1 = [[Star Wars: X-Wing (video game series)|''X-Wing'']]
+| list1 =
+* ''[[Star Wars: X-Wing (video game)|X-Wing]]''
+* ''[[Star Wars: TIE Fighter|TIE Fighter]]''
+* ''[[Star Wars: X-Wing vs. TIE Fighter|X-Wing vs. TIE Fighter]]''
+* ''[[Star Wars: X-Wing Alliance|X-Wing Alliance]]''
+}}
+
+| group8 = Strategy
+| list8 =
+* ''[[Star Wars Chess|Chess]]''
+* ''[[Star Wars: Rebellion (video game)|Rebellion]]''
+* ''[[Star Wars: Force Commander|Force Commander]]''
+* ''[[Star Wars: Galactic Battlegrounds|Galactic Battlegrounds]]''
+* ''[[Star Wars: Empire at War|Empire at War]]''
+** ''[[Star Wars: Empire at War: Forces of Corruption|Forces of Corruption]]''
+* ''[[Star Wars: Force Collection|Force Collection]]''
+* ''[[Star Wars Commander|Commander]]''
+* ''[[Star Wars: Force Arena|Force Arena]]''
+
+| group9 = First-person shooter
+| list9 =
+* ''[[Star Wars: Republic Commando|Republic Commando]]''
+* ''[[Star Wars: Tales from the Galaxy's Edge|Tales from the Galaxy's Edge]]''
+{{navbox|subgroup
+| group1 = ''[[Star Wars: Jedi Knight|Jedi Knight]]''
+| list1 =
+* ''[[Star Wars: Dark Forces|Dark Forces]]''
+* ''[[Star Wars Jedi Knight: Dark Forces II|Jedi Knight]]''
+** ''[[Star Wars Jedi Knight: Mysteries of the Sith|Mysteries of the Sith]]''
+* ''[[Star Wars Jedi Knight II: Jedi Outcast|Jedi Knight II: Jedi Outcast]]''
+* ''[[Star Wars Jedi Knight: Jedi Academy|Jedi Academy]]''
+}}
+
+| group10 = Crossovers
+| list10 =
+* ''[[Monopoly Star Wars]]''
+* ''[[Soulcalibur IV]]''
+* ''[[Disney Infinity 3.0]]''
+* ''[[Disney Magic Kingdoms]]''
+* ''[[The Sims 4: Star Wars: Journey to Batuu|The Sims 4: Journey to Batuu]]''
+{{navbox|subgroup
+| group1 = ''[[Lego Star Wars#Video games|Lego]]''
+| list1 =
+* ''[[Lego Star Wars: The Video Game|The Video Game]]''
+* ''[[Lego Star Wars II: The Original Trilogy|II: The Original Trilogy]]''
+* ''[[Lego Star Wars: The Complete Saga|The Complete Saga]]''
+* ''[[Lego Star Wars III: The Clone Wars|III: The Clone Wars]]''
+* ''[[Lego Star Wars: The Force Awakens|The Force Awakens]]''
+* ''[[Lego Star Wars Battles|Battles]]''
+* ''[[Lego Star Wars: Castaways|Castaways]]''
+* ''[[Lego Star Wars: The Skywalker Saga|The Skywalker Saga]]''
+| group2 = ''[[Angry Birds]]''
+| list2 =
+* ''[[Angry Birds Star Wars]]''
+* ''[[Angry Birds Star Wars II]]''
+}}
+
+| group11 = Cancelled games
+| list11 =
+* ''[[Star Wars: Return of the Jedi: Ewok Adventure|Return of the Jedi: Ewok Adventure]]''
+* ''[[Star Wars 1313|1313]]''
+* ''[[Star Wars: Attack Squadrons|Attack Squadrons]]''
+* ''[[Project Ragtag]]''
+
+| below =
+* {{Icon|Category}} [[:Category:Star Wars video games|Category]]
+
+}}<noinclude>
+{{italic title|string=Star Wars}}
+{{collapsible option}}
+[[Category:Star Wars video game navigational boxes|Games]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Sandbox other(view source) (template editor protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars video games.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_video_games"

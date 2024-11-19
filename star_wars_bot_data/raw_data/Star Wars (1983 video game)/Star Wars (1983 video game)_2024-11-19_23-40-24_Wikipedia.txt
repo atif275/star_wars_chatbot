@@ -1,0 +1,339 @@
+1983 video game
+"Star Wars (arcade game)" redirects here. For the 1993 Sega game, see Star Wars Arcade.
+This article needs additional citations for verification. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: "Star Wars" 1983 video game – news · newspapers · books · scholar · JSTOR (August 2024) (Learn how and when to remove this message)
+1983 video gameStar WarsNorth American arcade flyer showing the upright and cockpit cabinetsDeveloper(s)Atari, Inc.Publisher(s)Arcade NA/JP/UK: Atari, Inc.[1][3]SPA: Sega, S.A. SONIC[4] Ports Parker BrothersDomarkBroderbundDesigner(s)Mike HallyProgrammer(s)Greg RiveraNorm AvellarComposer(s)Earl VickersPlatform(s)Arcade, Atari 2600, Atari 5200, Atari 8-bit, ColecoVision, Commodore 64, Amiga, Atari ST, Amstrad CPC, Acorn Electron, BBC Micro, ZX Spectrum, MS-DOS, MacintoshReleaseNA: May 5, 1983[2]JP: May 1983[1]UK: September 1983[3]SPA: 1983[4]Genre(s)Rail shooterMode(s)Single-player
+Star Wars is a first-person rail shooter designed by Mike Hally[5] and released as an arcade video game in 1983 by Atari, Inc.[6] It uses 3D color vector graphics to simulate the assault on the Death Star from the 1977 film Star Wars. There are three connected gameplay sequences: combat against TIE fighters in space, flying across the surface of the Death Star, and the final trench run. The sequence repeats with added complications and the Death Star regenerating for each. The player's X-Wing fighter has a shield which only protects against damage a certain number of times, then the next hit ends the game. Speech synthesis emulates actors from the film.[7][8]
+Developed during the golden age of arcade games, Star Wars has been included on lists of the greatest video games of all time. Home ports were published by Parker Brothers, Domark, and Broderbund. It was followed by a lesser-known arcade sequel, sold as a conversion kit for the original, in 1985: Star Wars: The Empire Strikes Back.
+
+
+Gameplay[edit]
+The first phase: combat vs. TIE fighters. The player's shield can take 6 hits.
+Assuming the role of Luke Skywalker ("Red Five"), the player pilots an X-wing fighter from a first-person perspective. The controls consist of a yoke control with four buttons — two trigger style and two in position to be pressed by the thumbs — each of which fired a laser positioned on the four leading edges of the X-Wings.
+The player does not have to destroy every TIE fighter and gun turret in order to advance through the game; instead, the player must survive for a set length of time, either avoiding or destroying enemies and the shots they fire. The player begins with six shields, one of which is lost for every collision with an enemy or projectile. If the player loses all shields and is hit again, the game ends.
+Each wave of the game consists of three attack phases, culminating in the destruction of the Death Star.
+
+Phase 1[edit]
+In the first phase, the "Imperial March" or another part of John Williams's Star Wars score is briefly played electronically and the player engages in a dogfight with Darth Vader and enemy TIE fighters in outer space near the Death Star. After the TIE fighter waves, when flying towards the Death Star, the yellow grid lines on the Death Star spell out either "May the force be with you" on odd-numbered waves or names of some of the developers on even numbered waves.
+
+Phase 2[edit]
+In the second phase, the player must fly across the surface of the Death Star to reach its equatorial trench. This section is omitted during the first wave of the game. During the second wave the player is attacked by artillery bunkers, while in the third and subsequent waves laser turrets on towers rise to confront the player. The player is awarded a bonus for destroying every turret.
+
+Phase 3[edit]
+In the third phase, the player must navigate the trench until finally firing a proton torpedo for a direct hit on the exhaust port target. If the player is successful, the Death Star explodes and the player is awarded a bonus shield, to a maximum of six (can be set internally for a maximum of eight). Should the player fail to hit the exhaust port, a shield is lost and the player must attempt the trench again. If the player manages to destroy the Death Star without firing at anything but the exhaust port, a bonus is awarded for "using the Force."
+The game then resets to the first phase. Each successive wave greatly increases the difficulty; TIE fighters shoot more often, artillery bunkers and laser towers appear in the second phase, and obstacles appear in the trench during the third. Unlike the movie, where the units shoot beams similar to lasers, the enemy units in this game shoot projectiles resembling fireballs, which give the player a chance of destroying the shots.[6]
+
+Development[edit]
+Development on the game started in 1981 under the title Warp Speed and was initially headed up by Ed Rotberg (who also worked on the vector-based Battlezone).[9] Rotberg left Atari in October 1981, after which Atari signed a licensing agreement with Lucasfilm and finished the game.[9] Focus group testing was conducted on January 24, 1983, by groups of 15-19 year old men, 20-35 year old men, and 17-30 year old women.[10]
+
+Ports[edit]
+Star Wars was converted first by Parker Brothers (with development by Imagic) in 1983 and 1984 to the Atari 2600, Atari 5200, Atari 8-bit computers, ColecoVision, and Commodore 64. The ColecoVision version was programmed by Wendell Brown.[11]
+
+Acorn Electron conversion by Vektor Grafix
+The same game was converted again, in 1987 and 1988, for the Amiga, Atari ST, Amstrad CPC, ZX Spectrum, Acorn Electron and BBC Micro; the game was also converted again for the Atari 8-bits and the Commodore 64. All conversions were developed by UK-based Vektor Grafix (the Atari 8-bit version by Zeppelin Games being an exception) and were published in Europe by Domark. That same year Broderbund acquired the rights to develop Star Wars games from Lucasfilm. Broderbund published the Macintosh, Commodore 64, and MS-DOS versions of the arcade game in North America in 1988, in addition to republishing the Atari ST and Amiga versions in 1989.
+The Amiga and Atari ST allow mouse control and include digitized sound effects. The Macintosh version contains sampled speech from the films, but has no in-game music other than a monophonic theme during the "attract" mode.
+Star Wars also appears in the GameCube game Star Wars Rogue Squadron III: Rebel Strike as a bonus minigame that can be unlocked after completing a certain level or entering a cheat code.  In the United States and some European countries, anyone who pre-ordered the game received a special copy of the game in which Star Wars is immediately unlocked on startup.
+
+Reception[edit]
+The game was Atari's top-selling 1983 arcade release, with Atari producing 12,695 arcade cabinets.[12] In the United States, it topped the Play Meter arcade chart for street locations in October 1983.[13] In Japan, Game Machine listed Star Wars on their November 1, 1983 issue as being the most successful upright/cockpit arcade unit of the month.[14]
+COMPUTE! praised the Atari ST version of Star Wars, calling it "amazing, smoothly animated".[15] The MS-DOS, Amiga, Atari ST, and Commodore 64 versions by Broderbund were reviewed in 1989 in Dragon #145 by Hartley, Patricia, and Kirk Lesser in "The Role of Computers" column. The reviewers gave the game 3 out of 5 stars.[16] Macworld praised the Macintosh version's gameplay, stating that it has "fast-paced action" and is "extremely challenging in higher levels". The magazine also praised the sound effects and 3D graphics, stating that the latter "enhance the game's action and excitement". Macworld criticized the master disk-based copy protection, and the game only having three playable scenarios with "limited" replay value.[17]
+
+Accolades[edit]
+In 1995, Flux magazine ranked the game 61st on their "Top 100 Video Games."[18] In 1996, Next Generation listed the arcade version as number 58 on their "Top 100 Games of All Time". Citing "Awesome vector graphics, multiple triggers, a deluxe cabinet with powerful speakers in the back, [and] digitized voices", they ventured that it was "Probably the best licensed game ever."[19] In 1999, Next Generation listed Star Wars as number 24 on their "Top 50 Games of All Time", commenting that, "Besides giving you the opportunity to reenact what many of us consider to be the greatest cinematic experience of our youth, Star Wars delivered fast-shooting gameplay with all the subtleties, and the combination of tight control and vector graphics make it equally fun today."[20] In 2001 it was voted one of the top 100 arcade games of all time by the members of Killer List of Videogames.[21]
+
+Legacy[edit]
+Star Wars arcade machines can be converted into The Empire Strikes Back via a conversion kit.[6]
+As mentioned above, a complete emulation of Star Wars, along with The Empire Strikes Back and Return of the Jedi is included as bonus content for Star Wars Rogue Squadron III: Rebel Strike.
+In October 2019, Tastemakers LLC's Arcade1up division released a 3/4 scale recreation of the original Atari arcade cabinet featuring emulated versions of the coin-op Star Wars arcade, The Empire Strikes Back and Return of the Jedi games.
+
+High scores[edit]
+In 1984 Robert Mruczek scored 300 million points in 49 hours of gameplay (the world record for an individual) and in 2005, Brandon Erickson set a world endurance record of 54 hours on a single credit (with a score of 283 million).[22]  In June 1985 Flavio Tozzi, Dave Roberts and Mike Ohren played as a team in turns for five days, two hours and 26 minutes on a single credit to attain the world record score of 1,000,000,012 points. It was verified in the September 1985 edition of the Computer and Video Games. Their efforts raised money for a local charity.[23] The score counter of this game "turns over" at 100 million points.
+It was decided to put the machines on a harder setting for the annual Twin Galaxies International Scoreboard/Guinness Book Masters Tournament: initial shields and no bonus shields. In the 1986 Tournament, David Palmer scored 31,660,614 points in about 7 hours, a score which was published in the Guinness Book of World Records and remains the world record to this day.[24]
+
+References[edit]
+
+
+^ a b "Star Wars". Media Arts Database (in Japanese). Agency for Cultural Affairs. Retrieved 31 May 2021.
+
+^ "Star Wars (Registration Number PA0000428109)". United States Copyright Office. Retrieved 31 May 2021.
+
+^ a b "Arcade Action". Computer and Video Games. No. 24 (October 1983). United Kingdom: EMAP. 16 September 1983. pp. 30–1.
+
+^ a b "Video Game Flyers: Star Wars (Spain)". The Arcade Flyer Archive. Retrieved 31 May 2021.
+
+^ "Star Wars". arcade-history.com. Retrieved 2014-06-26.
+
+^ a b c "Star Wars - Atari (1983)". The International Arcade Museum. Retrieved 2014-06-24.
+
+^ Collins, Karen (2008). Game Sound: An Introduction to the History, Theory, and Practice of Video Game Music and Sound Design. Cambridge, Massachusetts: MIT Press. p. 19. ISBN 978-0-262-03378-7.
+
+^ Lambie, Ryan (July 12, 2022). "Remembering Atari's Star Wars 1983 coin-op: a masterpiece of arcade tech". Wireframe magazine. Archived from the original on 22 September 2022. Retrieved 22 September 2022.
+
+^ a b "Army Armed with Quarters!". Next Generation. No. 26. Imagine Media. February 1997. p. 49.
+
+^ Guynes & Hassler-Forest 2018, pp. 92.
+
+^ "Colecovision Game Index/Star Wars". Colecovision.dk. Retrieved 2014-06-26.
+
+^ "Production Numbers" (PDF). Atari. 1999. Archived from the original (PDF) on May 10, 2013. Retrieved September 12, 2013.
+
+^ "Play Meter's Equipment Poll: Top Videos". Play Meter. November 15, 1983.
+
+^ "Game Machine's Best Hit Games 25 - アップライト, コックピット型TVゲーム機 (Upright/Cockpit Videos)". Game Machine (in Japanese). No. 223. Amusement Press, Inc. 1 November 1983. p. 33.
+
+^ Plotkin, David (July 1988). "ST Star Wars". Compute!. p. 51. Retrieved 10 November 2013.
+
+^ Lesser, Hartley; Lesser, Patricia; Lesser, Kirk (May 1989). "The Role of Computers". Dragon (145): 44–53.
+
+^ Schwartz, Steven (February 1990). "Star Wars 1.0 Review". Macworld. Mac Publishing. p. 213.
+
+^ "Top 100 Video Games". Flux (4): 31. April 1995.
+
+^ "Top 100 Games of All Time". Next Generation. No. 21. Imagine Media. September 1996. p. 51.
+
+^ "Top 50 Games of All Time". Next Generation. No. 50. Imagine Media. February 1999. p. 77.
+
+^ "The Top Coin-Operated Videogames of all Times". The International Arcade Museum. Retrieved 2014-06-25.
+
+^ "Yale Alumni Magazine: Arts & Culture". Archived from the original on 2006-08-23.
+
+^ "Alien Bashing Record". Computer and Video Games. No. 47. September 1985. p. 119.
+
+^ "1987 Guinness Book of World Records".
+
+
+Works cited[edit]
+Guynes, Sean; Hassler-Forest, Dan, eds. (2018). Star Wars and the History of Transmedia Storytelling. Amsterdam University Press. ISBN 9789462986213.
+External links[edit]
+Star Wars at the Killer List of Videogames
+Star Wars at the Arcade History database
+Star Wars at MobyGames
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar Wars original trilogyFilmsTheatrical
+Star Wars (1977)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Television
+Holiday Special (1978)
+Caravan of Courage (1984)
+The Battle for Endor (1985)
+Characters
+Admiral Ackbar
+Admiral Piett
+Bib Fortuna
+Boba Fett
+C-3PO
+Chewbacca
+Darth Vader
+R2-D2
+Grand Moff Tarkin
+Greedo
+Han Solo
+Jabba the Hutt
+Lando Calrissian
+Princess Leia Organa
+Luke Skywalker
+Mon Mothma
+Obi-Wan Kenobi
+Emperor Palpatine
+Wedge Antilles
+Yoda
+Novelizations
+Star Wars: From the Adventures of Luke Skywalker
+The Empire Strikes Back
+Return of the Jedi
+Related novels
+Splinter of the Mind's Eye
+
+Soundtracks
+Star Wars
+"Main Title"
+The Empire Strikes Back
+"The Imperial March"
+Return of the Jedi
+"Ewok Celebration"
+Video gamesEpisode IV
+Star Wars (1983)
+Star Wars (1987)
+Star Wars (1991)
+Super Star Wars (1992)
+Episode V
+The Empire Strikes Back (1982)
+The Empire Strikes Back (1985)
+The Empire Strikes Back (1992)
+Super Star Wars: The Empire Strikes Back (1993)
+Episode VI
+Return of the Jedi: Death Star Battle (1983)
+Return of the Jedi: Ewok Adventure (cancelled)
+Return of the Jedi (1984)
+Super Star Wars: Return of the Jedi (1994)
+Other
+Jedi Arena (1983)
+Star Wars Arcade (1993)
+Yoda Stories (1997)
+Star Wars Trilogy Arcade (1998)
+Flight of the Falcon (2003)
+Star Wars Trilogy: Apprentice of the Force (2004)
+Lego Star Wars II: The Original Trilogy (2006)
+
+Authority control databases: National FranceBnF data
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_(1983_video_game)&oldid=1254990681"

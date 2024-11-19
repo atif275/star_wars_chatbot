@@ -1,0 +1,305 @@
+1996 video game
+1996 video gameStar Wars: Shadows of the EmpireNorth American PC cover artDeveloper(s)LucasArtsPublisher(s)Nintendo (N64)LucasArts (PC)Director(s)Mark Haigh-HutchinsonDesigner(s)Jon KnolesProgrammer(s)Eric JohnstonMark Haigh-Hutchinson
+Mark BlattelArtist(s)Jon KnolesComposer(s)Joel McNeelyJohn WilliamsSeriesStar Wars: Shadows of the EmpirePlatform(s)Nintendo 64, WindowsReleaseNintendo 64NA: December 2, 1996PAL: March 1, 1997JP: June 14th, 1997[1]
+WindowsNA: September 9, 1997[3]PAL: February 3, 1998[2]Genre(s)Third-person shooterMode(s)Single-player
+Star Wars: Shadows of the Empire is a third-person shooter video game developed by LucasArts and published by Nintendo for the Nintendo 64. A port for Windows was released by LucasArts in 1997. It is primarily a third-person shooter, with multiple types of vehicular combat sequences.
+The player controls the mercenary Dash Rendar to help Luke Skywalker and rescue Princess Leia from Prince Xizor. It is part of the Star Wars: Shadows of the Empire multimedia project and has a backstory between The Empire Strikes Back and Return of the Jedi. Tracks from the multimedia project's soundtrack are in the musical score. The game received mixed reviews from critics. Shadows of the Empire was the third-best-selling Nintendo 64 game for 1997, with more than one million copies sold.
+
+
+Gameplay[edit]
+Protagonist Dash Rendar rides a swoop bike in a high-speed chase sequence.
+Star Wars: Shadows of the Empire plays primarily as a third-person shooter. Players control the protagonist, Dash Rendar. His blaster pistol recharges after each shot, and he can pick up additional powerups for the gun. In later levels, Rendar acquires a jetpack to traverse larger gaps. The jetpack can also be used underwater in the sewer level. He has limited health, which can be replenished with health packs located throughout the game. The player is given a finite amount of lives to complete the game. Additional lives can be acquired, however if the player runs out of lives a game over sequence occurs. Each level is timed and challenge points are awarded for performing specific actions or finding hidden tokens, to unlock rewards.[4]
+The game features other non-shooter elements. In the opening level, Rendar pilots a snowspeeder in defense of the Rebel base on Hoth. Rendar controls the turret of his ship, the Outrider, in 360 degree space battles to destroy a specific number of enemy ships. In other space sequences, he pilots the ship, destroying targets with its forward cannons. In one sequence, Rendar makes a high-speed chase on swoop bikes, controlling the swoop and attack to eliminate an enemy gang.[5]
+
+Plot[edit]
+The story is divided into four chapters. "Part I: Escape from Echo Base" begins shortly before the battle of Hoth, as Dash Rendar and his droid co-pilot, Leebo, arrive at Echo Base to deliver supplies. He briefly talks with Han Solo, who gets him temporary clearance to fly with Rogue Squadron. Dash pilots a snowspeeder into battle, and returns to Echo Base when the shield generator is destroyed, just as the Millennium Falcon leaves. He makes his way through the base, attempting to return to his ship, the Outrider. Dash encounters several wampas on the way, and has to fight an AT-ST, but eventually makes it back to Leebo and The Outrider, and they escape a Star Destroyer through an asteroid field.
+"Part II: In Search of Boba Fett" begins after the end of The Empire Strikes Back, as Dash searches for Boba Fett, who holds Han Solo, frozen in carbonite. He hunts and battles IG-88, who is attempting to repair his ship on Ord Mantell after an altercation with Fett. The droid tells him that Fett is hiding on a moon of the planet Gall. Dash finds Fett, and damages his ship, the Slave I, but Fett escapes. Believing that the Emperor will let him take Darth Vader's place if Skywalker is killed, Prince Xizor orders Jabba the Hutt to kill Luke Skywalker.
+In "Part III: Hunting the Assassins", Jabba sends a group of swoop bikers to Obi-Wan Kenobi's home, where Luke is practicing his Jedi skills. Dash races them to Kenobi's, and eliminates all members of the gang. Luke informs Dash of a secret imperial supercomputer aboard the Imperial Freighter Suprosa, containing unknown important Imperial construction plans for the Death Star II. Dash steals the computer, and battles with a cargo droid in a hangar.
+"Part IV: Lair of the Dark Prince" begins with Luke, Lando Calrissian, Chewbacca, and Dash infiltrating Xizor's palace on Coruscant to save Princess Leia, whom Xizor has taken captive. Dash enters the palace through the underground sewer system, and battles an enormous dianoga, before entering the palace itself. While in the palace Dash plants thermal detonators in an effort to destroy it before Xizor summons his droid, which Dash quickly disposes of. After defeating the droid, Xizor flees to his Skyhook space station. Xizor's forces engage in battle with the Rebellion, but during the conflict an Imperial Star Destroyer arrives firing on both parties. The conflict turns as the Star Destroyer engages Xizor and his forces. Utilizing this distraction, Dash destroys the Skyhook's outer defenses and proceeds to fly inside the station, destroying its core. Dash is presumably killed in the blast, along with Xizor.
+A short pre-credits scene shows Luke and Leia on Tatooine, mourning Dash's death. If the game is completed on medium or higher difficulty levels, this is followed by an additional scene of Dash and Leebo, who had jumped to hyperspace to escape the blast. Leebo questions Dash's decision to keep the illusion they had died in the Skyhook's destruction, to which Dash says, "It's good to be remembered as a martyr without actually being dead, wouldn't you say?"
+
+Development[edit]
+
+
+There was considerable pressure to finish the game in time for the Christmas 1996 deadline. This reality meant many, many late nights, with some team members regularly working over 100 hours every week for the best part of a year. [...] We had to release our game shortly after launch of the machine, [and so] were under more pressure than might usually have been encountered.
+
+
+Shadows of the Empire project lead Mark Haigh-Hutchinson[5]
+
+The work on Shadows of the Empire project started in late 1994 with the idea of making a side story to the movies. After dismissing the use of the main characters from the movies as the playable character of the new game, which gave the developers more freedom with the game and story,[6]: 6–7  they built on a minor character from the book, Dash Rendar. He has many similarities to Han Solo, including a ship, the Outrider, which bears a close resemblance to Solo's Millennium Falcon.[7] Jon Knoles, who was the game's senior artist and animator and previously worked on other LucasArts games for PC and SNES, is credited with bringing the idea of Shadows of the Empire and placing it between the films The Empire Strikes Back and Return of the Jedi.[5][6]: 13 
+LucasArts used the level editor of the Jedi engine, previously used on its games Star Wars: Dark Forces and Outlaws, to create the game's 3D environments. The game was programmed in C language.[5] The game was originally planned to have 19 levels, Nintendo Power reported a reduction to 12 levels,[8] and the final release has 10 levels.[9][5]
+LucasArts' choice to be an early adopter of the Nintendo 64 came from what company leaders believed were missed opportunities for revenue on game consoles.[10][5] When work began on Shadows of the Empire, the Nintendo 64 hardware had not been finalized by Silicon Graphics (SGI) and Nintendo. Therefore, SGI approximated the console's performance and functionality profile using a US$140,000 SGI Onyx supercomputer with the RealityEngine2 graphics subsystem with the Performer 3D API — the architecture which had originally inspired SGI's design of the Nintendo 64.[8] Two LucasArts developers already had extensive experience with the SGI platform, which eased the prototyping of the game for approximately 18 months until the Nintendo 64 hardware was finalized. Eventually, Nintendo 64 hardware cards were released for SGI Indy workstations, and given to the team to replace the software-based profile on Onyx.[10][5] Because of the team's SGI expertise and the Nintendo 64's design heritage from the Onyx, they ported the game to the console in three days and continued development on Indy, while still performing large environmental precalculations on Onyx.[5] For a prototype controller with which to test the game, they were delivered a modified SNES controller with a primitive analog joystick and Z trigger, designed by Konami. For maximal secrecy under strict nondisclosure agreement, the core team was not allowed to speak to anyone else about the hardware or the project, and the controller prototype was concealed within a cardboard box that the team members could place their hands into.[10][5]
+During development, Shigeru Miyamoto, senior marketing director of Nintendo, suggested that Dash be more animated. He suggested Rendar could become restless when waiting for the player to control him, and more animated in how he holds his weapons.[6]: 50  Motion capture was done at LucasArts's sister company Industrial Light & Magic (ILM). The recorded animations proved to be unusable, and had to be redone manually using keyframes in Alias Power Animator.[5] Music development began with MIDI approximations of the original film scores by composer John Williams. The team believed that MIDI-sequenced synthesis did not appropriately capture the essence of the music, and switched to digital samples of the original music. As part of the Shadows of the Empire multimedia project, a full soundtrack was composed by Joel McNeely and recorded with the Royal Scottish National Orchestra.[11] Soundtrack samples were used in both versions of the game, with many full tracks in the Windows version. For the console version, due to limited cartridge space, the score was sampled down to 16-bit at 11 kHz in mono. After some discussion, Nintendo agreed to increase the cartridge space from 8 MB to 12 MB, giving the developers enough room to sample roughly 15 minutes of music on the cartridge. It is unique among Nintendo 64 games for using a digitized orchestral soundtrack, instead of synthesized music like that in Star Wars: Rogue Squadron.[5] John Cygan voices the game's protagonist, Dash Rendar. Cygan reprises his role in Star Wars: X-Wing Alliance. His droid, Leebo, is voiced by Tom Kane. Luke Skywalker is voiced by Bob Bergen, official audio double for Mark Hamill. Prince Xizor, the game's primary antagonist, is voiced by Nick Tate.[12]
+Because of the much greater storage space available with a PC, LucasArts added full motion video (FMV) cinematic sequences and a number of additional speech clips to the Windows version. According to Knowles, when working on the Nintendo 64 version, the development team could have adapted the Windows version's FMV sequences into animated cutscenes using the game engine (which would have substantially lower quality than FMV, but use only a tiny fraction of the storage space), but this would have severely delayed the game's release, so they used just still images for the Nintendo 64 version's cutscenes.[13] When supplemented with a 3D acceleration card, the Windows version runs at a resolution of 640 x 480 pixels. The Nintendo 64 version runs at a 320 x 240 resolution with hardware based blending and anti-aliasing features to make the difference in resolution less obvious.[13]
+After the game's demonstration at the 1996 Electronic Entertainment Expo met with mixed reactions, LucasArts canceled its plans to release it with the Nintendo 64 North American launch, postponing it until December to give the production team a few more months for quality.[14]
+
+Release[edit]
+Shadows of the Empire was released on December 2, 1996, for the Nintendo 64, three months after the console's launch.[15] It was released in Japan on June 14, 1997.[16] With the developer reporting more than one million copies sold by 1997,[5] It is the third top-selling Nintendo 64 game for that year (September 1996 to August 1997)[17] and the third top-selling game on any system for the 1996 Christmas shopping season.[18] A version for Windows 95 was released on September 17, 1997. In coming decades, compatibility problems arose,[19][20] so the game was re-released for 64-bit Windows systems on May 3, 2016, through Good Old Games.[21]
+On July 26, 2019, the Nintendo 64 version was re-released physically in both a standard and Collector's Edition in limited quantities by Limited Run Games.[22]
+
+Reception[edit]
+ReceptionAggregate scoreAggregatorScoreN64PCGameRankings73.61%[23]62%[24]Review scoresPublicationScoreN64PCAllGame[25]Electronic Gaming Monthly7.875/10[26]GameFan90/100[a]GameRevolutionC+[28]GameSpot7.1/10[29]5.8/10[4]IGN6.5/10[30]N64 Magazine78%[31]Next Generation[35]Nintendo Life6/10[32]Nintendo Power4.35/5[33]PC Zone88/100[34]Science Fiction WeeklyB+[36]
+Shadows of the Empire has received mixed reviews from critics. While the opening Battle of Hoth sequence received praise, the other levels were deemed inferior in design.[26][29][30][35] Some critics specified that though the different game styles add variety, none of them offered anything new or were executed well.[30][35] The third-person shooter stages (which comprise the majority of the game) drew the strongest criticism, with reviews describing poor controls[26][29][30][37] and camera angles which either give a cripplingly limited view or block the action with Dash's own body.[26][29] Reviewers often praised the game's polygonal graphics as being convincing enough to affect the player's mood.[26][29][30][37]
+A reviewer for Next Generation remarked that the cartridge format was insufficient for a game of this type, resulting in issues — the lack of fluidity in the sewer waters, and the frequent looping of the music — which could have been easily solved with the greater storage capacity of CD. Chiefly criticizing the multi-genre gameplay, he said the game was especially disappointing in light of its great potential.[35] Doug Perry of IGN similarly said that "we were disappointed again and again at this game's terrible control, its mediocre gameplay, and the overall knowledge that, once having finished it, you knew that the developers from LucasArts could have orchestrated a much better piece of videogaming."[30] Writing in GamePro, Scary Larry highly praised the soundtrack, but concluded that the issues with the gameplay made it a must-have for Star Wars fans but a poor choice for anyone else.[37] Unlike many other critics, Shawn Smith of Electronic Gaming Monthly asserted that all the gameplay styles in Shadows of the Empire are done extremely well, and said it was the best Star Wars game he had played on either console or PC. The other three reviewers for EGM were less enthusiastic, with Sushi-X in particular summarizing the game as "a poor first-person shooter on top of an awesome Hoth battle sequence".[26] GameSpot's John Broady claimed that "...the control, camera angles, and frustrating save feature keep it from reaching its full potential".[29]
+Most critics were amazed by the Battle of Hoth level, particularly its success in recreating the scene from The Empire Strikes Back as an interactive experience.[26][29][30][37] The month prior to reviewing the game, EGM's lead editorial hailed this level as a watershed moment for movie-to-game adaptations, anticipating a new era in which film studios would take into account prospective game adaptations when making a movie.[38]
+EGM named Shadows of the Empire a runner-up for Nintendo 64 Game of the Year, behind Super Mario 64. Though noting little competition for this category, because only eight Nintendo 64 games were released in the US in 1996, they called the game "a tour-de-force that all Star Wars fans must check out". They also named it a runner-up for Best Music, behind Wipeout XL.[39]
+In a retrospective review, Allgame's Scott Alan Marriott criticized the shooting sequences as "rather boring, probably due to the less involving third-person perspective".[25]
+
+References[edit]
+
+
+^ IGN staff (February 28, 1997). "N64 Launches in Europe Saturday". IGN. Retrieved October 6, 2010.
+
+^ "Star Wars: Shadows of the Empire on IGN". IGN. Archived from the original on February 21, 2002. Retrieved September 18, 2009.
+
+^ "Online Gaming Review". February 7, 1998. Archived from the original on February 7, 1998. Retrieved April 16, 2023.
+
+^ a b Gerstamann, Jeff (October 9, 1997). "Shadows of the Empire Review". GameSpot. Retrieved March 6, 2017.
+
+^ a b c d e f g h i j k l Haigh-Hutchinson, Mark (April 6, 2009). "Classic Postmortem: Star Wars: Shadows Of The Empire". Gamasutra. Retrieved March 6, 2017.
+
+^ a b c Boyer, Crispin. Shadows of the Empire Strategy Guide. Electronic Gaming Monthly.
+
+^ "NG Alphas: Shadows of the Empire" (PDF). Next Generation. No. 23. Imagine Media. November 1996. pp. 127–8.
+
+^ a b "Star Wars Shadows of the Empire". Nintendo Power. Vol. 83. April 1996. pp. 10–15.
+
+^ "Star Wars: Shadows of the Empire" (PDF). Electronic Gaming Monthly. No. 88. Ziff Davis. November 1996. p. 192.
+
+^ a b c Smith, Rob (2008). Rogue Leaders: The Story of LucasArts. Chronicle Books. ISBN 978-0-8118-6184-7.
+
+^ McNeely, Joel; et al. (Royal Scottish National Orchestra) (1996). Star Wars: Shadows of the Empire Official Soundtrack (Media notes). Varèse Sarabande.
+
+^ "Shadows of the Empire cast". IMDb. Retrieved March 12, 2017.
+
+^ a b Kaiafas, Tasos; Hsu, Dan (January 1998). "Ask Someone Who Knowles". Electronic Gaming Monthly. No. 102. Ziff Davis. p. 144.
+
+^ "In the Studio". Next Generation. No. 20. Imagine Media. August 1996. p. 17.
+
+^ I. G. N. Staff (October 18, 1996). "Cruis'n USA is Delayed". IGN. Retrieved February 5, 2024.
+
+^ "スター・ウォーズ 帝国の影 [NINTENDO64] / ファミ通.com". www.famitsu.com. Retrieved July 26, 2018.
+
+^ "Nintendo 64". Electronic Gaming Monthly 1998 Video Game Buyer's Guide. March 1998. p. 45. ISSN 1071-5290.
+
+^ "Interview with Howard Lincoln". Next Generation. No. 29. Imagine Media. May 1997. p. 47.
+
+^ "Star Wars – Shadows of the Empire". Play Old PC Games. February 10, 2015. Retrieved March 6, 2017.
+
+^ Roberts, Samuel (March 24, 2016). "Why we need these old Star Wars games on PC". PC Gamer. Retrieved March 6, 2017.
+
+^ Grayson, Nathan (May 4, 2016). "I Can Finally Play Star Wars Shadows of the Empire Whenever I Want". Kotaku. Retrieved March 6, 2017.
+
+^ Kane, Alex (July 24, 2019). "Limited Run Games Gives Shadows of the Empire and The Empire Strikes Back the Cartridge Rereleases They Deserve". StarWars.com. Archived from the original on July 24, 2019. Retrieved October 29, 2019.
+
+^ "Star Wars: Shadows of the Empire review score". Archived from the original on May 4, 2019.
+
+^ "Star Wars: Shadows of the Empire review score". Archived from the original on May 20, 2019.
+
+^ a b Marriott, Scot Alan. "Star Wars: Shadows of the Empire – Review". Allgame. Archived from the original on February 15, 2010. Retrieved July 18, 2013.
+
+^ a b c d e f g "Review Crew: Star Wars: Shadows of the Empire". Electronic Gaming Monthly. No. 91. Ziff Davis. February 1997. p. 57.
+
+^ "Viewpoint". GameFan. Vol. 5, no. 2. January 1997. pp. 28–30. Retrieved June 29, 2021.
+
+^ "Shadows of the Empire review". Game Revolution. June 6, 2004. Archived from the original on May 27, 2016. Retrieved March 6, 2017.
+
+^ a b c d e f g Broady, John (October 9, 1997). "Star Wars: Shadows of the Empire Review". GameSpot. Retrieved July 18, 2013.
+
+^ a b c d e f g Perry, Doug (December 9, 1996). "Star Wars: Shadows of the Empire review". IGN. Retrieved March 6, 2017.
+
+^ Ashton, James (April 1997). "Shadows of the Empire". N64 Magazine. No. 1. Future Publishing. pp. 46–51.
+
+^ O'Neill, Jamie (December 1, 2009). "Star Wars: Shadows of the Empire retro review". Nintendo Life. Retrieved March 6, 2017.
+
+^ "Nintendo Power". Nintendo Power. January 1997.
+
+^ "PC Zone (UK)". PC Zone. August 2001.
+
+^ a b c d "Shadows of the Empire". Next Generation. No. 26. Imagine Media. February 1997. pp. 118, 120.
+
+^ Engler, Craig E. (1997). "Game Reviews: Star Wars: Shadows of the Empire". Science Fiction Weekly. Archived from the original on March 25, 2009. Retrieved January 22, 2023.
+
+^ a b c d "Nintendo 64 ProReview: Star Wars: Shadows of the Empire". GamePro. No. 99. IDG. December 1996. pp. 108–9.
+
+^ Funk, Joe (January 1997). "It Is your Des-s-s-stiny". Electronic Gaming Monthly. No. 90. Ziff Davis. p. 6.
+
+^ "The Best of '96". Electronic Gaming Monthly. No. 92. Ziff Davis. March 1997. pp. 84–90.
+
+
+Notes[edit]
+
+
+^ In GameFan's review, three critics scored Star Wars: Shadows of the Empire differently: 89, 91, 90.[27]
+
+
+Further reading[edit]
+Lockhard, Nathan (May 1, 1997). "Star Wars: Shadows of the Empire". 3-2-1 Contact. Children's Television Workshop. p. 28. ISSN 0195-4105.
+External links[edit]
+"Shadows of the Empire". LucasArts. Archived from the original on February 5, 2007. Retrieved February 5, 2022.
+"Shadows of the Empire". Nintendo (in Japanese). Retrieved February 5, 2022.
+Star Wars: Shadows of the Empire at MobyGames
+Star Wars: Shadows of the Empire (video game) on Wookieepedia, a Star Wars wiki
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+Authority control databases: National FranceBnF data
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Shadows_of_the_Empire_(video_game)&oldid=1255437689"

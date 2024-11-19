@@ -1,0 +1,78 @@
+You do not have permission to edit this page, for the following reasons:This page is currently semi-protected so that onlyestablished,registered userscan edit it.Why is the page protected?While most articles can be edited by anyone,semi-protectionis sometimes necessary to preventvandalismto popular pages.The reason for protection can be found in theprotection log. If there are no relevant entries in the protection log, the page may have been moved after being protected.What can I do?If you have a user account,log infirst. If you do not yet have an account, you maycreate one; after4 days and 10 edits, you will be able to edit semi-protected pages.Discuss this pagewith others.For move-protected pages, seerequested moves.Request that the page's protection level be reduced.Find out more about how to get started editing Wikipedia.If you have noticed an error or have a suggestion for asimple, non-controversial change, you can submit an edit request by clicking the button below and following the instructions. Anestablished usermay then make the change on your behalf. Please checkthe talk pagefirst in case the issue is already being discussed.Submit an edit requestIf you wrote any text, please save it temporarily to your device until you can edit this page.This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+ | name  = Star Wars Legends novels
+ | title = ''[[Star Wars Legends]]'' novels (1976–2014)
+ | state = {{{state<includeonly>|collapsed</includeonly>}}}
+ | bodyclass = hlist
+
+<!-- These works are listed CHRONOLOGICALLY (NOT by in-universe era) to preserve a real-world perspective. A link to the full list of works in in-universe order is at the bottom of the template. -->
+
+   | group1 = Film novelizations
+   | list1 =
+* ''[[Star Wars: From the Adventures of Luke Skywalker|From the Adventures of Luke Skywalker]]'' (1976)
+* ''[[The Empire Strikes Back (novel)|The Empire Strikes Back]]'' (1980)
+* ''[[Return of the Jedi (novel)|Return of the Jedi]]'' (1983)
+* ''[[Star Wars: Episode I – The Phantom Menace (novel)|Episode I – The Phantom Menace]]'' (1999)
+* ''[[Star Wars: Episode II – Attack of the Clones (novel)|Episode II – Attack of the Clones]]'' (2002)
+* ''[[Star Wars: Episode III – Revenge of the Sith (novel)|Episode III – Revenge of the Sith]]'' (2005)
+* ''[[Star Wars: The Clone Wars (novel)|The Clone Wars]]'' (2008)
+
+   | group2 = Series
+   | list2 =
+* ''[[The Han Solo Adventures]]'' (1979–80)
+* ''[[The Lando Calrissian Adventures]]'' (1983)
+* ''[[Thrawn trilogy|Thrawn]]'' (1991–98)
+* ''[[Jedi Prince series|Jedi Prince]]'' (1992–93)
+* ''[[Jedi Academy trilogy|Jedi Academy]]'' (1994)
+* ''[[Callista trilogy]]'' (1995–97)
+* ''[[Young Jedi Knights]]'' (1995–98)
+* ''[[The Black Fleet Crisis]]'' (1996–98)
+* ''[[Star Wars: X-wing (book series)|X-wing]]'' (1996–12)
+* ''[[Galaxy of Fear]]'' (1997–98)
+* ''[[The Han Solo Trilogy]]'' (1997–98)
+* ''[[Star Wars: Jedi Apprentice|Jedi Apprentice]]'' (1999–02)
+** ''[[The Rising Force]]''
+* ''[[The New Jedi Order]]'' (1999–03)
+* ''[[Jedi Quest]]'' (2001–04)
+* ''[[The Dark Nest trilogy|Dark Nest]]'' (2004)
+* ''[[Star Wars Republic Commando (series)|Republic Commando]]'' (2004–09)
+* ''[[Star Wars: The Last of the Jedi|The Last of the Jedi]]'' (2005–07)
+* ''[[Legacy of the Force]]'' (2006–08)
+* ''[[Fate of the Jedi]]'' (2009–12)
+
+{{Navbox|subgroup|
+   | group3 = ''[[Star Wars: The Old Republic|The Old Republic]]'' series
+   | list3 =
+* ''[[Star Wars: The Old Republic: Fatal Alliance|Fatal Alliance]]'' (2010)
+* ''[[Star Wars: The Old Republic: Revan|Revan]]'' (2011)
+* ''[[Star Wars: The Old Republic: Annihilation|Annihilation]]'' (2012)
+}}
+
+   | group3 = Standalone
+   | list3 =
+* ''[[Splinter of the Mind's Eye]]'' (1978)
+* ''[[The Truce at Bakura]]'' (1993)
+* ''[[The Courtship of Princess Leia]]'' (1994)
+* ''[[The Crystal Star]]'' (1994)
+* ''[[The New Rebellion]]'' (1996)
+* ''[[Star Wars: Shadows of the Empire|Shadows of the Empire]]'' (1996)
+* ''[[I, Jedi]]'' (1998)
+* ''[[Rogue Planet (novel)|Rogue Planet]]'' (2000)
+* ''[[Cloak of Deception]]'' (2001)
+* ''[[The Approaching Storm]]'' (2002)
+* ''[[A Forest Apart]]'' (2003)
+* ''[[Tatooine Ghost]]'' (2003)
+* ''[[Survivor's Quest]]'' (2004)
+* ''[[Labyrinth of Evil]]'' (2005)
+* ''[[Dark Lord: The Rise of Darth Vader]]'' (2005)
+* ''[[Allegiance (novel)|Allegiance]]'' (2007)
+* ''[[Millennium Falcon (novel)|Millennium Falcon]]'' (2008)
+* ''[[Death Troopers]]'' (2009)
+* ''[[Star Wars: Scoundrels|Scoundrels]]'' (2012)
+* ''[[Crucible (Denning novel)|Crucible]]'' (2013)
+
+ | below = [[List of Star Wars books|Full list of ''Star Wars'' books]]
+
+}}<noinclude>
+{{DISPLAYTITLE:Template:''Star Wars Legends'' novels}}
+{{Documentation}}
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Documentation(view source) (template editor protected)Template:Documentation subpage(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Pp-template(view source) (template editor protected)Template:Replace(view source) (protected)Template:Sandbox other(view source) (template editor protected)Template:Star Wars Legends novels/doc(edit)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Documentation(view source) (template editor protected)Module:Documentation/config(view source) (template editor protected)Module:Documentation/styles.css(view source) (template editor protected)Module:Effective protection expiry(view source) (protected)Module:Effective protection level(view source) (protected)Module:File link(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:Protection banner(view source) (template editor protected)Module:Protection banner/config(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars Legends novels.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_Legends_novels"

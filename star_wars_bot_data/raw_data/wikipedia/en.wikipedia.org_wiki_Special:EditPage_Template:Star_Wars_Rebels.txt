@@ -1,0 +1,74 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{navbox
+| name      = Star Wars Rebels
+| title     = ''[[Star Wars Rebels]]''
+| state     = {{{state|autocollapse}}}
+| bodyclass = hlist
+
+| group1    = [[List of Star Wars Rebels episodes|Episodes]]
+| list1     =
+* "[[Twin Suns]]"
+
+| group2    = Novels
+| list2     =
+* ''[[Star Wars: A New Dawn|A New Dawn]]'' (2014)
+* ''[[Servants of the Empire]]'' (2014–2015)
+{{Navbox|subgroup
+        | group1 = [[Grand Admiral Thrawn|''Thrawn'']]
+        | list1  =
+* ''[[Star Wars: Thrawn|Thrawn]]'' (2017)
+* ''[[Thrawn: Alliances]]'' (2018)
+* ''[[Thrawn: Treason]]'' (2019)
+* ''[[Thrawn Ascendancy]]'' (2020–2021)
+}}
+
+| group3    = [[List of Star Wars Rebels characters|Characters]]
+| list3     = {{Navbox|subgroup
+        | group1 = Main
+        | list1  =
+* [[Ezra Bridger]]
+* [[Kanan Jarrus|Kanan Jarrus (Caleb Dume)]]
+* [[Captain Rex|Captain/Commander Rex (CT-7567)]]
+* [[Hera Syndulla]]
+* [[Grand Admiral Thrawn|Grand Admiral Thrawn (Mitth'raw'nuruodo)]]
+* [[Sabine Wren]]
+
+        | group2 = Recurring
+        | list2  = {{Navbox|subgroup
+        | group1 = [[Rebellion (Star Wars)|Rebellion]]
+        | list1  =
+* [[Wedge Antilles]]
+* [[C-3PO]]
+* [[R2-D2]]
+* [[Mon Mothma]]
+* [[Bail Organa]]
+* [[Princess Leia|Princess Leia Organa]]
+* [[Ahsoka Tano]]
+        | group2 = [[Galactic Empire (Star Wars)|Empire]]
+        | list2  =
+* [[Palpatine|Emperor Sheev Palpatine / Darth Sidious]]
+* [[Darth Vader|Anakin Skywalker / Darth Vader]]
+* [[Grand Moff Tarkin|Grand Moff Wilhuff Tarkin]]
+        | group3 = Other
+        | list3  =
+* [[Lando Calrissian]]
+* [[Saw Gerrera]]
+* [[Mandalorians]]
+** [[Bo-Katan Kryze]]
+* [[Darth Maul|Maul]]
+* [[Hondo Ohnaka]]
+* [[Yoda]]
+}}
+}}
+
+| group4    = Related
+| list4     =
+* [[Star Wars: The Clone Wars (2008 TV series)|''The Clone Wars'']] (2008–2014; 2020)
+* [[Star Wars: The Bad Batch|''The Bad Batch'']] (2021–present)
+* ''[[Ahsoka (TV series)|Ahsoka]]'' (2023–present)
+
+| belowclass = hlist
+| below      = * {{Icon|Category}} [[:Category:Star Wars Rebels|Category]]
+
+}}<noinclude>{{collapsible option}}{{italic title}}
+[[Category:Star Wars television series navigational boxes|Rebels]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Sandbox other(view source) (template editor protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars Rebels.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_Rebels"

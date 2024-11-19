@@ -1,0 +1,203 @@
+This article needs additional citations for verification. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: "Star Wars Commander" – news · newspapers · books · scholar · JSTOR (April 2024) (Learn how and when to remove this message)
+2014 video gameStar Wars CommanderStar Wars Commander app iconDeveloper(s)Disney InteractivePublisher(s)DisneyPlatform(s)iOSAndroidWindowsWindows PhoneReleaseAugust 23, 2014 
+Ended June 12, 2020 11am GMTGenre(s)Strategy
+Star Wars Commander was a freemium strategy video game for iOS, Windows and Android, developed by Disney Interactive.[1][2]
+
+Gameplay[edit]
+This section needs additional citations for verification. Please help improve this article by adding citations to reliable sources in this section. Unsourced material may be challenged and removed. (April 2024) (Learn how and when to remove this message)
+Star Wars Commander was a strategy game that combines attacks on other players with attacks against computer generated bases. The game's storyline is set in the Star Wars universe with player choosing to play for the Rebel Alliance or the Galactic Empire.[3]
+Notable Star Wars characters that appear in the game include Darth Vader, Han Solo, Chewbacca, Leia Organa, R2-D2 and Luke Skywalker.
+The player can create their own base by earning coins and alloy. This game is similar to Clash of Clans[4] in the way that the player can upgrade their buildings by attacking other players and winning defenses.
+If the player gets attacked or attacks, they lose or gain medals depending if they get a win or not. A win can only be obtained by gaining at least one of three stars as the battle progresses before the maximum five minutes for a battle ends or the player's troops are all destroyed. The more medals the player has, the better their opponents will be. 
+Once the player unlocks the Squad Center, they can join a squad where they can communicate through chat and request troops, which they can either deploy in attack or automatically deploy when attacking troops come within a certain distance to the Squad Center. They can post replays of their recent battles there as well. The leader of the squad can edit the squad's name and promote members to officers. If the leader leaves the squad, the member with the most medals becomes the leader of the squad. The player can participate in Squad Wars as well which are two squads warring.
+There are six planets: Er'Kit, Tatooine, Hoth, Dandoran, Takodana, and Yavin 4, to which players can relocate their base. Each planet offers different rewards.
+The main currencies of the game are credits, alloy, and contraband, with gems being the premium currency. Credits are used to purchase troops and build and upgrade buildings that generate or store alloy or contraband. Alloy is used for all other buildings. They can be used to clear debris around the base (credits to remove junk and alloy to remove rocks), which remains the only legitimate way to obtain crystals for free other than by chance. Contraband is unlocked at Headquarters Level 6, and is also used to pay for troops. All three resources can be looted in battle if the generators (Credit Markets, Alloy Refineries, or Contraband Trade Ports) or storage facilities (Credit Vaults, Alloy Depots, or the single Contraband Safehouse) are attacked.
+In attack, there are six types of troops that can be deployed - soldiers, vehicles, heroes, starfighters, mercenaries, and droidekas. The latter two can only be purchased with contraband. Soldiers, recruited from the Barracks, are low-cost and take up low amounts of capacity, but are weak in battle. Vehicles are more durable, more powerful, and often faster, but take up much more space. They are built in Factories. Though vehicles and soldiers must share space, Heroes and Starfighters each have their own allotments. Starfighters, available in the Starfighter Command, are one-use vehicles that can attack buildings or defending troops, deploy their own troops (not included in the main soldier/vehicle allotment) or heal troops. They have small allotments and take up large amounts of space, so they can be deployed few times in battle. Heroes are special troops that are held in reserve in the Hero Command. Only three may be held in reserve at a maximum, and only one deployed per battle. They are either modified normal units with drastically increased health or firepower, or special, distinct characters such as Han Solo or Darth Vader. The Cantina is used to hire mercenaries with contraband. Contraband can be used to buy the Droideka Sentinel or Droideka Oppressor. One of each can be deployed in battle and in defense, but must be repaired after each of either with credits.
+In battle on any planet that has a 'conflict', or through chance-based rewards from 'crates', the player can obtain 'shards' - boosts to troops and buildings that can be implemented from the Armory, or unlock new troops altogether. The health and damage of unlocked troops can be increased from the Research Lab.
+Gems are a powerful tool, and can be used to purchase credits, alloy, contraband, or crates. They can also be used to instantly upgrade buildings with no cost in the way of the initial currency, or purchase more droids to build, upgrade, or repair more buildings at a time. However, the only legitimate way to obtain them en masse other than through crates or winning conflicts is to purchase them with real money.
+The Headquarters is the most important building in the base, and destroying it in battle will yield currency and a star (the other two can be won by destroying 50% and 100% of all buildings in the base, with the exception of walls). The level of the Headquarters determines the maximum level of buildings, or the availability of buildings at all - thus, secondarily, determining their defining traits. The Headquarters has unlimited storage space for purchased crates, currency obtained as bonuses, compensation, and the like, and troops. The only way to deploy shard-dependent troops without actually having the shards is to draw them from the Headquarters if they are available. Beastly troops such as rancors or krayt dragons are completely unavailable except via the Headquarters.
+
+Development[edit]
+After almost three years of supporting the Windows platforms, Disney ended support on June 1, 2017. Current players were given until June 30, 2017, to play with reduced functionality.[5]
+On January 17, 2019, it was announced through an update that NaturalMotion would be overseeing operations of the game.[6]
+On March 13, 2020, it was announced that the game was to shut down, and that same day all in-game purchases were disabled. Additionally, massive boosts were dispensed to players, including the reduction of all in-game item prices to 1 of the relevant unit. 
+The game closed completely at  11am GMT, June 12, 2020.
+
+References[edit]
+
+
+^ Stuart Dredge (21 August 2014). "Star Wars meets Clash of Clans in free-to-play Star Wars: Commander game". the Guardian. Retrieved 3 September 2015.
+
+^ "Star Wars: Commander Out Today; Dev Promises It's Not Pay-to-Win Or A Clash of Clans Clone". GameSpot. Retrieved 3 September 2015.
+
+^ Leah Yamshon (21 August 2014). "Choose to play for the Light Side or Dark Side in Star Wars: Commander". TechHive. Archived from the original on 16 September 2015. Retrieved 3 September 2015.
+
+^ Stuart Dredge (21 August 2014). "Star Wars meets Clash of Clans in free-to-play Star Wars: Commander game". the Guardian. Retrieved 3 September 2015.
+
+^ Dan Thorp-Lancaster (2017-05-31). "Star Wars: Commander is being retired on Windows devices". Windows Central. Retrieved 2022-11-14.
+
+^ "Zynga takes over Star Wars: Commander and NaturalMotion studio will make a Star Wars mobile game". VentureBeat. 2018-08-21. Retrieved 2022-11-14.
+
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Commander&oldid=1219587720"

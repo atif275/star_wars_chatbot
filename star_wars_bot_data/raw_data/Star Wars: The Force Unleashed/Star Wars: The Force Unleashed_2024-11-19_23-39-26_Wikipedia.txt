@@ -1,0 +1,670 @@
+2008 video game
+
+
+2008 video gameStar Wars: The Force UnleashedDeveloper(s)LucasArts (PS3/X360)[a]Krome Studios (PS2/PSP/Wii/NS)n-Space (DS)Universomo (iOS/J2ME/n-Gage)Publisher(s)LucasArts[b]Director(s)Haden BlackmanProducer(s)Isa Anne StamosMatthew J. FillbrandtJulio TorresFranklin AliotoDesigner(s)John StaffordRich DavisProgrammer(s)Cédrick CollombArtist(s)Matt OmernickWriter(s)Haden BlackmanShawn PitmanJohn StaffordCameron SueyComposer(s)Mark GriskeyPlatform(s)iOSJ2MEN-GageNintendo DSPlayStation 2PlayStation 3PlayStation PortableWiiXbox 360Microsoft WindowsOS XNintendo SwitchRelease
+September 16, 2008
+WW: September 15, 2008 (iOS)[1]NA: September 16, 2008AU: September 17, 2008EU: September 19, 2008Microsoft WindowsNA: November 6, 2009AU: December 16, 2009EU: December 17, 2009Mac OS XNA: February 23, 2010Nintendo SwitchWW: April 20, 2022
+Genre(s)Action-adventure, hack and slashMode(s)Single-player, multiplayer[c]
+Star Wars: The Force Unleashed is a 2008 action-adventure game developed and published by LucasArts, and part of The Force Unleashed  multimedia project. It was initially developed for the PlayStation 2, PlayStation 3, Wii, and Xbox 360 consoles and on iOS, second-generation N-Gage, Nintendo DS, PlayStation Portable, and Java-equipped mobile phone handhelds.[2] The game was released in North America on September 16, 2008, in Australia and Southeast Asia on September 17, and in Europe on September 19. LucasArts released downloadable content for the PlayStation 3 and Xbox 360 consoles.[3] An Ultimate Sith Edition of the game, containing both new and previously released downloadable content, was released in November 2009,[4] and later ported to Mac OS X and Windows. An enhanced remaster of the Wii version, developed by Aspyr, was released for the Nintendo Switch on April 20, 2022.[5]
+The project bridges the first two Star Wars trilogies, acting as an origin story for both the united Rebel Alliance and the Galactic Civil War depicted in the original trilogy. The game introduces a new protagonist named "Starkiller", a powerful Force user trained as Darth Vader's secret apprentice, who is tasked with hunting down Jedi survivors of the Great Jedi Purge while trying to keep his existence a secret. However, after he is tasked with planting the seeds of what would become the Rebel Alliance, which Vader plans to take advantage of to overthrow the Emperor, Starkiller begins to question his own morality and to slowly redeem himself. Following The Walt Disney Company's acquisition of Lucasfilm in 2012, the game became part of the non-canonical Star Wars Legends continuity in 2014,[6][7] and an alternative origin for the Rebel Alliance and the Galactic Civil War was given in other forms of Star Wars media, such as Star Wars Rebels.
+Star Wars: The Force Unleashed received generally positive reviews from critics, with praise for its story, voice acting, physics, art and soundtrack, but criticism for its linear gameplay and technical issues. The game was a bestseller in the United States and Australia, with over one million copies sold its debut month. As of February 2010[update], the game had sold over seven million copies, and was the fastest-selling Star Wars video game of its time.[8]  A sequel, Star Wars: The Force Unleashed II, was released in October 2010.[9]
+
+
+Gameplay[edit]
+The Force Unleashed is a third-person action game in which the player's character's weapons are the Force and a lightsaber.[10] Developers treated the main character's lightsaber like another Force power, and wanted to ensure "something visceral and cool" happened with each button-push.[10] The game has a combo system for stringing lightsaber attacks and for combining lightsaber attacks with Force powers.[10] Experience points earned by killing enemies and finding artifacts can be used to increase Starkiller's powers and traits.[11] The gameplay is intended to be easy to learn; the development team included "horrible" gamers to help ensure the game's accessibility.[12] Players can casually run and gun through the game, but the game rewards those who take a stealthy, more tactical approach.[12] The game includes enemies that are easy to overcome; game difficulty arises from presenting these enemies in large numbers that can wear down the player's character.[13] Additionally, enemies learn from the player's character's attacks; using the same attack on different characters can sometimes lead to the player's character doing less damage.[14] The enemies, which number over 50, have various strengths and weaknesses; developers faced the difficulty of effectively placing them throughout the game's varied environments.[13]  Players must also carefully manage their automatically-regenerating Force energy when using exceptionally strong Force abilities, as overuse of them can drop the Force meter below zero to a negative level, incurring Force debt that disables all Force powers for a period of time until the auto-regeneration removes the debt; the more Force debt incurred, the longer the player will be without Force abilities.
+
+Version differences[edit]
+The Force Unleashed has different features across platforms.  The PlayStation 3 and Xbox 360 versions, powered by the Ronin engine, utilize high-definition graphics and advanced dynamic destruction effects.  These versions also support downloadable content in the form of two expansions that expand upon the game's plot.[citation needed]    The Nintendo versions use motion controls to implement Starkiller's attacks, with the Wii version using the Wii Remote to execute lightsaber attacks and the Nunchuk to wield Force powers,[15] while the Nintendo DS version utilizes the touchscreen to execute attacks, where single actions can be executed by tapping a certain region of the screen (with each region corresponding to a particular action, such as jumping or Force pushing), while more advanced attacks can be performed by dragging the stylus across neighboring regions of the screen.[16]
+The PlayStation 2 and PlayStation Portable versions are identical in content to the Wii version, which is different than the PS3 and Xbox 360 version. Since these versions don't support or use downloadable content, they exclusively intersperse certain levels with three of the five Jedi trials that Starkiller completes at the Jedi temple in Coruscant to further hone his abilities, which are all included in a DLC pack for the PS3 and Xbox 360 versions.[17]  The PSP version also exclusively features five additional "historical" bonus levels that re-enact pivotal scenes and duels throughout the Star Wars saga,[18] as well as special scenarios that can be played with as different Star Wars characters who have the same abilities in the standard single-player mode.  The Nintendo DS version utilizes 3-D graphics like all other major versions, but lacks voice acting.
+The Wii and handheld versions support multiplayer.  Two players duel against each other as famous Jedi and Sith in the Star Wars saga in the Wii version,[15] while the handheld versions utilize wireless multiplayer for a four-player battle mode.[19][18]
+The Switch version is a port of the Wii version with numerous differences. It retains the motion controls from the Wii version, allowing players to use the Joy-Con controllers to perform various actions like swinging the lightsaber and using Force powers. While the graphical improvements are minor, it benefits from a stable 60 FPS performance, which is an improvement over some older versions that had frame rate issues. This version includes the Jedi Temple missions, which were originally DLC on other platforms. However, some iconic moments from the Xbox 360 and PS3 versions, like bringing down a Star Destroyer with the Force, are simplified or presented as cutscenes.  It includes a local multiplayer mode, which was also a feature in the Wii version. Players can customize their lightsaber with different colors, hilts, and combat crystals, though some specific features from other versions, like the unstable kyber crystal, are not present. Overall, the Switch version offers a unique experience with its motion controls and stable performance, but it may lack some of the more detailed content found in the Xbox 360 and PS3 versions.[20][21]
+
+Plot[edit]
+Shortly into the Galactic Empire's rule, Imperial spies locate a Jedi survivor of the Great Purge named Kento Marek on Kashyyyk. Darth Vader arrives as the planet is invaded and eliminates any Wookiee resistance between him and the fugitive Jedi. Reaching Kento's home,[22][23] Vader easily defeats him in a lightsaber duel but senses someone far more powerful nearby.  Initially believing it to be Kento's Jedi Master, Vader prepares to execute the defiant Jedi until his lightsaber is suddenly force pulled from his hand by Kento's son Galen. Sensing the boy's strong connection to the Force, Vader proceeds to kill Kento and an Imperial squadron after they try to execute Galen and secretly takes him as his apprentice with only a select few knowing of his existence.
+Years later, an adult Galen (given the alias "Starkiller") completes his Sith training. He's sent by Vader to eliminate several Jedi survivors across the galaxy in preparation for assassinating the Emperor so that the duo can rule the galaxy together. Starkiller travels aboard his personal ship, the Rogue Shadow, alongside training droid PROXY (who is programmed to try and kill Starkiller) and Imperial pilot Juno Eclipse.[24] Starkiller's targets include Rahm Kota, a Clone Wars veteran and leader of a militia;[d] Kazdan Paratus, insane after years of isolation on Raxus Prime;[e] and Shaak Ti, who's hiding on Felucia.  Two of these three Jedi masters, Kota and Ti, inform Starkiller that they have foreseen that soon Vader will no longer be his master before he finishes them.  After the latter's death, Starkiller returns to Vader once more, but the Emperor arrives, his spies having uncovered Starkiller's existence. To prove his loyalty to the Emperor, Vader appears to kill his apprentice by stabbing him and hurling him through space.
+Unbeknownst to the Emperor, Vader has Starkiller recovered and resuscitated. Vader sends Starkiller to foster a rebellion among the Empire's enemies, hoping to distract the Emperor's spies for Vader to overthrow him. Starkiller rescues Juno, who had been arrested and branded a traitor to the Empire, and escapes with her and PROXY. Looking for allies to aid his mission, Starkiller finds an alive Kota on Cloud City, rendered blind from Starkiller's earlier victory over him and reduced to alcoholism, and rescues him from Imperial forces.
+The group travels to Kashyyyk to locate Kota's contact, senator Bail Organa. Starkiller discovers his old home and meets his father's spirit, who expresses remorse for Starkiller's upbringing under Vader.[f] To gain Bail's trust, Starkiller rescues his captive daughter Princess Leia Organa, and liberates the enslaved Wookiees at her request. Starkiller learns from Kota that Bail went missing on Felucia, after searching for Shaak Ti in the hope that she would rescue Leia. Starkiller travels to Felucia to find Bail, discovering that he'd been captured by Shaak Ti's former apprentice Maris Brood, who succumbed to the Dark Side after her master's death. Starkiller defeats Brood but spares her life, and convinces Bail to join the rebellion.
+To convince more dissidents to do the same, Vader suggests that Starkiller attack a Star Destroyer facility on Raxus Prime to show that the Empire is vulnerable. Juno learns that Starkiller is still serving Vader and chastises him, but agrees to keep silent. On Raxus Prime, Starkiller is attacked by PROXY, who attempts to fulfill his programming by killing him, but Starkiller defeats him, destroys the facility, and pulls a falling Star Destroyer out of the sky using the Force.[g] Bail meets with fellow senators Mon Mothma and Garm Bel Iblis on Corellia to formally organize a rebellion, only for Vader to arrive and arrest them and Kota. After overpowering Starkiller, Vader reveals that he was merely a tool to lure out the Empire's enemies, and had never intended to use him to overthrow the Emperor. Starkiller escapes after PROXY sacrifices himself by attacking Vader.
+Juno rescues Starkiller, who uses the Force to see that Kota and the senators are being held on the Death Star. After Juno kisses him and he bids farewell, Starkiller battles his way through the station to reach the Emperor's throne room. Vader confronts him, but Starkiller defeats his former master and faces the Emperor, who tries to goad him into killing Vader so Starkiller can take his place. Kota tries to attack the Emperor, but is subdued with Force lightning. At this point, the player must choose between saving Kota (Light Side) or killing Vader (Dark Side).
+
+If the player chooses the Light Side, Starkiller defeats the Emperor, but spares him at Kota's urging. The Emperor unleashes Force lightning at Kota, but Starkiller absorbs it, sacrificing himself to allow Kota and the senators to escape on the Rogue Shadow. The Emperor and Vader become concerned that Starkiller has become a martyr to inspire the newly-formed Rebel Alliance. On Kashyyyk, the senators proceed with the rebellion and Leia chooses Starkiller's family crest as their symbol. Kota tells Juno that among Starkiller's dark thoughts, Juno herself was one bright spot that he held onto right until his death.[25]
+If the player chooses the Dark Side, Starkiller kills Vader and is congratulated by the Emperor, who commands him to kill Kota to sever his ties to the Jedi and become a Sith Lord. Starkiller instead attacks the Emperor, who foils his attempt and then crushes him with the Rogue Shadow, severely injuring Starkiller and killing Juno, Kota, and the senators. Starkiller later awakens to find his body being grafted with armor to continue serving the Emperor, though he assures Starkiller that he'll be replaced once he finds a new apprentice just as Vader before him.
+Downloadable content[edit]
+Three downloadable content (DLC) levels for the game were released for the PS3, Xbox 360 and computer versions of the game. The first one is set during the events of the main story and explores more of Starkiller's background,[26] while the second and third ones expand upon the non-canonical Dark Side ending of the game, taking place in their own alternate timeline.[27][28]  All three DLC packs are included on-disc in the Ultimate Sith Edition for all abovementioned three platforms.
+The Coruscant DLC depicts Starkiller, at some point before traveling to Kashyyyk, deciding to visit the abandoned Jedi Temple to learn more about his identity and connection to the Force. After fighting his way past the Imperial security forces, he reaches the old Council Chambers, where he meets Kento Marek's spirit who tells him that he needs to pass three Jedi trials. Upon doing so, Starkiller is faced with a mysterious Sith warrior, revealed to be a dark reflection of himself created by his own fear. Following his defeat, Starkiller finds a holocron left by Marek, who reveals himself as his father and implores him to return to the light side. Starkiller then returns to the Rogue Shadow to resume his current mission.
+The Tatooine and Hoth DLC's are set during alternate depictions of A New Hope and The Empire Strikes Back, respectively, and present Starkiller as the Emperor's trusted assassin, referred to as "Lord Starkiller".
+In the Tatooine DLC, he's tasked with retrieving the Death Star plans stolen by the Rebel Alliance, which have been tracked to Tatooine. He visits Jabba the Hutt, who has knowledge on the plans' whereabouts, revealing that they're in the possession of two droids at Mos Eisley. When Starkiller refuses to work for him, Jabba attempts to have Starkiller eaten by his rancor. Killing the beast, Starkiller escapes from Jabba's palace after massacring Jabba's mercenaries, including Boba Fett. At Mos Eisley, Starkiller kills Jedi Master Obi-Wan Kenobi after a duel which allows the droids to board the Millennium Falcon, though Starkiller manages to place a tracking device on the ship before it takes off.
+In the Hoth DLC, Starkiller partakes in the Battle of Hoth, where the Empire attacks the weakened Rebel Alliance base. During the battle, Starkiller infiltrates the base with orders to capture Luke Skywalker, who had begun training as a Jedi. Starkiller finds and defeats Skywalker in the base's hangar, severing his right hand. When the Falcon tries to take off, Starkiller seizes the ship with the Force while goading Skywalker to give into the Dark Side to rescue his friends. Skywalker attacks Starkiller with Force lightning, causing him to let go of the ship and congratulate Skywalker for embracing the Dark Side, planning to make him his apprentice the same way that Vader did to him.
+
+Cast and characters[edit]
+Sam Witwer provides Starkiller's voice and likeness.
+Sam Witwer as Galen Marek / Starkiller — The forbidden child of a Jedi, Starkiller was adopted by his father's killer, Darth Vader, who, aware of his strong connection to the Force, raised him to be his secret apprentice. Once his training is complete, Starkiller is dispatched by his master to kill several prominent Jedi who survived the Great Jedi Purge.[29][30] Although initially acting as a villain, Starkiller is "really just [a] damaged kid."[31] Developers decided not to give Starkiller a name in the game, but the novelization reveals his real name as "Galen Marek".[32][33] Although Starkiller starts as Vader's apprentice, a focus of the game is to allow the character to evolve into "something more heroic, something greater."[30] Audio director David Collins saw a resemblance between Starkiller concept art and his friend, Witwer; Collins asked for Witwer's headshot and an audition reel, and a few weeks later Witwer sat for a 45-minute audition.[34] Witwer secured the role by demonstrating to developers his deep understanding of the character;[35] in portraying Starkiller, Witwer brought many new ideas about the character and imbued him with a sense of humanity.[31] Developers tried not to make Starkiller so evil that players would have difficulty connecting to him, aiming to strike a balance between loyalty to his master and his growing sense of disillusionment with the Empire.[31] The character's name is an homage to "Anakin Starkiller," the original name of the character that eventually became Luke Skywalker.[36][37]
+Matt Sloan as Darth Vader — A powerful Dark Lord of the Sith, high-ranking enforcer of the Empire, and Starkiller's master, who discovers Starkiller as a child and trains him.[30] In training Starkiller by having him hunt the few remaining Jedi survivors, Vader intends to prepare him to overthrow the Emperor, although there are "twists and turns" in this scheme.[30] The events depicted in The Force Unleashed are pivotal to Darth Vader's history and development, depicting him as being largely responsible for the events leading to the Galactic Civil War, depicted in the original Star Wars trilogy.[38]
+Nathalie Cox as Juno Eclipse — Rogue Shadow’s pilot and Starkiller's love interest.[39][40] Eclipse was not originally part of the game; early concepts had the apprentice as an older character who develops a connection with a young Princess Leia.[41] Star Wars creator George Lucas, uncomfortable with this idea, encouraged the developers to create a love interest.[41] The apprentice, who has had limited interaction with women when the game begins, does not at first know how to act around her.[41] Her introduction early in the game allows the relationship with Starkiller to develop, and her inclusion helps "recapture that rich ensemble feel of the original Star Wars".[41] According to Sean Williams, who wrote the novelization, the romantic storyline is the key to The Force Unleashed.[38] The name "Juno Eclipse" was originally proposed as a name for the character eventually called "Asajj Ventress" — it was ultimately rejected as insufficiently villainous.[41] The Force Unleashed project lead Haden Blackman brought the name back for the mythic quality of the name "Juno" and the duality suggested by an "eclipse."[41] Cox, in addition to strongly resembling the character's concept art, had "integrity and poise" appropriate to Juno Eclipse that helped the actor secure the role.[35]
+Cully Fredricksen as General Rahm Kota — A Jedi Master and Clone Wars veteran who provides Starkiller with additional insight into the Force and helps connect him to his Jedi heritage.[40] Developers realized early that Starkiller would require insight into the Force from someone other than Darth Vader; after rejecting the idea of this coming from the spirit of Qui-Gon Jinn or some version of Darth Plagueis, they decided to fill this role with one of Starkiller's Jedi opponents.[41] The character was conceived as a "tough-as-nails" contrast to the more traditional image of a Jedi represented by Jinn and Obi-Wan Kenobi.[41] Senior concept artist Amy Beth Christianson drew upon samurai influences for Kota's appearance.[31][41] The character changed little after being conceived; Fredricksen's own traits made the character tougher.[41] Fredricksen was the first actor cast for the project.[35]
+Adrienne Wilkinson as Maris Brood — A Zabrak survivor of the Jedi Purge and Shaak Ti's apprentice.[41] After her master's death at Starkiller's hands, Brood falls to the dark side and uses Felucia's inhabitants to wage war on the Imperial forces trying to occupy the planet. The character was originally conceived as a pirate captain, and Christianson's early art included Brood's distinctive lightsaber tonfas.[41] Wilkinson brought strength to her performance, leading to an expansion of the role with more dialogue.[41]
+David W. Collins as PROXY — Starkiller's droid sidekick, designed to constantly test his lightsaber and Force abilities, as well as deliver important messages through holographic projection.[30] Collins said PROXY has C-3PO's innocence but also is "really dangerous."[30] The companion trade paperback describes the conflict between PROXY's primary programming to kill Starkiller and its self-imposed desire to help him;[42] PROXY is eager to please Starkiller, but does not know how dangerous it can be or that there is a conflict between its programming and Starkiller's wishes.[31] Trying to avoid having PROXY's dialogue become too reminiscent of either C-3PO or the villainous HK-47 of Knights of the Old Republic, developers focused on PROXY's friendly naïvety.[31]
+Jimmy Smits as Bail Organa — Smits voices the character he played in the prequels trilogy: a Galactic Senator from Alderaan and Princess Leia's adoptive father who becomes a founding member of the Rebel Alliance.[43]
+Sam Witwer as Emperor Palpatine
+Tom Kane as Kento Marek / Captain Ozzik Sturn
+Larry Drake as Kazdan Paratus
+Susan Eisenberg as Shaak Ti
+Catherine Taber as Princess Leia Organa
+David W. Collins as Jabba the Hutt
+Dee Bradley Baker as Boba Fett
+Rob Rackstraw as Obi-Wan Kenobi
+Lloyd Floyd as Luke Skywalker
+Development[edit]
+Concept[edit]
+The first visualization of "the Force unleashed" was in this concept art by Greg Knight, which shows a stormtrooper being "Force-pushed".[44]
+Game planning began in summer 2004.[45] Initially, about six developers started with a "clean slate" to conceptualize a new Star Wars game; the small group of engineers, artists, and designers spent more than a year brainstorming ideas for what might make a good game.[46] Over 100 initial concepts were whittled down to 20 to 25 that included making the game the third entry in the Knights of the Old Republic series or having the protagonist be a Wookiee "superhero", Darth Maul, a bounty hunter, a smuggler, a mercenary or the last member of the Skywalker family living 500 years after the events of Return of the Jedi.[12][47][48][49] The decision to focus on the largely unexplored period between Revenge of the Sith and A New Hope helped energize the design team.[46] Consumer feedback helped the developers narrow in on seven concepts, and elements from those seven went into The Force Unleashed's overall concept.[12]
+Production was greatly aided by concept art, which was intended to visually bridge the two Star Wars trilogies, convey the impression of a "lived-in" universe, show how the galaxy changes under Imperial rule, and to seem familiar yet new.[31][45] An off-hand comment about the Force in the game being powerful enough "to pull a Star Destroyer out of the sky" inspired an image by senior concept artist Amy Beth Christenson that became an important part of the developers' idea pitches and evolved into a major moment in the game.[31] These illustrations also inspired the creation of dozens of simple, three-dimensional animations.[45] Eventually, a one-minute previsualization video highlighting the idea of "kicking someone's ass with the Force" helped convince the designers that The Force Unleashed would be "a great game";[45][50] George Lucas, upon seeing the one-minute video, told the designers to "go make that game".[50] Once the concept was solidified, the development team grew from ten to twenty people.[51] The idea of "reimagining" the Force as "amped up" in The Force Unleashed aligned with LucasArts' overall goal of harnessing the power of the latest video game consoles to "dramatically" change gaming, specifically through the use of simulation-based gameplay.[46]
+
+
+Story[edit]
+In April 2005, after several months of planning, the LucasArts team received Lucas' encouragement to create a game centered on Darth Vader's secret apprentice in the largely unexplored period between Revenge of the Sith and A New Hope,  drawing the two trilogies together.[29][47][48][52] LucasArts spent six months developing the story.[12] Lucas spent hours discussing with the developers the relationship between Darth Vader and Emperor Palpatine and provided feedback on what Vader would want out of and how he would motivate an apprentice.[53][54] Lucas Licensing reviewed many game details to ensure they fit into canon.[55] Focus group feedback indicated that, while hunting down Jedi at Vader's order would be fun, the character should be redeemed, in keeping with a major Star Wars motif.[12] Before the game's release, Lucasfilm claimed it would "unveil new revelations about the Star Wars galaxy" with a "redemption" motif.[29][56] The story progresses through a combination of scripted events, in-game cinematics, cutscenes, and dialogue.[53]
+Looking over a number of unexplored already existing characters, the creative team considered bringing Darth Plagueis, Emperor Palpatine's enigmatic master only mentioned in Revenge of the Sith, into the game's story through various methods: one was for Plagueis' spirit to serve as the guide for Vader's secret apprentice to provide players with information about their character's powers, another had Plagueis as the story's MacGuffin by having Vader send his apprentice to search for Plagueis to resurrect his beloved Padmé Amidala, making Vader's apprentice actually a reincarnated Plagueis or having a redeemed Plagueis become the apprentice's mentor. Knight and the developers explored different possible looks for Plagueis, depicting him as a human resembling actor Michael Gambon, a zombie, a time traveler, a cyborg, etc.[57] Although the game introduces new characters, developers felt the presence of characters already part of Star Wars would help anchor the game within the official continuity.[31]
+
+Technology[edit]
+A Euphoria-coded soldier grasps a Havok-coded crate before both are flung through a Digital Molecular Matter-coded display.[58]
+During pre-production, about 30 people were on the project team.[51] LucasArts spent several years developing the tools and technology to create The Force Unleashed.[59] Prototyping, level construction, marketing, and public relations took about a year.[12] Until late 2006, the production team was ascertaining "how many polygons, lights, [and] characters" next-generation platforms supported;[51] a year of full production began in early 2007.[12] A series of quickly-produced "play blast" videos helped the developers focus on mechanics, the user interface, and finishing moves.[31] Development of the Xbox 360 version came first; PlayStation 3 development started when the production team had enough development kits.[47] Making the game run on both the PlayStation 3 and Xbox 360 was "a monumental task".[53]
+The game is based on LucasArts' proprietary "Ronin" game engine but also integrates third-party technology: Havok for rigid body physics, Pixelux Entertainment's "Digital Molecular Matter" (DMM) for dynamically destructible objects, and NaturalMotion's Euphoria for realistic non-player character artificial intelligence.[47][60] The focus of employing Euphoria to develop The Force Unleashed caused LucasArts to "sideline" Indiana Jones and the Staff of Kings, an Indiana Jones title that had been in development since two years ago, for a while until development on the Star Wars title concluded.[61] LucasArts' programmers had to overcome technical hurdles to get Havok-, DMM- and Euphoria-coded components to interact.[22] Developers also had to strike a balance between realistic and entertaining physics.[22] LucasArts initially opted not to release a personal computer version of The Force Unleashed, stating that doing the game well would be too processor-intensive for typical PCs[29] and that scaling down the game's procedural physics for the PC platform would "fundamentally" change The Force Unleashed's gameplay.[62] However, LucasArts later announced Windows and Mac versions of the game, developed in conjunction with Aspyr Media, for release in Fall 2009.[63]
+Lacking Havok, Euphoria, and DMM, Krome's Wii version relies on the company's in-house physics engine.[64] Some character animations may be ragdoll while others are preset; in developing the game, Krome tried to blur the distinction between the two.[64] The lighting system in the Wii version is more advanced than that in the PS2 version, which Krome also built; the PS2 includes more graphic details than their PSP version.[64]
+
+ILM collaboration and cast performance[edit]
+The Force Unleashed is intended to make players think they are "actually, finally, in a Star Wars movie".[65] It is the first game on which LucasArts and Industrial Light & Magic (ILM) collaborated since they both relocated to the Letterman Digital Arts Center in San Francisco, California.[56] This collaboration allowed the companies to co-develop tools to make film-quality effects.[66] LucasArts worked with ILM's Zeno tool framework and helped ILM build its Zed game editor.[67] Lucas said having the two companies working together in the same building was "a great collaboration".[68]
+It took Senior Manager of Voice and Audio Darragh O'Farrell four months to cast The Force Unleashed.[69] ILM's face- and motion-capture "CloneCam" technology recorded actors' voice and physical performances.[59][70] This led to a change in LucasArts' casting process: for the first time, actors needed to match characters' age and gender.[70] Actors performed their lines together, rather than in isolation, to better get the sense of their characters interacting with each other.[59] Consequently, the script's dialogue was reduced while reliance on characters' expressions — captured through the CloneCam — increased.[70] CloneCam technology had previously been used in producing the Pirates of the Caribbean movies.[70]
+
+Music[edit]
+LucasArts music supervisor Jesse Harlin said the music matches the game's motif of redemption and goal of bridging the gap between Revenge of the Sith and A New Hope:
+
+We had to make sure that the game's score started off rooted within the Prequel Trilogy feel of ethnic percussion and sweeping themes that spoke to the nobility and grandeur of the old Jedi Order.  As the game progresses, however, the Empire gains more control, the Jedi are hunted, and the ordered control of the Prequels gives way to the more romantic temperament of the Original Trilogy.[71]
+The game's soundtrack includes material composed by John Williams for the films in addition to material created specifically for The Force Unleashed. Jesse Harlin composed the game's main theme, while Mark Griskey composed the score. Griskey made use of several motifs from the film scores as well as Harlin's main theme.[71][72] The 90-minute soundtrack was recorded by the Skywalker Symphony Orchestra and mixed at Skywalker Sound in Lucas Valley in September and October 2007.[71] During gameplay, a proprietary engine combines "musical elements according to the pace, plot, and environment of the game at any given moment", resulting in a unique musical experience.[72] A promotional soundtrack album was made available online through Tracksounds.com in 2008.[72]
+
+Other media[edit]
+Print works[edit]
+Sean Williams' novelization was released in the United States on August 19, 2008. It spent one week as #1 on both Publishers Weekly's[73] and The New York Times'[74] hardcover fiction bestsellers lists, slipping to #7[75] and #9,[76] respectively, the following week. It also reached #15 on USA Today's bestsellers list.[77]
+Williams took on the writing project in part because of the "catchy description" of The Force Unleashed being "Episode 3.5" of the Star Wars saga.[38] The novel focuses on the dark side of the Force and its practitioners; Williams found it "interesting" to portray the Jedi as "bad guys."[38] The author most enjoyed developing the character of Juno Eclipse, exploring the "feminine" side of The Force Unleashed in a way the video game does not.[38] Williams also said that while the game allows the player to "do" Starkiller's actions, the novel allows readers to experience Starkiller's thoughts about those actions, adding another dimension to the story.[38]
+Dark Horse's The Force Unleashed graphic novel was published August 18, 2008.[78] Newsarama called the graphic novel a "solid story" that matches the video game source material in both structure and plot.[79] IGN gave the graphic novel a score of 6.9/10 (6.4/10 for art, 7.5/10 for the writing), praising the overall story but faulting inconsistency in the art and questioning whether the comic medium was the best way to convey the story.[80]
+
+Merchandise[edit]
+At Toy Fair 2007, Hasbro showed seven figures from their action figure line based on the game.[81] Lego released a model of the Starkiller's ship, the Rogue Shadow.[82]
+
+Expansion[edit]
+Two weeks after the game's release, LucasArts announced development on two downloadable expansion packs for the PlayStation 3 and Xbox 360 versions of the game.[83] The first expansion added "skins" that allow the player's character to appear as Star Wars figures other than Starkiller, such as Obi-Wan Kenobi, Anakin Skywalker, Qui-Gon Jinn, Jango Fett, C-3PO, Luke Skywalker, Darth Maul, Darth Sion, Mace Windu, Plo Koon, Kit Fisto and Ki-Adi-Mundi.[83] The skins chosen to be part of the expansion were based in part on fans' feedback,[17] and many skins of such prior Star Wars characters were also implemented as cheat codes for the Wii, PlayStation 2 and PlayStation Portable versions of the game with no additional downloads required.  The second expansion pack added a new mission that expands on Starkiller's background.[26] Although a moment in the game's main story was considered as a "jumping off point" for the expansion, LucasArts decided instead to make the new mission instantly accessible to players.[17] The mission's location — the Jedi Temple on Coruscant — appears in the Wii, PlayStation 2 and PlayStation Portable versions of The Force Unleashed, but was cut during planning from the PS3 and Xbox 360 platforms.[17]
+The Tatooine Downloadable Content, released August 27, 2009, is the first of two expansions that occur in an "Infinities" storyline, an alternate history in which Starkiller kills Vader and becomes Palpatine's assassin.[27][28] The second Infinities expansion, which takes place on Hoth, was originally only available as part of the Ultimate Sith Edition, which also includes all previous downloadable content.[27] However, the Hoth expansion was later made available for download on the PlayStation Network and Xbox Live.[84]
+
+Reception[edit]
+ReceptionAggregate scoresAggregatorScoreDSNSPCPS2PS3PSPWiiXbox 360GameRankings60%[107]69%[108]72%[109]69%[110]74%[111]73%[112]Metacritic61/100[113]65/100[120]65/100[121]68/100[114]71/100[115]70/100[116]71/100[117]73/100[118]Review scoresPublicationScoreDSNSPCPS2PS3PSPWiiXbox 3601Up.comB[85]C[86]C−[87]C[88]C[89]Electronic Gaming MonthlyC, C, B−[90]C, C, B−[90]Game Informer8.75/10[91]8.75/10[91]GameSpot5.5/10[92]5.0/10[93]6.0/10[94]7.5/10[95]7.0/10[18]6.0/10[96]7.5/10[97]IGN7.0/10[98]7.5/10[99]7.2/10[100]7.3/10[101]7.5/10[102]7.8/10[103]7.3/10[101]Official Nintendo Magazine82%[104]Official Xbox Magazine (US)7.5/10[105]X-Play2/5[106]2/5[106]AwardPublicationAwardGameSpotBest Use of a Creative License[119]
+1.738 million unit sales of The Force Unleashed across all platforms made it the third best-selling game globally in the third quarter of 2008;[122] as of July 2009, it had sold six million copies.[27] The Force Unleashed was both the fastest-selling Star Wars game and LucasArts' fastest-selling game.[123] The Force Unleashed won a Writers Guild of America award for Best Video Game Writing.[124] During the 12th Annual Interactive Achievement Awards, the Academy of Interactive Arts & Sciences awarded The Force Unleashed with "Outstanding Achievement in Adapted Story".[125]
+
+PlayStation 3, Xbox 360 and PC[edit]
+The Force Unleashed received mixed to fairly positive reviews. Electronic Gaming Monthly said the game is "ambitious--yet dissatisfying";[118] however, GameSpot said the game "gets more right than it does wrong".[95] GameSpot said the PC port of the game retained all of the game's strengths and weaknesses, but that the port failed to take advantage of the PC platform.[93]
+GameSpot called the game's story "more intimate and more powerful" than the Star Wars franchise's prequel trilogy;[95] X-Play identified the game's story as one of the game's "few bright spots" and said the game's visuals successfully convey Star Wars' "classic used universe" feel.[106] GamePro and GameSpot praised the game's art and physics, and GamePro also commended Starkiller's "cool powers".[126][127] IGN praised the game's voice acting, particularly Witwer's performance as Starkiller.[101] The Washington Times identified Mark Griskey's soundtrack as "another star" of the game, and Tracksounds called it "the most entertaining Star Wars score since Return of the Jedi".[43][72] Time called The Force Unleashed the seventh best video game of 2008.[128] The game received GameSpot's 2008 award for Best Use of a Creative License and was nominated for Best Voice Acting.[119][129] Gaming Target selected the game as one of their "40 Games We'll Still Be Playing From 2008".[130]
+Conversely, Entertainment Weekly called The Force Unleashed the second-worst game of 2008 and GameTrailers called it the most disappointing game that year;[131][132] it was also a nominee for GameSpot's Most Disappointing Game recognition.[133] Official Xbox Magazine cited the game's linear gameplay and lack of multiplayer as reasons the game falls short of being "an all-engrossing Star Wars experience".[118] gamesTM suggested that allowing players to take a hack-and-slash approach means many "will never view the title's full potential".[118] IGN and X-Play criticized some boss battles and enemies' behavior;[106][134] GamePro also faulted "disappointing" boss battles and the game's "uneven" combat.[126] Rather than feeling more powerful as the game progresses, GamePro felt that increases in Starkiller's powers were dampened by increasingly difficult enemy abilities and positions;[126] X-Play commented that despite a good level-up system, Starkiller and his enemies are "pretty much on even ground most of the time".[106] Wired, X-Play, and GameSpot criticized the game's third-person camera and the sequence that requires the player to make Starkiller pull a Star Destroyer out of the sky.[95][106][127][135] Wired.com speculated that LucasArts could have recognized the frustration of the Star Destroyer sequence and removed it, but left it in because they hyped the sequence before the game's release.[135] Wired.com and GameSpot further criticized the load times and abrupt gameplay-cinematic transitions.[95][127][135] GameSpot also faulted "loose" targeting and some visual and audio glitches.[95][127] IGN, which also identified problems with targeting, speculated that DMM's processor intensiveness limited its use throughout the game, detracting from players' ability to feel immersed.[134] GameTrailers and IGN were disappointed with the lack of variety within and between levels.[101][136] X-Play, pointing to "Default Text" as the bonus objective description in the Xbox 360 version's final mission and other glitches, said it seems the developers one day "just stopped working on the game".[106] GameSpot cited the port's lack of visual options and poor framerate as evidence the PC edition had been rushed.[93]
+IGN described the Jedi Academy expansion as "pretty decent".[137] GameSpot said LucasArts seems to have acknowledged some of the game's criticisms in developing the Tatooine expansion,[28] but IGN called the level's boss fights "a joke" in light of the player's high Force powers.[138] IGN found the level design in The Ultimate Sith Edition's Hoth scenario uninteresting, and called the boss fight against Luke Skywalker tough but "not nearly as fun" as it could have been.[138]
+The demo was the fourth most-played Xbox Live game during the week of August 25, trailing Grand Theft Auto IV, Halo 3, and Call of Duty 4: Modern Warfare;[139] it was the ninth most-played Xbox Live title throughout all of 2008.[140] The week it was released, The Force Unleashed was the sixth most-played game on Xbox Live, and it rose to fifth the following week.[141][142] In its first week on sale in Australia, the PS3 and Xbox 360 versions of The Force Unleashed were the top and second-best sellers, respectively.[143] In the United States, the PlayStation 3 and Xbox 360 version sold 325,000 and 610,000 copies, respectively, in September 2008; that month, the Xbox 360 version was the best-selling game and the PlayStation 3 version was the fifth best-selling game for their respective consoles.[144][145]
+
+Other platforms[edit]
+Nintendo Power praised the story and the number of lightsaber combos but criticized the game's easiness and hack-and-slash gameplay.[146] It also praised the Wii version for its story and Force powers, but criticized the game's lightsaber controls and linear gameplay.[146] GameSpot noticed visual glitches and problematic audio compression that detracted from the Wii version's "mature and exciting" story, adding that the reduced number of Force-manipulable objects helps mitigate the targeting problems experienced on other platforms.[96] Referring to the Wii remote and nunchuck controls, GameSpot also speculated that The Force Unleashed is "possibly the most waggle-heavy" Wii game.[96] Zero Punctuation criticized the Wii version's graphics and compared lightsaber combat to "trying to follow an aerobics routine with both your arms tied to different windmills".[147] The ability to upgrade Starkiller's abilities in the PS2 version, according to IGN, is not as "robust" as it should be, and the game's targeting system is sometimes frustrating.[148] IGN said the PS2's real-time cutscene rendering made Starkiller seem emotionless, and that pre-rendered cutscenes would have been better.[100] GameSpot found the DS version's plot interesting but the storytelling itself "lackluster".[92] While the DS version is easy, with Starkiller killing enemies "like a hot knife through butter", GameSpot said the player's sense of power is not matched by a sense of freedom.[92] GameSpot called the PSP version's camera "unwieldy", but added that smaller and less cluttered environments make the targeting system less frustrating than on other platforms.[18] The Wii version was a nominee for multiple Wii-specific awards from IGN in its 2008 video game awards, including Best Story and Best Voice Acting.[149][150]
+In the week of its release, the Wii version was the sixth bestselling game in Australia and was second to Wii Fit among games for that platform.[143] The PS2 version was the eighth bestseller in Australia, and both the PS2 and PSP versions were the top sellers on their respective platforms.[143] The DS version was eighth most sold among DS games in Australia.[143] In the United States, the Wii version sold 223,000 copies in September 2008, making it the ninth best-selling game that month.[144][145] In the United States, the PlayStation 2 version was the 14th best-selling game in September 2008, selling over 100,000 copies.[151]
+
+Further reading[edit]
+Williams, Sean (August 19, 2008). Star Wars: The Force Unleashed. Del Rey Books. ISBN 978-0345502858.
+Notes[edit]
+
+
+^ Ported to Windows and Mac OS X by Aspyr.
+
+^ iOS, J2ME and N-Gage versions published by THQ Wireless; Switch version published by Aspyr.
+
+^ Wii and handheld versions only.
+
+^ In the Wii, PS2, and PSP versions, after this battle, Vader sends Starkiller to the Jedi Temple  on Coruscant for additional training. After fighting past Imperial forces, Starkiller endures the Jedi Trial of Skill by battling and defeating a simulation of the ancient Sith Lord, Darth Desolous.
+
+^ In the Wii, PS2, and PSP versions, after this battle, Vader sends Starkiller back to the Jedi Temple. After fighting past Imperial forces, Starkiller endures the Jedi Trial of Insight by battling a simulation of the ancient Sith Lord, Darth Phobos. Phobos senses Starkiller's attraction to Juno Eclipse and fear of her death and exploits it by taking Juno's form, but Starkiller defeats her.
+
+^ In the Wii, PS2, and PSP versions, Starkiller meets and rescues Kota on Nar Shaddaa, then before going to Kashyyyk, returns to the Jedi Temple and endures the Jedi Trial of the Spirit by battling a simulation of his father, Kento Marek. It is here that Starkiller meets his father and discovers his true identity, replacing the sequence of him visiting his old home.
+
+^ In the Wii, PS2, and PSP versions, the battle against PROXY is replaced with a battle against an Emperor's Shadow Guard. After this, Starkiller travels to Cloud City to rescue Garm Bel Iblis, who was kidnapped by the criminal Chop'aa Notimo and his enforcer, Kleef.
+
+
+References[edit]
+
+
+^ arn (September 15, 2008). "'Star Wars Force Unleashed' Now Available". TouchArcade. Archived from the original on July 10, 2024. Retrieved July 10, 2024.
+
+^ "Overview". Star Wars: The Force Unleashed. LucasArts. Archived from the original on June 12, 2014. Retrieved March 8, 2008.
+
+^ "Unleash the Secret Apprentice on Tatooine!". Lucasfilm. August 27, 2009. Archived from the original on August 30, 2009. Retrieved August 27, 2009.
+
+^ "Star Wars: The Force Unleashed -- Ultimate Sith Edition". IGN. Archived from the original on July 30, 2009. Retrieved January 1, 2010.
+
+^ "Star Wars: The Force Unleashed Announced for Nintendo Switch". February 9, 2022. Archived from the original on February 10, 2022. Retrieved February 10, 2022.
+
+^ "The Legendary Star Wars Expanded Universe Turns a New Page". StarWars.com. April 25, 2014. Archived from the original on September 10, 2016. Retrieved May 26, 2016.
+
+^ McMilian, Graeme (April 25, 2014). "Lucasfilm Unveils New Plans for Star Wars Expanded Universe". The Hollywood Reporter. Archived from the original on August 30, 2016. Retrieved May 26, 2016.
+
+^ Grant, Christopher (February 23, 2010). "Star Wars: The Force Unleashed has sold seven million copies". Engadget. Archived from the original on January 28, 2021. Retrieved April 6, 2020.
+
+^ Faylor, Chris (December 12, 2009). "Star Wars: The Force Unleashed 2 Revealed". Shacknews. Archived from the original on August 26, 2024. Retrieved December 12, 2009.
+
+^ a b c Paul, Ure (August 5, 2008). "Star Wars: The Force Unleashed Interview". Actiontrip. p. 1. Archived from the original on August 30, 2008. Retrieved August 31, 2008.{{cite web}}:  CS1 maint: unfit URL (link)
+
+^ Roper, Chris (September 15, 2008). "Star Wars: The Force Unleashed Review". IGN. p. 1. Archived from the original on September 18, 2008. Retrieved September 15, 2008.
+
+^ a b c d e f g h Howson, Greg (July 14, 2008). "Star Wars Force Unleashed — new interview". The Guardian. London. Archived from the original on July 19, 2008. Retrieved August 31, 2008.
+
+^ a b Paul, Ure (August 5, 2008). "Star Wars: The Force Unleashed Interview". Actiontrip. p. 2. Archived from the original on August 17, 2008. Retrieved August 31, 2008.{{cite web}}:  CS1 maint: unfit URL (link)
+
+^ Brophy-Warren, Jamin (September 12, 2008). "Trip to the Dark Side". Adviser. The Wall Street Journal. Archived from the original on March 8, 2021. Retrieved September 14, 2008.
+
+^ a b Aziz, Hamza (July 7, 2008). "Hands-on with Star Wars: The Force Unleashed (Wii/PS2)". Destructoid. Archived from the original on February 19, 2019. Retrieved August 10, 2017.
+
+^ Casamassina, Matt (July 2, 2008). "Hands on: Star Wars: The Force Unleashed (DS)". IGN. Archived from the original on July 28, 2016. Retrieved August 10, 2017.
+
+^ a b c d Crecente, Brian (September 30, 2008). "New Campaign, Characters Coming to The Force Unleashed". Kotaku. Archived from the original on October 1, 2008. Retrieved September 30, 2008.
+
+^ a b c d VanOrd, Kevin (September 18, 2008). "The Force Unleashed PSP Review". GameSpot. Archived from the original on June 21, 2020. Retrieved September 22, 2020.
+
+^ "Back cover of the DS version of The Force Unleashed (UK)". MobyGames. Archived from the original on February 28, 2021. Retrieved August 10, 2017. Caption 3: "Battle your friends with unleashed multi-player action."
+
+^ Cameron Swad (February 10, 2022). "Star Wars: The Force Unleashed on Switch Using The Wii Version is a Double Edged Sword". Game Rant. Archived from the original on February 11, 2022. Retrieved August 7, 2024.
+
+^ Aspyr Daniel. "STAR WARS™: The Force Unleashed™ (Nintendo Switch) FAQ". Aspyr. Retrieved August 7, 2024.
+
+^ a b c DiGiacomo, Frank (April 2008). "The Game Has Changed". Vanity Fair. Condé Nast Publications. p. 3. Archived from the original on April 5, 2008. Retrieved April 14, 2008.
+
+^ Ramsay, Randolph (May 16, 2008). "Star Wars: The Force Unleashed Updated Impressions". GameSpot. Retrieved May 20, 2008.
+
+^ "A New Chapter: The Story of The Force Unleashed". Star Wars: Force Unleashed. GameTrailers. June 12, 2008. Archived from the original on June 13, 2008. Retrieved June 15, 2008.
+
+^ "Starkiller (Darth Vader's Secret Apprentice)". Databank. Lucasfilm. Archived from the original on June 28, 2011. Retrieved November 6, 2009.
+
+^ a b TomM_GScom (December 5, 2008). "Force Unleashed DLC now available". GameSpot. Archived from the original on December 8, 2008. Retrieved December 5, 2008.
+
+^ a b c d Thorsen, Tor (July 24, 2009). "Force Unleashed unleashing more DLC, Sith Edition". GameSpot. Archived from the original on July 28, 2009. Retrieved July 25, 2009.
+
+^ a b c Shaun, McInnis (August 19, 2009). "Star Wars: The Force Unleashed DLC Hands-On". GameSpot. Retrieved August 29, 2009.
+
+^ a b c d Gandhi, Mayur (May 16, 2008). "The Force Unleashed: Interview with Dan Wasson". NZGamer.com. p. 1. Archived from the original on July 22, 2012. Retrieved May 20, 2008.
+
+^ a b c d e f Keighley, Geoff (May 28, 2008). "Star Wars: The Force Unleashed". GameTrailers & Spike TV. Archived from the original on September 11, 2012. Retrieved August 31, 2008.
+
+^ a b c d e f g h i j "A Force Unleashed Interview With LucasArts' Haden Blackman". Galactic Binder. Archived from the original on May 12, 2012. Retrieved September 11, 2008.
+
+^ Little Nemo (August 19, 2008). "Star Wars: The Force Unleashed Interview". UGO. Archived from the original on February 23, 2009. Retrieved August 31, 2008.
+
+^ Williams, Sean (August 19, 2008). The Force Unleashed. Star Wars. Del Rey. p. 316. ISBN 978-0-345-49902-8. His full name was Galen Marek
+
+^ Lupi, Andrew (December 26, 2008). "Interview with Sam Witwer". EU Cantina.net. Archived from the original on October 2, 2011. Retrieved January 1, 2009.
+
+^ a b c Blackman, W. Haden (September 17, 2007). "Casting and Capturing Captivating Performances". Lucasfilm. p. 2. Archived from the original on June 29, 2011. Retrieved August 31, 2008.
+
+^ "Star Wars The Force Unleashed: 10 Things Parents Should Know". What They Play. September 11, 2008. p. 1. Archived from the original on September 13, 2008. Retrieved September 14, 2008.
+
+^ "Skywalker, Luke". Databank. Lucasfilm. Archived from the original on June 29, 2011. Retrieved September 4, 2008.
+
+^ a b c d e f "Star Wars: The Force Unleashed — Making the Novel". Lucasfilm. Archived from the original on August 31, 2008. Retrieved August 31, 2008.
+
+^ Schedeen, Jesse (July 7, 2008). "Juno Eclipse". The Force Unleashed: Cast of Characters. IGN. Archived from the original on August 13, 2008. Retrieved August 13, 2008.
+
+^ a b "A Force Wrecking Ball Pt. 2: The Characters". Star Wars: Force Unleashed. GameTrailers. September 21, 2007. Archived from the original on November 8, 2008. Retrieved August 13, 2008.
+
+^ a b c d e f g h i j k l m Blackman, W. Haden (October 31, 2007). "The Force Unleashed: Co-Star Evolution". Lucasfilm. Archived from the original on November 1, 2007. Retrieved August 31, 2008.
+
+^ Schedeen, Jesse (September 12, 2008). "Star Wars: The Force Unleashed TPB Review". IGN. Archived from the original on September 24, 2008. Retrieved September 28, 2008.
+
+^ a b Szadkowski, Joseph (September 15, 2008). "ZADZOOKS: Star Wars, The Force Unleashed review". Technology. The Washington Times. p. 2. Archived from the original on December 16, 2008. Retrieved September 16, 2008.
+
+^ Rector, Brett (March 16, 2007). "Production Diary: The Concept of The Force Unleashed". Lucasfilm. Archived from the original on September 15, 2008. Retrieved August 31, 2008.
+
+^ a b c d "Unleashing The Force Part 1: The New Beginning". Star Wars: Force Unleashed. GameTrailers. May 25, 2007. Archived from the original on March 9, 2008. Retrieved August 15, 2008.
+
+^ a b c "Star Wars: The Force Unleashed Postmortem Interview". GameSpot. September 13, 2008. Retrieved September 14, 2008.
+
+^ a b c d "GDC '08: LucasArts prioritizing PS3 dev, unleashing Force". GameSpot. February 22, 2008. Retrieved February 23, 2008.
+
+^ a b Blackman, W. Haden (March 22, 2007). "The Force Unleashed: From Concept to Console". Star Wars: Gaming. Lucasfilm. p. 1. Archived from the original on June 28, 2011. Retrieved March 9, 2008.
+
+^ Rector, Brett (March 1, 2007). "Production Diary: A Tale of Many Storylines". Lucasfilm. Archived from the original on June 28, 2011. Retrieved August 31, 2008.
+
+^ a b Rector, Brett (February 22, 2007). "Production Diary: How It All Began". Lucasfilm. Archived from the original on September 15, 2008. Retrieved August 31, 2008.
+
+^ a b c Blackman, W. Haden (March 22, 2007). "The Force Unleashed: From Concept to Console". Lucasfilm. p. 2. Archived from the original on September 27, 2008. Retrieved September 7, 2008.
+
+^ "Star Wars: The Force Unleashed Webdoc #3". GameSpot. January 25, 2008. Retrieved February 23, 2008.
+
+^ a b c "Star Wars The Force Unleashed Interview". Skewed & Reviewed. September 2, 2008. Archived from the original on September 12, 2008. Retrieved September 6, 2008.
+
+^ Baker, Chris (September 2008). "Master of the Universe". Wired. Condé Nast Publications. p. 136. ISSN 1059-1028.
+
+^ Ralph, Nate (August 18, 2008). "New Star Wars Videogame Unleashes the Force in You". Wired.com. p. 2. Archived from the original on August 24, 2008. Retrieved August 22, 2008.
+
+^ a b "Star Wars: The Force Unleashed Continues the Star Wars Adventure". Star Wars: Gaming. Lucasfilm. February 14, 2007. Archived from the original on March 17, 2008. Retrieved March 8, 2008.
+
+^ Haden Blackman, W.; Rector, Brett (2008). The Art and Making of Star Wars: The Force Unleashed. Insight Editions/Palace Press. ISBN 978-1933784250.
+
+^ Unleashing The Tech Pt. 3: The Power Behind The Force (WMV). Archived from the original on December 16, 2008. Retrieved October 20, 2008.
+
+^ a b c "The technology of The Force Unleashed". tech & gadgets. MSNBC. August 1, 2008. Archived from the original on August 26, 2008. Retrieved August 26, 2008.
+
+^ The PSP version did not have this
+
+^ Bramwell, Tom (February 25, 2008). "Indy Jones game "in production"". Eurogamer. Archived from the original on October 28, 2021. Retrieved October 25, 2021.
+
+^ Yin-Poole, Wesley (September 12, 2008). "Force Unleashed dev reacts to PC gamer outcry". videogamer.com. Archived from the original on September 17, 2012. Retrieved September 14, 2008.
+
+^ "Star Wars: The Force Unleashed: Coming to PC and Mac this Fall". IGN. July 24, 2009. Archived from the original on July 26, 2009. Retrieved July 25, 2009.
+
+^ a b c Vuckovic, Daniel; James Mitchell; Aaron Meacham; Tim Hough (September 8, 2008). "Star Wars: The Force Unleashed Wii Preview + Developer Interview". Vooks. Archived from the original on September 9, 2008. Retrieved September 8, 2008.
+
+^ DiGiacomo, Frank (April 2008). "The Game Has Changed". Vanity Fair. Condé Nast Publications. p. 1. Archived from the original on April 5, 2008. Retrieved April 14, 2008.
+
+^ Rector, Brett (April 30, 2007). "Production Diary: Effecting the Force". Lucasfilm. Archived from the original on September 15, 2008. Retrieved August 31, 2008.
+
+^ Rector, Brett. "Brett's Production Diary #13". Lucasfilm. Archived from the original on September 14, 2008. Retrieved September 15, 2008. - accessible via Game Info -> Production Diaries
+
+^ "Star Wars: The Force Unleashed Launch Event Visit 1". GameSpot. September 19, 2008. Archived from the original on April 11, 2009. Retrieved September 20, 2008.
+
+^ Rector, Brett (June 1, 2007). "Production Diary: The Faces and Voices of The Force Unleashed". Lucasfilm. Archived from the original on August 30, 2008. Retrieved September 1, 2008.
+
+^ a b c d Blackman, W. Haden (September 17, 2007). "Casting and Capturing Captivating Performances". Lucasfilm. p. 1. Archived from the original on August 25, 2008. Retrieved August 31, 2008.
+
+^ a b c "Star Wars: The Force Unleashed — Orchestra Recording Session at Skywalker Sound". Music 4 Games. April 14, 2008. Archived from the original on April 22, 2008. Retrieved April 14, 2008.
+
+^ a b c d Coleman, Christopher. "The Force Unleashed by Mark Griskey". Tracksounds. Archived from the original on January 7, 2016. Retrieved August 22, 2008.
+
+^ "Latest BestSellers of Hardcover Fiction — Week of September 1, 2008". Publishers Weekly. Archived from the original on September 13, 2008. Retrieved August 30, 2008.
+
+^ Cowles, Gregory (August 30, 2008). "Best Sellers". Books. The New York Times. Archived from the original on June 9, 2014. Retrieved August 30, 2008.
+
+^ "Latest BestSellers of Hardcover Fiction - Week of September 8, 2008". Publishers Weekly. Archived from the original on September 13, 2008. Retrieved September 6, 2008.
+
+^ "Best Sellers". Books. The New York Times. September 5, 2008. Archived from the original on November 28, 2020. Retrieved September 6, 2008.
+
+^ "This week's top 150 best sellers — Based on sales through Sunday, August 24, 2008". USA Today. Archived from the original on July 1, 2012. Retrieved August 30, 2008.
+
+^ "Star Wars: The Force Unleashed TPB". Dark Horse. Archived from the original on April 7, 2008. Retrieved June 4, 2008.
+
+^ Siegel, Lucas (August 27, 2008). "Pixels & Panels: Star Wars: The Force Unleashed". Newsarama. Archived from the original on January 7, 2009. Retrieved August 31, 2008.
+
+^ Schedeen, Jesse (September 12, 2008). "Star Wars: The Force Unleashed TPB Review". IGN. Archived from the original on December 11, 2008. Retrieved September 14, 2008.
+
+^ Pawlus, Adam. "Hasbro Celebrates Star Wars 30th Anniversary With Cool Figures And Spare Change". Toy Fair 2007. Galactic Hunter.com. Archived from the original on May 27, 2013. Retrieved June 7, 2008.
+
+^ 
+"Holiday Gift Guide '08". PlayStation: The Official Magazine. Future US.
+
+^ a b "Downloadable Content Soon To be Unleashed". Lucasfilm. September 30, 2008. Archived from the original on October 1, 2008. Retrieved September 30, 2008.
+
+^ Magrino, Tom (February 19, 2010). "Force Unleashed sells 7 million, Hoth DLC arrives". GameSpot. Archived from the original on September 16, 2010. Retrieved February 19, 2010.
+
+^ Gallegos, Anthony (September 22, 2008). "Star Wars: The Force Unleashed (WII)". 1UP.com. Archived from the original on January 5, 2010. Retrieved July 28, 2009.
+
+^ Varanini, Giancarlo (September 15, 2008). "Star Wars: The Force Unleashed (PS3)". 1UP.com. Archived from the original on January 5, 2010. Retrieved September 15, 2008.
+
+^ Haywald, Justin (September 15, 2008). "Star Wars: The Force Unleashed (PSP)". 1UP.com. Archived from the original on June 22, 2011. Retrieved September 15, 2008.
+
+^ Nelson, Mike (September 17, 2008). "Star Wars: The Force Unleashed (WII)". 1UP.com. Archived from the original on January 5, 2010. Retrieved July 28, 2009.
+
+^ Varanini, Giancarlo (September 15, 2008). "Star Wars: The Force Unleashed (Xbox 360)". 1UP.com. Archived from the original on January 5, 2010. Retrieved September 15, 2008.
+
+^ a b "Star Wars: The Force Unleashed". Electronic Gaming Monthly. October 2008.
+
+^ a b Reiner, Andrew (September 15, 2008). "Star Wars: The Force Unleashed Review". Game Informer. Archived from the original on August 20, 2010. Retrieved September 18, 2010.
+
+^ a b c Petit, Carolyn (September 15, 2008). "Star Wars: The Force Unleashed Review". GameSpot. Archived from the original on December 4, 2008. Retrieved September 16, 2008.
+
+^ a b c VanOrd, Kevin (November 5, 2009). "Force Unleashed Sith Ed. Review". GameSpot. Retrieved February 13, 2010.
+
+^ VanOrd, Kevin (September 15, 2008). "Star Wars: The Force Unleashed Review". GameSpot. Retrieved September 16, 2008.
+
+^ a b c d e f VanOrd, Kevin (September 15, 2008). "Star Wars: The Force Unleashed Review". GameSpot. p. 1. Archived from the original on December 1, 2008. Retrieved September 15, 2008. - PS3 review identical to Xbox 360 review Archived 2011-10-02 at the Wayback Machine
+
+^ a b c VanOrd, Kevin (September 15, 2008). "Star Wars: The Force Unleashed Review". GameSpot. Archived from the original on December 1, 2008. Retrieved September 15, 2008.
+
+^ VanOrd, Kevin (September 15, 2008). "Star Wars: The Force Unleashed Review". GameSpot. p. 1. Archived from the original on October 2, 2011. Retrieved September 15, 2008.
+
+^ Casamassina, Matt (September 17, 2008). "Star Wars: The Force Unleashed". IGN. Archived from the original on March 23, 2009. Retrieved July 28, 2009.
+
+^ Roper, Chris (November 2, 2009). "Star Wars: The Force Unleashed - Ultimate Sith Edition Review". p. 2. Archived from the original on November 5, 2009. Retrieved February 13, 2010.
+
+^ a b Roper, Chris (September 15, 2008). "Star Wars: The Force Unleashed Review". IGN. p. 2. Archived from the original on September 18, 2008. Retrieved September 17, 2008.
+
+^ a b c d Roper, Chris (September 15, 2008). "Star Wars: The Force Unleashed Review". IGN. p. 3. Archived from the original on September 18, 2008. Retrieved September 15, 2008.
+
+^ Roper, Chris (September 15, 2008). "Star Wars: The Force Unleashed Review". IGN. p. 2. Archived from the original on September 18, 2008. Retrieved September 15, 2008.
+
+^ Bozon, Mark (September 15, 2008). "Star Wars: The Force Unleashed Review (Wii)". IGN. p. 1. Archived from the original on September 18, 2008. Retrieved September 15, 2008.
+
+^ "Wii Review: Star Wars: The Force Unleashed". Official Nintendo Magazine. Archived from the original on October 26, 2008. Retrieved January 8, 2009.
+
+^ Cohen, Corey (September 16, 2008). "Star Wars: The Force Unleashed". Official Xbox Magazine. Archived from the original on September 19, 2008. Retrieved September 21, 2008.
+
+^ a b c d e f g "Star Wars: The Force Unleashed". X-Play. G4. Archived from the original on May 17, 2017. Retrieved September 15, 2008.
+
+^ "Star Wars: The Force Unleashed — DS". GameRankings. Archived from the original on April 12, 2013. Retrieved April 19, 2013.
+
+^ "Star Wars: The Force Unleashed — PS2". GameRankings. Archived from the original on February 15, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed — PS3". GameRankings. Archived from the original on January 19, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed — PSP". GameRankings. Archived from the original on February 15, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed — WII". GameRankings. Archived from the original on February 15, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed — X360". GameRankings. Archived from the original on February 2, 2009. Retrieved April 19, 2013.
+
+^ "Star Wars: The Force Unleashed". DS. Metacritic. Archived from the original on October 1, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed". PS2. Metacritic. Archived from the original on November 3, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed". PS3. Metacritic. Archived from the original on March 4, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed". PSP. Metacritic. Archived from the original on February 24, 2009. Retrieved July 25, 2009.
+
+^ "Star Wars: The Force Unleashed". WII. Metacritic. Archived from the original on April 3, 2009. Retrieved July 25, 2009.
+
+^ a b c d "Star Wars: The Force Unleashed". 360. Metacritic. Archived from the original on April 20, 2009. Retrieved July 25, 2009.
+
+^ a b "Best of 2008 Special Achievements". GameSpot. Archived from the original on December 27, 2008. Retrieved December 28, 2008.
+
+^ "Star Wars: The Force Unleashed critic reviews". Metacritic. Fandom. Archived from the original on July 10, 2024. Retrieved July 10, 2024.
+
+^ "Star Wars: The Force Unleashed - Ultimate Sith Edition critic reviews". Metacritic. Fandom. Archived from the original on July 10, 2024. Retrieved July 10, 2024.
+
+^ "Third Quarter 2008 Sales Results From Top Global Video Games Software Markets Released" (Press release). NPD Group, GfK Chart-Track, Enterbrain. November 10, 2008. Archived from the original on December 20, 2008. Retrieved November 14, 2008.
+
+^ "The Force Unleashed Sells 1.5 Million Units Worldwide in Under One Week". Lucasfilm. September 23, 2008. Archived from the original on April 2, 2009. Retrieved October 25, 2008.
+
+^ "2009 awards winners". Writers Guild of America. February 7, 2009. Archived from the original on December 3, 2013. Retrieved February 9, 2009.
+
+^ "D.I.C.E. Awards By Video Game Details Star Wars: The Force Unleashed". interactive.org. Academy of Interactive Arts & Sciences. Archived from the original on November 16, 2023. Retrieved November 16, 2023.
+
+^ a b c "Star Wars: The Force Unleashed". GamePro. Bob Huseby. October 2008. p. 89. ISSN 1042-8658.
+
+^ a b c d VanOrd, Kevin (September 15, 2008). "Star Wars: The Force Unleashed Review". GameSpot. p. 2. Retrieved September 15, 2008. - PS3 review (pg. 2) identical to Xbox360 review (pg. 2) Archived 2008-12-08 at the Wayback Machine
+
+^ Grossman, Lev (November 3, 2008). "7. Star Wars: The Force Unleashed". Time. Time Warner. Archived from the original on December 11, 2008. Retrieved December 10, 2008.
+
+^ "Special Achievement". Best of 2008. GameSpot. Archived from the original on December 23, 2008. Retrieved December 19, 2008.
+
+^ "40 Games We'll Still Be Playing From 2008". Gaming Target. Archived from the original on February 25, 2021. Retrieved January 8, 2009.
+
+^ "Games: Best & worst of 2008". Entertainment Weekly. Archived from the original on February 4, 2009. Retrieved February 2, 2009.
+
+^ "GameTrailers.com Game of the Year Awards 2008: Most Disappointing Game". GameTrailers. Archived from the original on January 5, 2009. Retrieved January 6, 2009.
+
+^ "Best of 2008 Dubious Honors". GameSpot. Archived from the original on January 11, 2009. Retrieved December 28, 2008.
+
+^ a b Roper, Chris (September 15, 2008). "Star Wars: The Force Unleashed Review". IGN. p. 2. Archived from the original on September 18, 2008. Retrieved September 15, 2008.
+
+^ a b c Kohler, Chris (September 15, 2008). "Review: Force Unleashed's Lack of Fun Disturbing". Wired.com. Condé Nast Publications. Archived from the original on September 16, 2008. Retrieved September 15, 2008.
+
+^ "Star Wars: The Force Unleashed". GameTrailers. Archived from the original on September 19, 2008. Retrieved September 15, 2008.
+
+^ Roper, Chris (November 2, 2009). "Star Wars: The Force Unleashed — Sith Edition Review". IGN. p. 1. Archived from the original on November 5, 2009. Retrieved November 2, 2009.
+
+^ a b Roper, Chris (November 2, 2009). "Star Wars: The Force Unleashed — Sith Edition Review". IGN. p. 2. Archived from the original on November 5, 2009. Retrieved November 2, 2009.
+
+^ Hryb, Larry (August 2, 2008). "LIVE Activity for week of August 25th". Archived from the original on September 5, 2008. Retrieved September 3, 2008.
+
+^ Hryb, Larry (January 4, 2009). "The Top 20 LIVE Games of 2008". Archived from the original on July 8, 2012. Retrieved January 4, 2009.
+
+^ Hryb, Larry (September 23, 2008). "LIVE Activity for week of September 15th". Archived from the original on September 27, 2008. Retrieved September 24, 2008.
+
+^ Hryb, Larry (September 30, 2008). "LIVE Activity for week of September 22nd". Archived from the original on October 2, 2008. Retrieved October 3, 2008.
+
+^ a b c d Kozanecki, James (September 24, 2008). "Aussie game charts: September 15–21". GameSpot. Retrieved September 25, 2008.
+
+^ a b Carless, Simon (October 16, 2008). "NPD: September Games Sales Down 6%, But Force, Fit, Rock Band 2 Reign". Gamasutra. Archived from the original on February 28, 2021. Retrieved November 6, 2008.
+
+^ a b Thorsen, Tor (October 16, 2008). "NPD: US game sales slip 7 percent in Sept". GameSpot. Archived from the original on May 11, 2009. Retrieved October 25, 2008.
+
+^ a b "Nintendo Power". Nintendo Power. Vol. 233. Future US. 2012. ISSN 1041-9551.
+
+^ Crowshaw, Yahtzee (October 8, 2008). "Star Wars: The Force Unleashed Review". The Escapist. Archived from the original on October 9, 2008. Retrieved October 8, 2008.
+
+^ Roper, Chris (September 15, 2008). "Star Wars: The Force Unleashed Review". IGN. p. 1. Archived from the original on September 18, 2008. Retrieved September 15, 2008.
+
+^ "IGN Wii: Best Story 2008". IGN. December 18, 2008. Archived from the original on December 22, 2008. Retrieved December 19, 2008.
+
+^ "IGN Wii: Best Voice Acting 2008". IGN. December 18, 2008. Archived from the original on December 22, 2008. Retrieved December 19, 2008.
+
+^ Matthews, Matt (October 20, 2008). "NPD: Behind The Numbers, September 2008". Gamasutra. p. 3. Archived from the original on October 23, 2008. Retrieved November 6, 2008.
+
+
+External links[edit]
+
+
+
+Wikiquote has quotations related to Star Wars: The Force Unleashed.
+
+Official website
+Star Wars: The Force Unleashed on Wookieepedia, a Star Wars wiki
+Star Wars: The Force Unleashed at MobyGames
+Star Wars: The Force Unleashed at IMDb
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar Wars Legends novels (1976–2014)Film novelizations
+From the Adventures of Luke Skywalker (1976)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Episode I – The Phantom Menace (1999)
+Episode II – Attack of the Clones (2002)
+Episode III – Revenge of the Sith (2005)
+The Clone Wars (2008)
+Series
+The Han Solo Adventures (1979–80)
+The Lando Calrissian Adventures (1983)
+Thrawn (1991–98)
+Jedi Prince (1992–93)
+Jedi Academy (1994)
+Callista trilogy (1995–97)
+Young Jedi Knights (1995–98)
+The Black Fleet Crisis (1996–98)
+X-wing (1996–12)
+Galaxy of Fear (1997–98)
+The Han Solo Trilogy (1997–98)
+Jedi Apprentice (1999–02)
+The Rising Force
+The New Jedi Order (1999–03)
+Jedi Quest (2001–04)
+Dark Nest (2004)
+Republic Commando (2004–09)
+The Last of the Jedi (2005–07)
+Legacy of the Force (2006–08)
+Fate of the Jedi (2009–12)
+The Old Republic series
+Fatal Alliance (2010)
+Revan (2011)
+Annihilation (2012)
+
+Standalone
+Splinter of the Mind's Eye (1978)
+The Truce at Bakura (1993)
+The Courtship of Princess Leia (1994)
+The Crystal Star (1994)
+The New Rebellion (1996)
+Shadows of the Empire (1996)
+I, Jedi (1998)
+Rogue Planet (2000)
+Cloak of Deception (2001)
+The Approaching Storm (2002)
+A Forest Apart (2003)
+Tatooine Ghost (2003)
+Survivor's Quest (2004)
+Labyrinth of Evil (2005)
+Dark Lord: The Rise of Darth Vader (2005)
+Allegiance (2007)
+Millennium Falcon (2008)
+Death Troopers (2009)
+Scoundrels (2012)
+Crucible (2013)
+Full list of Star Wars books
+Authority control databases: National FranceBnF data
+Portals: Video games Speculative fiction Science fiction 2000s
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_The_Force_Unleashed&oldid=1258366871"

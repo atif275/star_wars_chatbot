@@ -1,0 +1,565 @@
+2015 video game
+Not to be confused with Star Wars: Battlefront (2004 video game).
+
+
+2015 video gameStar Wars BattlefrontCover artDeveloper(s)DICE[a]Publisher(s)Electronic ArtsProducer(s)Sigurlína Ingvarsdóttir[2]Designer(s)Niklas FegraeusArtist(s)Ken BrownComposer(s)Gordy HaabSeriesStar Wars: BattlefrontEngineFrostbite 3Platform(s)PlayStation 4[3]Windows Xbox One[3]ReleaseNA: November 17, 2015AU: November 18, 2015EU: November 19, 2015Genre(s)First-person shooter, third-person shooterMode(s)Multiplayer[4]
+Star Wars Battlefront is an action shooter video game developed by DICE and published by Electronic Arts in November 2015. The game, based on the Star Wars film franchise, is the third major release in the Star Wars: Battlefront sub-series, but is considered a reboot to the previous games, instead of a sequel,[5] to reflect the new Star Wars canon that Lucasfilm established (to replace the Star Wars expanded universe) after being acquired by The Walt Disney Company.
+Battlefront received mixed to positive reviews from critics, who praised its gameplay, visuals, music, technical aspects and high production values, but criticized its lack of content at launch in both single and multiplayer modes, and use of a season pass model. Despite this, the game was a commercial success with more than 14 million copies sold worldwide. A sequel, Star Wars Battlefront II, was released on November 17, 2017.
+
+
+Gameplay[edit]
+Players can control characters from the films, such as Luke Skywalker and Darth Vader.
+Star Wars Battlefront is an action game played from either a first-person or third-person view; players can switch views whenever desired, similar to previous games, except when controlling "hero" characters or their personal guards.[6] Players traverse planets from the original Star Wars trilogy, such as Endor, Hoth, Tatooine, Bespin, and Sullust, as well as the planet of Jakku introduced in the sequel trilogy. To navigate the game's various maps, players use a variety of vehicles, including both air and land-based vehicles, such as speeder bikes and AT-STs, which can be unlocked during every match by finding tokens that spawn randomly across the map.[7] Battles are planet-based, restricting players from exploring space. The only maps that are space-based were added through DLC, namely in the "Death Star" pack (released in September 2016), which included the titular Death Star, and the "Rogue One" pack (released in December 2016 and based on the movie of the same name), which included Scarif. The game's weapons, characters, gear, and abilities are customizable.[8] As new weapons are unlocked, players have the ability to share them with their teammates.[7] Battlefront does not feature iron sights apart from one blaster, but allows players to zoom in for better accuracy.[9]
+The game lets players choose whether to control a Rebel Alliance soldier or an Imperial Stormtrooper. Players can also assume the role of iconic characters from the Star Wars films, which serve as "heroes" and, similarly to vehicles, are unlocked during every match by finding specific tokens across the map. At launch, the hero roster included Luke Skywalker, Darth Vader, Han Solo, Emperor Palpatine, Leia Organa, and Boba Fett, with Nien Nunb, Greedo, Lando Calrissian, Dengar, Bossk, Chewbacca, Jyn Erso, and Orson Krennic being added later through DLC.[10][11] Non-playable characters such as C-3PO, Admiral Ackbar, and Jabba the Hutt also make minor appearances in the game.[12] The game includes cooperative missions, which can be played offline, but excludes a campaign mode. Players can complete the missions both independently and with bots or another player; the game supports split screen on consoles.[13] The game's online multiplayer mode supports up to 40 players in one match and consists of 16 multiplayer maps. These maps feature five locations from the Star Wars universe: Hoth, Tatooine, Endor, Sullust, and Jakku, with three more locations added through different DLCs: Cloud City on Bespin, the Death Star, and Scarif.[14][15]
+
+Multiplayer[edit]
+Multiplayer is the main focus of Battlefront. There are many different modes: 
+
+Walker Assault
+A mode where there are 40 players on each team, the Rebels and the Imperials. The Rebel's objective is to destroy the Empire's AT-AT walkers, which are advancing on their position. The Empire's objective is to prevent them from doing so. The Rebels must keep their uplink stations online so their Y-Wing bombers will be able to perform bombing runs on the walkers. The Empire must keep the uplinks offline or shut them down when necessary. 
+
+Fighter Squadron
+A starship-only mode, basically team deathmatch in the sky. Additionally, each side will spawn in a transport ship, which the other team must destroy. Either team wins upon reaching 200 points. 
+
+Blast
+A team deathmatch-type mode with 20 players. Whichever team gets 100 kills first wins. 
+
+Supremacy
+A 40-player mode; the objective for both teams is to capture as many control points as possible. The team that captures the most control points will win.
+
+Hero Hunt
+A "Cat-and-Mouse" style game mode which pits a single Hero character against seven other players on the opposing team. The Hero must stay alive as long as possible and kill attacking pursuers. Once a pursuer kills the Hero, the round ends and the players that dealt the most damage will become the next Hero. The person with the highest number of kills at the end of the match, or the first one to obtain 50 will win the game.
+
+Heroes vs. Villains
+This round-based game mode features all hero and villain characters from the Rebel Alliance and Galactic Empire. Teams of six must keep their three heroes or villains (four in the Outer Rim maps) alive while destroying the enemy heroes or villains of the other team. The heroes or villains are supported by infantry. For heroes and villains that have bodyguards, they are limited to two spawns only. The first team to win five rounds will win the match.
+
+Cargo
+This game mode has two teams of six tying to steal each other's cargo whilst defending their own. It is very similar to the capture the flag.
+
+Development and release[edit]
+A group of 30 attendees at the EB Games Expo 2015 play a match on a single server in Star Wars Battlefront.
+In May 2013, publisher Electronic Arts obtained exclusive rights to develop Star Wars games for gaming consoles, and its subsidiaries DICE, Visceral Games, and BioWare started work on Star Wars games after LucasArts was shut down.[16][17] DICE first acknowledged the game at Electronic Arts' E3 2013 press conference, along with a teaser trailer.[18] The game is built with the Frostbite 3 engine; studio head Patrick Söderlund stated that the game would be "DICE's interpretation of what Battlefront should be", while still incorporating elements from the previous two games. As such, DICE did not brand the new game as a sequel to Battlefront II, but a reboot of the franchise.[19][20] Söderlund said that the game almost was not developed, but that staffers at DICE lobbied to be given the project; he called DICE's development of Battlefront "a match made in heaven".[21] Instead of using traditional modeling techniques, the developers used photogrammetry to produce the assets. Small teams formed by artists were responsible for selecting the right assets that could be used by level designers to build maps. According to DICE, the process of developing the assets for the game took half as much time as developing the assets for Battlefield 4, which were produced by using traditional modeling techniques.[22]
+In June 2014, it was revealed at EA's E3 2014 press conference that the ice planet Hoth and the forest moon of Endor would be playable maps for the game.[23] In late October of that year, it was revealed that the game would be released Christmas 2015, tying in with the release of Star Wars: The Force Awakens.[24] To meet the deadline, the team had to remove the game's single-player campaign mode.[25] In early March 2015, the first gameplay footage of the game was shown at a private retail event and received a standing ovation from the audience.[26] In April 2015, at Star Wars Celebration 2015 in Anaheim, California, the first gameplay details and the second trailer was released.[27] The first downloadable content of the game, entitled Battle of Jakku, was also announced during the event.[28]
+In April 2015, EA announced that Battlefront would release in North America on November 17 and in Europe on November 20 of that year.[29] They also announced that the game would be released in Australia on November 18.[30] It has been stated that the release date for Europe would fall on November 19.[31] It was confirmed that the game would not feature the Battlelog system, but to use a new system developed by Uprise, an Electronic Arts subsidiary based in Sweden, which has previously worked on the Battlelog system of Battlefield 4.[32] On June 15, further gameplay was shown at E3 2015 depicting the Walker Assault mode on Hoth from perspectives of both the Rebel Alliance and the Galactic Empire using various weapons, items and vehicles such as the AT-AT walker, Snowspeeders and TIE Fighters ending with playable characters Luke Skywalker and Darth Vader engaging in battle.[33] Another gameplay trailer featuring cooperative missions was also shown at the event.[34] An open beta of the game was released for PC, PlayStation 4 and Xbox One on October 8. The beta includes the Walker Assault, Drop Zone, and Survival mission modes.[35] The beta was originally set to close on October 12 but was extended to October 13 for testing of "extreme scenarios".[36] The beta was played by more than nine and a half million players.[37] According to Electronic Arts, it was their largest beta.[38]
+Fellow EA developer Criterion Games, known for making racing games, helped DICE develop the speeder bikes for the game.[39] Visceral Games also assisted in an undisclosed capacity.
+
+Downloadable content[edit]
+Star Wars Battlefront features downloadable content (DLC).  A season pass was announced on October 12, 2015, and includes four DLC packs. The Ultimate Edition was released digitally that includes the Deluxe Edition of the game and the season pass.[40] Aside from the contents of the season pass, additional content will be released for free, which includes new maps and star cards.[41]
+The first downloadable content release, titled Battle of Jakku, was revealed during Star Wars Celebration 2015 and was available as a free download to players on December 8, 2015.[42] Players who pre-ordered the game received the Battle of Jakku DLC a week earlier, on December 1, 2015. It features two maps set on planet Jakku.[43] Outer Rim is the second downloadable content for the game, which was released on March 22, 2016. It adds maps set in Jabba the Hutt's palace in Tatooine and a factory area in Sullust. It also includes iconic characters Nien Nunb and Greedo. The DLC is available to players who have purchased the game's Season Pass. Outer Rim is the first of the four DLC packs planned for Season Pass owners.[44] The second expansion pack is titled Bespin, and was released on June 21, 2016.[45] It introduces the Cloud City, Bespin, and allows players to play as the hero Lando Calrissian and the bounty hunter Dengar.[46] The third expansion pack, titled Death Star, was released on September 20, 2016,[47] and marked the debut of the Death Star in the game, as well as Chewbacca, and bounty hunter Bossk, as playable characters.[46][48] The final expansion pack as part of the Season Pass, Rogue One: Scarif, was released on December 20, 2016, based on the 2016 film Rogue One: A Star Wars Story. The expansion pack debuted the new tropical planet of Scarif introduced in the film. The expansion pack introduces characters Director Orson Krennic for the Empire and Jyn Erso for the Rebellion.[49]
+
+Rogue One: X-Wing VR Mission[edit]
+Criterion Games developed a PlayStation VR exclusive mission titled Rogue One: X-Wing VR Mission, taking place alongside the events of the 2016 Star Wars Anthology film, Rogue One: A Star Wars Story.[50] It was released free for the PlayStation 4 version of the game in December 2016 and requires the PlayStation VR headset and PlayStation Camera.[51]
+
+Tie-in game[edit]
+Base Command is a companion app available on the App Store and Google Play. Base Command can be played with or without owning Star Wars Battlefront. Players defend the Rebel base from the Galactic Empire using Star Cards featuring  vehicles, weapons, and power-ups. In the companion app, players can earn virtual credits, which can be used to unlock star cards, weapons, and character customization in the main game.[52][53]
+
+Tie-in novel[edit]
+A novel based on the game titled, Star Wars Battlefront: Twilight Company, was written by Alexander Freed, a former developer from Electronic Arts subsidiary BioWare.  It is his debut novel.  IGN gave the book a positive review.[54]
+
+Reception[edit]
+Pre-release[edit]
+Leon Hurley of GamesRadar had a positive impression of Star Wars Battlefront beta. He praised the game's gunplay for its being "strong" and seeming "great" but heavily criticized Walker Assault, one of the game's modes, for its difficulty of winning it as a Rebel. He compared the game's visuals to the Star Wars films' realistic clashes. Moreover, he praised the accuracy of Stormtroopers for its being "at least 100% true to the movie" and called wave-one soldiers "exceptionally special" while pointing out the flaw that the game had an unusual balance of Star Wars heroes and villains. For example, Darth Vader would be splatted by any passing ship while Luke Skywalker would have "far more luck on the 'looking epic' side of things" such as successfully destroying an AT-ST solo. Another flaw which he had pointed out is the "weird" and "infuriating" timing of ending scenes in which screens overlap the ends of matches.[55]
+The game's lack of a campaign for the single-player mode was criticized.[56] Steven Storm of Ars Technica praised the visuals, stating: "DICE has at least captured the look and feel of Star Wars, perhaps better than any other game with the license before it."[57] He likened gameplay to the "standard Battlefield formula of walk, get shot, respawn, and repeat...".[57]
+
+Post-release[edit]
+This section needs expansion. You can help by adding to it.  (November 2016)
+ReceptionAggregate scoreAggregatorScoreMetacritic(PC) 72/100[58](PS4) 73/100[59](XONE) 75/100[60]Review scoresPublicationScoreDestructoid6/10[61]Electronic Gaming Monthly7/10[62]Game Informer7.5/10[63]GameRevolution[64]GameSpot7/10[65]GamesRadar+[66]GameTrailers8.1/10[67]Giant Bomb[68]IGN8/10[69]PC Gamer (US)72/100[70]VideoGamer.com7/10[71]
+Star Wars Battlefront received "mixed reviews" for the PC and PlayStation 4 and positive reviews for the Xbox One, according to video game review aggregator Metacritic.[58][59][60] Mizuho Securities analyst Neil Doshi noted the negative reviews, but predicted that the game would prevail as a financial hit.[72] Mike Mahardy of GameSpot criticised the game's combat as repetitive.[63] Dan Ryckert of Giant Bomb praised the game for capturing the Star Wars feel.[68] Due to heavy criticism about the gameplay's lack of depth and approach to casual gamers,  Blake Jorgensen, Electronic Arts' chief financial officer admitted that the game was intentionally designed to be accessible for those new to first-person shooter games, or children wanting to play with their parents, going against the hardcore fanbase of Star Wars: Battlefront (2004).[73]
+The universal consensus among many critics is that the game's details are generally praiseworthy.[62][63][64][66][68][70][71] For that reason, Mitch Dyer of IGN referred to the game as one of the best-looking games of the generation.[69]
+The feeling of Battlefront's lack of content upon release was noticed by several critics.[62][68] Andrew Reiner of Game Informer criticized the Season Pass approach by feeling a little cheated given the sparse content available at launch.[63]
+The Official UK PlayStation Magazine listed the X-Wing mission as the fifth best PS VR game.[74]
+
+Sales[edit]
+Electronic Arts expected the game to sell nine to ten million copies before the end of the company's 2016 financial year on March 31, 2016.[75] After the release of the game's beta, the company hoped the game to sell at least 13 million copies by the end of March 2016.[76] Star Wars Battlefront debuted at number one in the UK for retail non-digital sales according to Chart-Track in its first week of release, and became the fourth fastest-selling title released in 2015. It marked the biggest launch of a video game in the Star Wars franchise, and exceeded the sales of Star Wars: The Force Unleashed, the previous record holder, by 117%.[77] It was also the fastest-selling online PlayStation 4 video game in the UK, breaking the record previously held by Destiny.[78]
+In early December 2015, GameStop president Tony Bartel told retail investors that a number of key November games had sold fewer copies than the chain had expected. Star Wars Battlefront was one of three titles listed, along with Halo 5 and Assassin's Creed Syndicate. Peter Moore, however, defended Star Wars Battlefront's launch sales and spoke out to investors to say that Electronic Arts was still standing by its target of selling 13 million copies by the end of March 2016.[79] According to analyst Michael Pachter, 12 million copies had been sold as of December 31, 2015.[80] Electronic Arts made its sales goal of shipping 13 million copies of the game by the start of 2016[81][82] and had shipped 14 million copies by May 2016.[83] Although launched in 2015, the game sold well enough to be the seventeenth best-selling game in the UK in 2016.[84] In Japan, the PlayStation 4 version sold 123,908 copies within its first week of release, placing it at number one on the all format sales chart.[85]
+
+Awards[edit]
+
+
+List of awards and nominations
+
+
+Award
+
+Category
+
+Result
+
+Ref.
+
+
+The Game Awards 2015
+
+Best Shooter
+
+Nominated
+
+[86]
+
+
+2015 National Academy of Video Game Trade Reviewers (NAVGTR) awards
+
+Sound Effects
+
+Won
+
+[87]
+
+
+Use of Sound, Franchise
+
+Won
+
+
+Lighting/Texturing
+
+Nominated
+
+
+Graphics, Technical
+
+Won
+
+
+19th Annual D.I.C.E. Awards
+
+Action Game of the Year
+
+Won
+
+[88]
+
+
+Outstanding Achievement in Art Direction
+
+Nominated
+
+
+Outstanding Achievement in Sound Design
+
+Won
+
+
+Outstanding Technical Achievement
+
+Nominated
+
+
+Sequel[edit]
+Main article: Star Wars Battlefront II (2017 video game)
+A sequel developed by EA DICE, Motive Studios and Criterion Games was released on November 17, 2017.[89]
+
+Notes[edit]
+
+
+^ Criterion Games assisted on developing the speeder bikes and the Rogue One: X-Wing VR Mission [1] and Visceral Games also assisted development.
+
+
+References[edit]
+
+
+^ Purchese, Robert (November 27, 2015). "Burnout studio Criterion helped make Star Wars Battlefront's Speeders". Eurogamer. Archived from the original on November 28, 2015. Retrieved November 28, 2015.
+
+^ "Meet EA's Sigurlina Ingvarsdottir, producer of Star Wars Battlefront". Archived from the original on December 4, 2020. Retrieved April 15, 2017.
+
+^ a b "Star Wars: Battlefront is a celebration of the original trilogy". GamesRadar. April 17, 2015. Archived from the original on April 21, 2015. Retrieved April 20, 2015.
+
+^ "Co-Op And 60 FPS, But No Campaign Or Space Battles". Inquisitr. April 17, 2015. Archived from the original on April 19, 2015. Retrieved April 19, 2015.
+
+^ Colwill, Tim. "Star Wars Battlefront will not be "Battlefront 3", but something new". Games.On.Net. Archived from the original on November 23, 2015. Retrieved July 30, 2015.
+
+^ Yin-Poole, Wesley (April 17, 2015). "Star Wars: Battlefront has 40-player cap, no campaign". Eurogamer. Archived from the original on April 18, 2015. Retrieved April 18, 2015.
+
+^ a b "Star Wars: Battlefront is a celebration of the original trilogy". GamesRadar. April 17, 2015. Archived from the original on April 21, 2015. Retrieved April 18, 2015.
+
+^ Felson, Wes (April 17, 2015). "Star Wars Battlefront "focusing on planetary battles," not space combat". PC Gamer. Archived from the original on April 18, 2015. Retrieved April 18, 2015.
+
+^ Sheridan, Connor (May 5, 2015). "Star Wars Battlefront has no ironsight aiming". GamesRadar. Archived from the original on May 19, 2015. Retrieved May 8, 2015.
+
+^ Jones, Gary (May 7, 2015). "Star Wars Battlefront's Boba Fett and Darth Vadar hero system details REVEALED". Express.co.uk. Archived from the original on May 10, 2015. Retrieved May 9, 2015.
+
+^ "Heroes and Villains of Star Wars Battlefront™: Play as Luke Skywalker, Darth Vader, Boba Fett and More". Star Wars. Archived from the original on November 3, 2015. Retrieved November 3, 2015.
+
+^ Nunneley, Stephany (April 17, 2015). "Star Wars: Battlefront has 40-player battles, play as Darth Vader and Boba Fett". VG247. Archived from the original on May 8, 2015. Retrieved May 5, 2015.
+
+^ Makuch, Eddie (April 17, 2015). "No Campaign Mode for Star Wars: Battlefront". GameSpot. Archived from the original on April 18, 2015. Retrieved April 18, 2015.
+
+^ Makuch, Eddie (April 17, 2015). "New Star Wars: Battlefront Gameplay Details Released, Trailer Arrives". GameSpot. Archived from the original on April 18, 2015. Retrieved April 18, 2015.
+
+^ Matulef, Jeffrey (May 4, 2015). "Star Wars: Battlefront will feature 12 multiplayer maps". Eurogamer. Archived from the original on May 7, 2015. Retrieved May 5, 2015.
+
+^ Sarker, Samit (May 6, 2013). "EA and Disney sign exclusive deal for rights to Star Wars games". Polygon. Archived from the original on April 27, 2016. Retrieved May 17, 2015.
+
+^ Goldfarb, Andrew (May 6, 2015). "EA Acquires Exclusive Star Wars Game License". IGN. Archived from the original on March 7, 2021. Retrieved May 17, 2015.
+
+^ Thier, Dave (June 10, 2013). "EA Announces New Star Wars: Battlefront Game". Forbes. Archived from the original on June 13, 2013. Retrieved June 10, 2013.
+
+^ Yin-Poole, Wesley (June 13, 2013). "Star Wars: Battlefront is "DICE's interpretation of what Battlefront should be"". Eurogamer. Archived from the original on May 15, 2015. Retrieved June 21, 2013.
+
+^ McWhertor, Michael (June 10, 2013). "Star Wars Battlefront in development at Battlefield studio DICE". Polygon. Archived from the original on November 12, 2020. Retrieved June 10, 2013.
+
+^ Robinson, Andy (June 24, 2013). "Interview: EA's Patrick Söderlund". Computer and Video Games. Future plc. p. 2. Archived from the original on February 9, 2015. Retrieved June 27, 2013.
+
+^ Hall, Charlie (March 17, 2016). "To ship Star Wars Battlefront, developers had to build their own AT-AT ... foot". Polygon. Vox Media. Archived from the original on October 10, 2016. Retrieved November 15, 2016.
+
+^ Petit, Carolyn (June 9, 2014). "E3 2014: Star Wars: Battlefront--We'll "See More Spring 2015"". GameSpot. CBS Interactive. Archived from the original on November 12, 2020. Retrieved June 13, 2014.
+
+^ Jordan Devore (October 28, 2014). "Star Wars: Battlefront Now Set for Holiday 2015". Destructoid. Archived from the original on March 5, 2016. Retrieved August 9, 2015.
+
+^ Phillips, Tom (May 18, 2016). "EA decided against Star Wars Battlefront campaign to meet Force Awakens film launch". Eurogamer. Archived from the original on May 19, 2016. Retrieved May 18, 2016.
+
+^ Scammell, David (March 4, 2015). "Star Wars Battlefront gameplay footage receives "superb ovation" at secret showing". VideoGamer.com. Archived from the original on May 18, 2015. Retrieved March 28, 2015.
+
+^ Nunneley, Stephany (April 17, 2015). "Star Wars: Battlefront – watch the lovely reveal trailer here". VG247. Archived from the original on April 18, 2015. Retrieved April 17, 2015.
+
+^ Dyer, Mitch (April 17, 2015). "Star Wars celebration: Free Battle of Jakku Battlefront DLC revealed". IGN. Archived from the original on April 19, 2015. Retrieved April 18, 2015.
+
+^ Dunning, Jason (April 17, 2015). "Star Wars Battlefront Release Date Fully Confirmed, Free Battle of Jakku DLC Detailed". PlayStation LifeStyle. Archived from the original on September 14, 2017. Retrieved April 17, 2015.
+
+^ Salter, Ben (April 20, 2015). "Star Wars Battlefront launching in Australia after US release". MMGN.com. Archived from the original on July 14, 2015. Retrieved April 20, 2015.
+
+^ Sheriden, Conner (November 5, 2015). "Take a tour of Star Wars Battlefront's planets and game modes". GamesRadar. Archived from the original on November 17, 2015. Retrieved November 18, 2015.
+
+^ Maiberg, Emanuel (April 18, 2015). "Star Wars: Battlefront Won't Use Battlefield's Battlelog System". GameSpot. Archived from the original on April 20, 2015. Retrieved April 18, 2015.
+
+^ Jon Hicks (June 15, 2015). "Watch Five Minutes of Star Wars Battlefront". Eurogamer. Archived from the original on July 19, 2015. Retrieved July 30, 2015.
+
+^ Mitch Dyer (June 15, 2015). "E3 2015: Star Wars: Battlefront – First Co-op Multiplayer Details". IGN. Archived from the original on July 22, 2015. Retrieved July 30, 2015.
+
+^ Yin-Poole, Wesley (September 1, 2015). "Star Wars Battlefront beta out early October". Eurogamer. Archived from the original on April 27, 2023. Retrieved September 1, 2015.
+
+^ Makuch, Eddie (October 11, 2015). "Star Wars Battlefront Beta Extended, Here's When It Now Ends". GameSpot. CBS Interactive. Archived from the original on October 12, 2015. Retrieved October 11, 2015.
+
+^ Everett, Matthew (November 9, 2015). "More than 9.5 million played the Star Wars Battlefront beta". EA Star Wars. Archived from the original on November 5, 2015. Retrieved November 9, 2015.
+
+^ Hussain, Tamoor (October 13, 2015). "Star Wars Battlefront Beta "Largest in History of EA"". GameSpot. Archived from the original on October 15, 2015. Retrieved October 14, 2015.
+
+^ "CriterionGames on Twitter". November 27, 2015. Archived from the original on March 5, 2016. Retrieved November 28, 2015.
+
+^ "Star Wars Battlefront Season Pass". Star Wars EA. EA. Archived from the original on October 13, 2015. Retrieved October 12, 2015.
+
+^ Chalk, Andy (January 27, 2016). "EA unveils Star Wars Battlefront freebies and Season Pass info". PC Gamer. Archived from the original on January 29, 2016. Retrieved January 27, 2016.
+
+^ "How to get Battle of Jakku DLC". Star Wars EA. EA. Archived from the original on April 22, 2015. Retrieved April 19, 2015.
+
+^ "Star Wars Battlefront Jakku Pre-Order Offer". Star Wars EA. EA. Archived from the original on April 18, 2015. Retrieved April 19, 2015.
+
+^ G. Macy, Seth (January 26, 2016). "Star Wars Battlefront Season Pass Revealed". IGN. Archived from the original on January 26, 2016. Retrieved January 27, 2016.
+
+^ Blain, Louise (June 10, 2016). "Star Wars Battlefront's Bespin DLC gets a release date and pretty art". GamesRadar. Archived from the original on June 11, 2016. Retrieved June 10, 2016.
+
+^ a b Dornbush, Jonathan (January 26, 2016). "Death Star, Bespin coming to Star Wars Battlefront via season pass". Entertainment Weekly. Archived from the original on January 29, 2016. Retrieved February 4, 2016.
+
+^ StarWars, EA (September 16, 2016). "Star Wars Battlefront: Death Star Gameplay Trailer". EA Games. Archived from the original on December 15, 2021. Retrieved September 16, 2016.
+
+^ Krupa, Daniel (July 16, 2016). "Star Wars Celebration 2016: Chewbacca and Bossk Announced for Battlefront". IGN. Archived from the original on July 20, 2016. Retrieved July 16, 2016.
+
+^ Krupa, Daniel (July 16, 2016). "Star Wars Celebration 2016: Rogue One DLC Announced for Star Wars Battlefront". IGN. Archived from the original on December 12, 2016. Retrieved July 16, 2016.
+
+^ Saed, Sherif (August 17, 2016). "Star Wars Battlefront X-wing VR Mission now has a more complex name to advertise Rogue One". VG247. Archived from the original on May 13, 2021. Retrieved August 17, 2016.
+
+^ Svensson, James (June 13, 2016). "Introducing Star Wars Battlefront: X-Wing VR Mission". PlayStation Blog. Archived from the original on December 17, 2016. Retrieved June 17, 2016.
+
+^ "Star Wars Battlefront: Base Command". Archived from the original on February 6, 2016. Retrieved February 6, 2016.
+
+^ "Base Command". Archived from the original on January 31, 2016. Retrieved February 6, 2016.
+
+^ Petty, Jared (November 3, 2015). "Star Wars Battlefront: Twilight Company Review". IGN. Ziff Davis. Retrieved January 24, 2024.
+
+^ Leon Hurley (October 9, 2015). "The Best and Worst of the Star Wars Battlefront Beta So Far". GamesRadar. Archived from the original on November 22, 2015. Retrieved November 21, 2015.
+
+^ Balestriere, Vincent (August 17, 2015). "Star Wars Battlefront' Has No Single-Player Campaign, And That's A Shame". International Business Times. Archived from the original on October 25, 2015. Retrieved October 10, 2015.
+
+^ a b Strom, Steven (October 10, 2015). "Star Wars Battlefront beta provides a delightfully unbalanced battle of Hoth". Ars Technica. Condé Nast. Archived from the original on October 11, 2015. Retrieved October 11, 2015.
+
+^ a b "Star Wars Battlefront for PC Reviews". Metacritic. Archived from the original on January 31, 2013. Retrieved November 17, 2019.
+
+^ a b "Star Wars Battlefront for PlayStation 4 Reviews". Metacritic. Archived from the original on January 29, 2018. Retrieved November 17, 2019.
+
+^ a b "Star Wars Battlefront for Xbox One Reviews". Metacritic. Archived from the original on December 30, 2017. Retrieved November 17, 2019.
+
+^ Carter, Chris (November 17, 2015). "Review: Star Wars Battlefront". Destructoid. Archived from the original on November 18, 2015. Retrieved November 17, 2019.
+
+^ a b c Plessas, Nick (November 17, 2015). "Star Wars Battlefront review". Electronic Gaming Monthly. Archived from the original on November 19, 2015. Retrieved November 17, 2015.
+
+^ a b c d Reiner, Andrew (November 17, 2015). "A Little Short For A Stormtrooper - Star Wars Battlefront - Xbox One". Game Informer. Archived from the original on November 19, 2015. Retrieved November 17, 2015.
+
+^ a b Peterson, Blake (November 16, 2015). "Star Wars: Battlefront (2015) Review". Game Revolution. Archived from the original on November 18, 2015. Retrieved November 16, 2015.
+
+^ Mahardy, Mike (November 16, 2015). "Star Wars Battlefront Review". GameSpot. Archived from the original on November 18, 2015. Retrieved November 16, 2015.
+
+^ a b Hartup, Andy (November 16, 2015). "Star Wars Battlefront review". GamesRadar. Archived from the original on November 18, 2015. Retrieved November 16, 2015.
+
+^ Jones, Brandon (November 17, 2015). "Star Wars Battlefront Review". GameTrailers. Archived from the original on November 18, 2015. Retrieved November 17, 2015.
+
+^ a b c d Ryckert, Dan (November 16, 2015). "Star Wars Battlefront Review". Giant Bomb. Archived from the original on November 2, 2016. Retrieved November 16, 2015.
+
+^ a b Dyer, Mitch (November 12, 2015). "Star Wars Battlefront Review". IGN. Archived from the original on November 13, 2015. Retrieved November 12, 2015.
+
+^ a b Kelly, Andy (November 18, 2015). "Star Wars Battlefront review". PC Gamer. Archived from the original on November 18, 2015. Retrieved November 18, 2015.
+
+^ a b Burns, Steve (November 13, 2015). "Star Wars Battlefront Review". VideoGamer.com. Archived from the original on November 16, 2015. Retrieved November 13, 2015.
+
+^ Patrick Seitz (November 17, 2015). "EA's New 'Star Wars' Game Gets 'Disappointing' Reviews". Investor's Business Daily. Archived from the original on November 18, 2015. Retrieved November 19, 2015.
+
+^ "EA: Star Wars Battlefront 'May Not Have the Depth' Experienced Gamers Want". IGN. December 7, 2015. Archived from the original on August 20, 2016. Retrieved June 30, 2016.
+
+^ PS VR Hall of Fame, Official UK PlayStation Magazine, Issue 136, June 2017, Future Publishing, page 108
+
+^ Makuch, Eddie (May 5, 2015). "Star Wars: Battlefront Expected to Sell 9-10 Million Copies". GameSpot. Archived from the original on May 6, 2015. Retrieved May 6, 2015.
+
+^ Scammell, David (October 30, 2015). "EA ramps up Star Wars Battlefront sales expectations". VideoGamer.com. Archived from the original on November 18, 2015. Retrieved October 30, 2015.
+
+^ Macy, Seth G. (May 10, 2016). "Star Wars Battlefront Sales Top 14 Million". IGN. Archived from the original on October 2, 2021. Retrieved November 14, 2022.
+
+^ Crossley, Rob (November 23, 2015). "Star Wars Battlefront Awakens Atop UK Chart". GameSpot. Archived from the original on November 26, 2015. Retrieved November 24, 2015.
+
+^ Tom Phillips (December 3, 2015). "EA defends Star Wars Battlefront sales after GameStop claims launch "underperformed"". Eurogamer. Archived from the original on December 4, 2015. Retrieved December 4, 2015.{{cite web}}:  CS1 maint: unfit URL (link)
+
+^ Passalacqua, Michael (January 2, 2016). "Star Wars Battlefront Sells 12 Million Copies in First Two Months". IGN. Archived from the original on January 2, 2016. Retrieved January 3, 2016.
+
+^ Osborn, Alex (January 28, 2016). "13 Million Copies of Star Wars Battlefront Shipped". IGN. Archived from the original on January 29, 2016. Retrieved January 29, 2016.
+
+^ EA: Star Wars Battlefront Shipped More Than 13 Million Units, Need for Speed Doubled Rivals’ Active Player Base Archived April 30, 2017, at the Wayback Machine. January 28, 2016. Written by Jason Dunning. PlayStationLifeStyle.net
+
+^ Minotti, Mike (May 10, 2016). "Star Wars: Battlefront has shipped over 14 million copies". VentureBeat. Archived from the original on November 17, 2016. Retrieved November 14, 2016.
+
+^ "Metro.co.uk: 50 best-selling video games of 2016 revealed". January 16, 2017. Archived from the original on July 28, 2017. Retrieved August 16, 2017.
+
+^ Romano, Sal (November 25, 2017). "Media Create Sales: 11/16/15 – 11/22/15". Gematsu. Archived from the original on March 8, 2018. Retrieved March 8, 2018.
+
+^ "Nominees | The Game Awards 2015". The Game Awards. Ola Balola. November 12, 2015. Archived from the original on November 14, 2015. Retrieved November 13, 2015.
+
+^ "NAVGTR Awards (2015)". National Academy of Video Game Trade Reviewers. March 21, 2016. Archived from the original on February 22, 2017. Retrieved February 21, 2017.
+
+^ "D.I.C.E. Awards By Video Game Details Star Wars Battlefront". interactive.org. Academy of Interactive Arts & Sciences. Retrieved November 27, 2023.
+
+^ Goldfarb, Andrew (June 12, 2016). "E3 2016: EA Motive Is Working On Star Wars Battlefront Sequel". IGN. Archived from the original on June 12, 2016. Retrieved June 13, 2016.
+
+
+External links[edit]
+
+
+
+Wikimedia Commons has media related to Star Wars Battlefront (2015).
+
+Official website
+Star Wars Battlefront on starwars.com
+Star Wars Battlefront at IMDb 
+vteDICEA subsidiary of Electronic ArtsBattlefield series
+Battlefield 1942
+The Road to Rome
+Secret Weapons of WWII
+Battlefield Vietnam
+Battlefield 2
+Battlefield 2142
+Battlefield 1943
+Battlefield 3
+Battlefield 4
+Battlefield 1
+Battlefield V
+Battlefield 2042
+Spin-off titles
+2: Modern Combat
+Heroes
+Online
+Play4Free
+Hardline
+Bad Company
+Bad Company
+Bad Company 2
+
+Mirror's Edge series
+Mirror's Edge
+Mirror's Edge (mobile)
+Mirror's Edge Catalyst
+Star Wars: Battlefront series
+Battlefront
+Battlefront II
+Pinball games
+Dreams
+Fantasies
+Illusions
+True Pinball
+Other games
+Benefactor
+S40 Racing
+Motorhead
+Michelin Rally Masters: Race of Champions
+Diva Starz: Mall Mania
+Shrek
+RalliSport Challenge
+Midtown Madness 3
+RalliSport Challenge 2
+Ultracore
+People
+Fredrik Liljegren
+Related
+Codename Eagle
+Trauma Studios
+Faith Connors
+Frostbite
+Project Reality
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Battlefront_(2015_video_game)&oldid=1250806097"

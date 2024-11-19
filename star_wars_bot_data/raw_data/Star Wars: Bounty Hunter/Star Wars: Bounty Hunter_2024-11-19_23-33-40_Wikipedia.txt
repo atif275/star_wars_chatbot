@@ -1,0 +1,303 @@
+2002 video game
+2002 video gameStar Wars: Bounty HunterPromotional North American PS2 cover artDeveloper(s)LucasArts[a]Publisher(s)LucasArts[b]Director(s)Jon KnolesProducer(s)Joe BrisboisDesigner(s)Jon KnolesProgrammer(s)Priamos GeorgiadesArtist(s)Ian MilhamWriter(s)Haden BlackmanComposer(s)Jeremy SoulePlatform(s)PlayStation 2GameCubeNintendo SwitchPlayStation 4PlayStation 5WindowsXbox OneXbox Series X/SReleasePlayStation 2NA: November 22, 2002PAL: December 6, 2002GameCubeNA: December 5, 2002PAL: February 7, 2003Nintendo Switch, PS4, PS5, Windows, Xbox One, Xbox Series X/SWW: August 1, 2024Genre(s)Action-adventureMode(s)Single-player
+Star Wars: Bounty Hunter is a 2002 action-adventure video game developed and published by LucasArts for the GameCube and PlayStation 2.[1] The PlayStation 2 version was later re-released as a PlayStation 2 Classics title on PlayStation 4 on January 15, 2016. This version was given a limited physical run published and distributed by Limited Run Games on June 28, 2019. An enhanced version developed and published by Aspyr was released for Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X/S on August 1, 2024.
+Bounty Hunter is a prequel to the 2002 film Star Wars: Episode II – Attack of the Clones, and a continuation of the comic book Jango Fett: Open Seasons by Haden Blackman and Ramón F. Bachs.
+Set in the Star Wars Legends expanded universe, the title's story follows former Mandalorian warrior Jango Fett during his prime as a bounty hunter, and provides the backstory to the character's role in Attack of the Clones, explaining several elements from the film such as how he acquired his iconic ship, Slave I, met his future partner Zam Wesell, and was chosen as the genetic template for the clone troopers of the Grand Army of the Republic. In the game's overarching narrative, Fett is hired by the Sith Lord Darth Tyranus to eliminate the Dark Jedi Komari Vosa, and becomes entangled in an extensive "death stick" trafficking conspiracy while clashing with various criminal syndicates and an old rival.
+The title received mixed-to-positive reviews from critics, who praised its graphics, length, sound and level design, and shooting mechanics. Criticism was aimed at the game's repetitive nature, camera control, and technical issues, while the bounty hunting system, which allows players to search each level for secondary targets with a price on their head and capture them dead or alive for a reward, was met with mixed reactions.
+
+
+Gameplay[edit]
+Bounty Hunter allows players to target an enemy and then move without losing target lock. This allows for maneuvers such as circle strafing.
+Star Wars: Bounty Hunter is an action-adventure game played from a third-person perspective. Players control Jango Fett, who has access to a wide array of weapons in the game, including his trademark blaster pistols, a flamethrower, poison darts, and jetpack-mounted missiles. They can use Jango's jetpack to fly and reach areas that are otherwise inaccessible, but it quickly runs out of fuel, which recharges automatically when the jetpack is not used; using the flamethrower also burns the jetpack's fuel. Additionally, Jango can use the scanner built into his helmet to identify individuals and see if they have a bounty on their head. He can then capture the individuals in question either dead, or alive, by immobilizing them with his whipcord thrower. When using the scanner, the game switches to a first-person perspective.
+In-game, Jango can make use of his acrobatic abilities, somersaulting, and jumping to the side to backflipping to avoid enemies. He automatically targets enemies, and holding a certain button allows Jango to move around an enemy while keeping them targeted. If the player is using Jango's blaster pistols, up to two enemies can be targeted at the same time. There are also many pickups, powerups, and items to help along the way.
+Completing levels and capturing bounty targets rewards the player with credits, which can be used to unlock concept art. Each level has a secret feather, which unlock cards from the Star Wars Trading Card Game by Wizards of the Coast; if all feathers are found, bonus footage is unlocked. After every level, pages of the comic Open Seasons are unlocked for viewing, and after completing chapters, "blooper reels" for the cutscenes in that chapter are unlocked.[2]
+
+Plot[edit]
+Ten years before Attack of the Clones and shortly after the Battle of Naboo, the Sith Lord Darth Sidious orders his apprentice, Darth Tyranus, to eliminate his former pupil-turned-Dark Jedi and current leader of the Bando Gora crime syndicate, Komari Vosa, before she becomes a threat to his future plans. Meanwhile, Jango Fett captures gangster Meeko Ghintee after a long pursuit on the Outland Station, and turns him in for the bounty on his head. Upon returning to his Toydarian friend Rozatta, he is contracted by Tyranus with killing Vosa for 5,000,000 Republic credits.
+To find Vosa, Jango investigates the Bando Gora's distribution ring of addictive "death sticks" and captures death stick dealer Jervis Gloom on Coruscant, who reveals his source to be a gangster named Groff Haugg. While investigating Haugg's processing plant, Jango runs into his longtime rival, Montross, who is also hunting Vosa and has killed Haugg via carbonite freezing after interrogating him for Vosa's whereabouts. Following a brief fight, Montross leaves to find Vosa, while Jango infiltrates the penthouse of Twi'lek Senator Connus Trell, who is also involved in the death stick trafficking ring. Trell tells Jango to seek the Dug crime lord Sebolto on Malastare before being thrown to his death.
+After escaping from a Republic gunship, Jango learns that Sebolto has put a 50,000 credits bounty on the head of his former employee Bendix Fust, who is incarcerated at the asteroid prison Oovo IV. Believing that capturing Fust will allow him to get close to Sebolto, Jango infiltrates the prison, but finds that another bounty hunter, Zam Wesell, has beaten him to Fust. The two are forced to work together to escape from Oovo IV with Fust, and stage a riot to create a distraction. After Jango's beloved ship, Jaster's Legacy, is destroyed, he, Wesell, and Fust escape in another vessel, which Jango dubs Slave I. Meanwhile, Montross finds that Haugg gave him a false lead, but hears of the Oovo IV riot and, realizing it was Jango's doing, decides to follow him.
+Jango delivers Fust to Sebolto on Malastare, but the crime lord quickly deduces Jango's true intentions and attempts to flee, only to fall to his death down a pipe leading into his death stick factory. Jango enters the factory and finds some Bando Gora members guarding a ship with Huttese markings on it, hinting at the Hutts' involvement in the death stick distribution ring. Montross ambushes Jango again, taunting him over his adoptive father's, Jaster Mereel, death, and the disastrous Battle of Galidraan, where Jango's Mandalorian forces were slain by a Jedi ambush. Jango is defeated, but escapes with Wesell's help.
+On Tatooine, while Wesell goes to question Gardulla the Hutt, Jango impresses Jabba by killing Longo Two-Guns and his gang. After learning from Jabba about Gardulla's involvement with the Bando Gora, Jango travels to her castle, but is captured after an imprisoned Wesell, whom he left in her cell to avoid sounding the alarm, compromises his position. Quickly escaping, he confronts Gardulla and feeds her to her pet Krayt dragon, which he then kills. Leaving Wesell behind, Jango continues his search for Vosa alone, only for Montross to attack Rozatta's station in an attempt to hinder him. Jango arrives to find a dying Rozatta, who gives him a guidance device to help him track Vosa and asks him to find something to live for besides money.
+Jango journeys to Bogden's jungle moon Kohlma, the Bando Gora's secret headquarters, where he finds Montross waiting for him in front of Vosa's citadel. Jango defeats Montross and leaves him to be killed by the Bando Gora, refusing to give him a warrior's death. As he enters the citadel, Jango is captured and tortured by Vosa, until Wesell suddenly arrives to rescue him, getting herself injured in the process. After finally defeating Vosa, Darth Tyranus arrives and chokes her to death, before explaining to a stunned Jango that the bounty was merely a test to find someone worthy of becoming the genetic template for a clone army, and that Jango passed it. The bounty hunter agrees to be cloned but, in addition to his monetary reward, demands that he get to keep one unmodified clone for himself (thus honoring Rozatta's final wish). The game ends with Jango carrying the wounded Wesell to Slave I, while telling her not to push her luck when she asks to split the reward 50/50.
+
+Development and release[edit]
+Development of Star Wars: Bounty Hunter began when LucasArts was asked to make an Episode II-based game which featured the character Jango Fett. In March 2001, game design documents were presented, and development began shortly after.[3] The PlayStation 2 and GameCube versions of the game have different custom in-house graphics engines, each designed specifically to take advantage of the two platforms' unique strengths and work around their unique limitations, but the core game engine is identical. In the PS2 version, the developers took advantage of both vector unit (VU) chips to drive the graphics to maximum performance. The DMA bandwidth was taken advantage of to use a high number of textures. There is full-screen antialiasing and texture mip mapping support. The second VU1 chip was used to handle all the character skinning and VU0 to handle all the skeletal animation transforms. Which enabled dozens of characters to be on-screen without bogging down the frame rate. 10 individually optimized rendering loops were used on VU1 to speed up the rendering process. Their PS2 graphics engine could move 10,000,000 triangles per second, and adding the gameplay, collision, logic, textures, sound would go down accordingly to around 30,000 to 50,000 triangles per frame, all at an average frame rate of 30 frames per second.[4]
+In the GameCube version, developers took advantage of the system's fast CPU to achieve a higher frame rate, and added more polygons to characters, especially Jango, who has roughly twice the polygon count on GameCube. The GameCube's texture compression allowed them to use high-resolution textures. Texture compression also allowed for improved color variance on textures. MIP mapping support across the board on all textures helped provide a rich and consistent environment. Additional memory was exploited to improve load times. Projected shadows were implemented on all the characters and an increased draw distance to allow for vista views.[4]
+
+Temuera Morrison reprises his role as Jango Fett in Bounty Hunter.
+Level design began with what designer Michael Stuart Licht referred to as spatial studies. Design began with paper cut-outs of various rooms. Licht would rearrange these rooms until he found a design that he felt worked. The papers had design ideas written on them so that other developers could understand the overall flow of each level. Bubble diagrams were then created which represented main ideas for each space. This was followed by various stages of overview drawings and other drawing studies. The 3D level design began after such studies were completed.[5] In-game cinematics were created by Industrial Light & Magic (ILM), and marked the first collaboration between LucasArts and ILM.[6] Composer Jeremy Soule wrote music for the game, including both cutscenes and gameplay. The characters Jango Fett and Komari Vosa have their own leitmotifs.[7] Both Temuera Morrison and Leeanna Walsman reprise their roles from Attack of the Clones as Jango Fett and Zam Wesell, respectively.[8]
+Production began in November 2000 when LucasArts was asked to make a game based on Star Wars: Episode II – Attack of the Clones featuring Jango Fett. The game design proposal was presented in March 2001, and development started soon after. Jon Knoles revealed in an interview that they wanted to develop Jango into the ideal action-based video game character and that he was to be exciting to watch and fun to play. Secondly, LucasArts wanted to develop a story that fleshed out Fett's character more fully than in Attack of the Clones, while at the same time remaining true to the spirit of his character as seen in the film. It was imperative to not dull the game with a slow story and leaden script; as such, their goal was to work a fine balance between backstory, narrative, and action-packed gameplay. Knoles said Jango Fett was developed to be an extension of the player's will, the ideal vessel through which the player could live out the fantasy of being the galaxy's most dangerous bounty hunter. His movement and animation blending system was designed to automatically react to other world objects and to never be unable to use his weapons or devices in any situation. The jetpack was originally designed to be used in areas specifically designed for its use. When the team got it working, they changed their minds and implemented a rechargeable timer on it so the player could use it anywhere for a limited time.[4] At the most, the crew was over fifty people that were working on the game, excluding Industrial Light & Magic (ILM).[9]
+Concept artists looked to the team's favorite graphic novels for inspiration and the concept artwork by Ralph McQuarrie, Doug Chiang, Joe Johnston, and others who worked on the Star Wars films.[4] The developers were given access to the Episode II script and concept art early on before the film came out. LucasArts created storyboarded scripts of their cutscenes and gave them to ILM, who developed them into cinematic cutscenes. Knoles envisioned the level layouts and then consulted with lead level designer David Wehr and his level designers. A bubble map of the levels was created from which they worked to determine details in what the player would face and be able to do. The team made a new engine for the game to be able to do what they wanted. The graphic designers worked concurrently with the level designers to create the environments, which the level designers then used to better visualize what they were trying to do.[9] Knoles had previously been involved in the development of the Super Star Wars trilogy for the Super NES and often referred to those games when describing certain aspects of Star Wars: Bounty Hunter to the team.[4]
+Industrial Light & Magic and Skywalker Sound assisted in the creation of the game, which was the first collaboration between LucasArts and ILM in the field of in-game cinematics.[10] Knoles said LucasArts and ILM learned a great deal from their cooperation, which allowed ILM to try new methods for creating scenes, as well as new tools and techniques. LucasArts provided ILM with models, textures, and a storyboarded script, and then applied their cinematic expertise in adapting the script into dynamic and visually stunning films. The sound designers of LucasArts and the sound designers at Skywalker Sound worked together to create the game soundtrack. Skywalker Sound made sounds directly for game animations and events, and created foley sounds.[4]
+The game was released in 2002 for PlayStation 2 in North America on November 22,[11] and in Europe on December 6.[12] It was released for the GameCube in North America on December 5,[13] and in Europe the following year on February 7.[14]
+In June 2024, Lucasfilm Games announced a remaster of Star Wars: Bounty Hunter developed by Aspyr, set for release on Nintendo Switch, PlayStation 4, PlayStation 5, Windows, Xbox One and Xbox Series X/S on August 1, 2024.[15] The remastered version boasts improved environmental texture quality, lighting effects and the addition of a flashlight for navigating the darker areas of the game, as well as the ability to start a new playthrough as Boba Fett upon reaching a 100% completion save file in reference to an easter egg that didn't materialize in the original game. The PS5 version also implements several DualSense controller features such as utilizing the adaptive triggers for additional impact on Jango's weapons, mapping his radio communication to the integrated microphone on the controller, and using the lightbar embedded within the touchpad for visually indicating health status.[16][17]
+
+Reception[edit]
+ReceptionAggregate scoresAggregatorScoreGameRankings(GC) 71.06%[18](PS2) 69.26%[19]Metacritic(GC) 67/100[20](PS2) 65/100[21]Review scoresPublicationScoreElectronic Gaming Monthly6/10[22]Eurogamer6/10[23]Game Informer(PS2) 5.75/10[24](GC) 5/10[25]GamePro(GC) [26](PS2) [27]GameRevolution(GC) C−[28](PS2) D+[29]GameSpot(GC) 6.5/10[30](PS2) 5.4/10[31]GameSpy[32][33](59%, GC)[34](57%, PS2)[35]GameZone9/10[36][37]IGN(GC) 8.3/10[38](PS2) 8.2/10[7]Nintendo Power3.5/5[39]Official U.S. PlayStation Magazine[40]Entertainment WeeklyC[41]Playboy72%[42]
+Bounty Hunter received average reviews. GameRankings and Metacritic gave it a score of 71.06% and 67 out of 100 for the GameCube version,[18][20] and 69.26% and 65 out of 100 for the PlayStation 2 version.[19][21]
+PlayStation Official Magazine gave the game an above-average 7 out of 10, complimenting the core shooting and production values, but criticizing its repetitive nature: "A Star Wars-themed 3D shooter with some optional bounty hunting. Good fun, but it promised more." IGN awarded the GameCube version of the game 8.3 out of 10,[38] and the PS2 version 8.2.[7] Praising the graphics, sound, length and level designs, they criticized the implementation of the bounty hunting system; "The whole process is pretty clunky, and there should have been a way to streamline this to make it more fluid - especially in the heat of a battle when your mark is mixed in with four or five other opponents. It works the way it is for sure, but it certainly could have been fixed to be more intuitive than it currently is." In the end, however, they found the game to be one of the better Star Wars tie-in games; "Star Wars Bounty Hunter is a solid, if not technically challenged third-person action/adventure. Successfully combining our favorite aspects of the Star Wars universe with a clever stage design and a fantastic presentation, LucasArts has done a great job in suppressing the myth that games based on the Skywalker universe aren't any fun. A definite recommendation for Star Wars fans, Bounty Hunter isn't necessarily built for everyone, but for those of you out there who just can't get enough of this stuff, it's one of your better choices for this or any holiday season."[7]
+Less impressed was GameSpot, who awarded the GameCube version 6.5 out of 10[30] and the PS2 version 5.4.[31] They found the technical issues of the game to be too significant; "Bounty Hunter suffers from an array of technical problems that have plagued other third-person action games. You can move the camera perspective using the right analog stick, but the camera will still cause you some major headaches when in tight corridors or when trying to draw a bead on a specific enemy. Often it'll automatically swivel to point you in entirely the wrong direction. Clipping and collision-detection issues also abound." They also criticized the graphics and the overall gameplay, concluding that "Star Wars Bounty Hunter may have all the basic ingredients needed for a solid third-person action game, but it falls flat in the execution and is far too often cumbersome, confusing, or in some other way un-fun to be recommendable on its own merits. Serious Star Wars aficionados should enjoy the game's story, but they'll be forced to slog through a lot of tedious action to see how it pans out."[31]
+
+
+Notes[edit]
+
+
+^ Remaster developed by Aspyr
+
+^ Remaster published by Aspyr
+
+
+References[edit]
+
+
+^ "Star Wars: Bounty Hunter Release Information for PlayStation 2". GameFAQs. Archived from the original on 9 October 2015. Retrieved 24 August 2014.
+
+^ "PSM2 interviews Dave Wehr about "Star Wars Bounty Hunter"". PSM2. Archived from the original on 2021-12-12. Retrieved March 13, 2017.
+
+^ GameSpot Staff (October 10, 2002). "Star Wars Bounty Hunter Q&A". GameSpot. Archived from the original on January 24, 2016. Retrieved March 13, 2017.
+
+^ a b c d e f Gamespot (October 10, 2002). "Star Wars Bounty Hunter Q&A". Gamespot. Archived from the original on January 24, 2016. Retrieved 2017-07-19.
+
+^ Licht, Michael Stuart (June 3, 2003). "An Architect's Perspective On Level Design Pre-Production". Gamasutra. Archived from the original on June 8, 2017. Retrieved March 13, 2017.
+
+^ W. Haden Blackman; Brett Rector (August 19, 2008). The Art and Making of Star Wars: The Force Unleashed. Insight Editions and Palace Press.
+
+^ a b c d Dunham, Jeremy (22 November 2002). "Star Wars Bounty Hunter (PS2)". IGN. Archived from the original on 1 November 2014. Retrieved 24 August 2014.
+
+^ "Star Wars: Bounty Hunter". IMDb. Archived from the original on 7 August 2010. Retrieved 27 April 2010.
+
+^ a b "Star Wars: Bounty Hunter - TechTV "The Screen Savers"". TechTV via YouTube. 2002. Archived from the original on 2021-12-12. Retrieved August 30, 2017.
+
+^ The Art and Making of Star Wars: The Force Unleashed p. 143
+
+^ "Bounty Hunter Gold". IGN. November 11, 2002. Retrieved March 31, 2024.
+
+^ "Star Wars Bounty Hunter". IGN. Archived from the original on June 3, 2004. Retrieved March 31, 2024.
+
+^ Bramwell, Tom (December 6, 2002). "What's New?". Eurogamer. Retrieved April 1, 2024.
+
+^ Bramwell, Tom (February 7, 2003). "What's New?". Eurogamer. Retrieved April 1, 2024.
+
+^ "Star Wars: Bounty Hunter Re-Release Coming This August On PlayStation, Xbox, Switch, And PC". GameSpot. Retrieved 2024-06-27.
+
+^ LeBlanc, Wesley (2024-08-01). "An Enhanced Edition Of Star Wars: Bounty Hunter Hits Consoles And PC This August". Game Informer. Archived from the original on June 27, 2024. Retrieved 2024-06-27.
+
+^ "Jango Fett returns in enhanced Star Wars: Bounty Hunter, coming to PS5 August 1". PlayStation.Blog. 2024-06-27. Retrieved 2024-06-27.
+
+^ a b "Star Wars: Bounty Hunter for GameCube". GameRankings. Archived from the original on 13 September 2014. Retrieved 24 August 2014.
+
+^ a b "Star Wars: Bounty Hunter for PlayStation 2". GameRankings. Archived from the original on 13 September 2014. Retrieved 24 August 2014.
+
+^ a b "Star Wars Bounty Hunter for GameCube Reviews". Metacritic. Archived from the original on 6 August 2014. Retrieved 24 August 2014.
+
+^ a b "Star Wars: Bounty Hunter for PlayStation 2 Reviews". Metacritic. Archived from the original on 28 December 2014. Retrieved 24 August 2014.
+
+^ EGM staff (February 2003). "Star Wars Bounty Hunter (PS2)". Electronic Gaming Monthly. No. 164. p. 138. Archived from the original on 31 January 2004. Retrieved 25 August 2014.
+
+^ Bramwell, Tom (16 December 2002). "Star Wars: Bounty Hunter (PS2)". Eurogamer. Archived from the original on 10 September 2013. Retrieved 25 August 2014.
+
+^ Reiner, Andrew (January 2003). "Star Wars Bounty Hunter (PS2)". Game Informer. No. 117. p. 89. Archived from the original on 14 November 2004. Retrieved 24 August 2014.
+
+^ Brogger, Kristian (February 2003). "Star Wars Bounty Hunter (GC)". Game Informer. No. 118. p. 101. Archived from the original on 12 February 2008. Retrieved 24 August 2014.
+
+^ Pong Sifu (8 January 2003). "Star Wars Bounty Hunter Review for GameCube on GamePro.com". GamePro. Archived from the original on 12 February 2005. Retrieved 25 August 2014.
+
+^ Air Hendrix (18 December 2002). "Star Wars: Bounty Hunter Review for PS2 on GamePro.com". GamePro. Archived from the original on 12 February 2005. Retrieved 25 August 2014.
+
+^ G-Wok (December 2002). "Star Wars: Bounty Hunter Review (GC)". Game Revolution. Archived from the original on 10 September 2015. Retrieved 25 August 2014.
+
+^ G-Wok (December 2002). "Star Wars: Bounty Hunter - Playstation 2 Review". Game Revolution. Archived from the original on 16 January 2003. Retrieved 25 August 2014.
+
+^ a b Kasavin, Greg (10 December 2002). "Star Wars Bounty Hunter Review (GC)". GameSpot. Archived from the original on 24 August 2014. Retrieved 24 August 2014.
+
+^ a b c Kasavin, Greg (27 November 2002). "Star Wars Bounty Hunter Review (PS2)". GameSpot. Archived from the original on 26 August 2014. Retrieved 24 August 2014.
+
+^ Turner, Ben (15 December 2002). "GameSpy: Star Wars Bounty Hunter (GCN)". GameSpy. Archived from the original on 20 February 2006. Retrieved 25 August 2014.
+
+^ Turner, Ben (8 December 2002). "GameSpy: Star Wars Bounty Hunter (PS2) (Unfinished)". GameSpy. Archived from the original on 31 October 2005. Retrieved 25 August 2014.
+
+^ Turner, Ben (15 December 2002). "GameSpy: Star Wars Bounty Hunter (GCN)". GameSpy. Archived from the original on 12 January 2005. Retrieved 25 August 2014.
+
+^ Turner, Ben (8 December 2002). "Star Wars Bounty Hunter (PS2)". GameSpy. Archived from the original on 15 December 2004. Retrieved 25 August 2014.
+
+^ Lafferty, Michael (2 December 2002). "Star Wars Bounty Hunter - PS2 - Review". GameZone. Archived from the original on 5 October 2008. Retrieved 25 August 2014.
+
+^ Hopper, Steven (20 December 2002). "Star Wars Bounty Hunter Review - GameCube". GameZone. Archived from the original on 25 January 2009. Retrieved 25 August 2014.
+
+^ a b Casamassina, Matt (10 December 2002). "Star Wars Bounty Hunter (GCN)". IGN. Archived from the original on 10 September 2015. Retrieved 24 August 2014.
+
+^ "Star Wars: Bounty Hunter". Nintendo Power. Vol. 165. February 2003. p. 153.
+
+^ Baker, Chris (January 2003). "Star Wars Bounty Hunter". Official U.S. PlayStation Magazine. p. 122. Archived from the original on 27 March 2004. Retrieved 25 August 2014.
+
+^ Robischon, Noah (15 November 2002). "Twist of Fett (Star Wars Bounty Hunter Review)". Entertainment Weekly. No. 682. p. 143. Archived from the original on 25 April 2009. Retrieved 25 August 2014.
+
+^ "Star Wars: Bounty Hunter". Playboy. 2002. Archived from the original on April 17, 2003. Retrieved 25 August 2014.
+
+
+External links[edit]
+Press release
+Star Wars: Bounty Hunter at MobyGames
+Star Wars: Bounty Hunter on Wookieepedia, a Star Wars wiki
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Bounty_Hunter&oldid=1250815993"

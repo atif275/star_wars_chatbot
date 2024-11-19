@@ -1,0 +1,819 @@
+Video game series
+This article is about the video game series. For the first game in the series, see Star Wars: Knights of the Old Republic (video game). For the comic book series, see Star Wars: Knights of the Old Republic (comics). For other uses, see Knights of the Old Republic (disambiguation).
+Not to be confused with Star Wars: The Old Republic.
+"KOTOR" redirects here. For the city on the Montenegro coast, see Kotor. For other uses, see Kotor (disambiguation).
+
+
+Video game seriesStar Wars: Knights of the Old RepublicGenre(s)Action role-playing, Massively multiplayer online role-playingDeveloper(s)BioWareObsidian EntertainmentSaber InteractiveBroadsword Online StudiosPublisher(s)LucasArtsElectronic Arts, Disney Interactive Studios[1]Sony Interactive Entertainment[2]Creator(s)Drew Karpyshyn, James OhlenPlatform(s)
+Windows
+Xbox
+Mac OS X
+iOS
+Android
+Linux
+Nintendo Switch
+First releaseStar Wars: Knights of the Old RepublicJuly 15, 2003Latest releaseStar Wars: The Old Republic - Legacy of the SithFebruary 15, 2022Parent seriesStar Wars video games
+Star Wars: Knights of the Old Republic (KOTOR) is a media franchise of space opera role-playing video games created and developed by BioWare, which have seen releases on the original Xbox, Xbox 360, Microsoft Windows, OS X, Xbox One, Xbox Series X/S, IOS, Android and Nintendo Switch. The franchise takes place in the fictional universe of Star Wars by George Lucas.
+
+The first title, and subsequent massively multiplayer online role-playing game series, was developed by BioWare while the second was done by Obsidian Entertainment per LucasArts' request.[3] All were published by LucasArts. The video game series is based on an earlier comic book series; the franchise includes a subsequent new comic book series. Both comic series were published by Dark Horse Comics and act as prequels to the video games.
+Gameplay[edit]
+The game's system is based on Wizards of the Coast's Star Wars Roleplaying Game, which is based on the d20 role-playing game system derived from the Third Edition Dungeons & Dragons rules. Combat is round-based; time is divided into discrete rounds, and combatants attack and react simultaneously. However, the number of actions a combatant may perform each round is limited. While each round's duration is a fixed short interval of real time, the player can configure the combat system to pause at specific events or at the end of each round.[citation needed]
+
+Alignment system[edit]
+The alignment system tracks actions and speech – from simple word choice to major plot decisions – to determine whether the player's character aligns with the light or dark side of the Force. In the first game, the player's speech and actions have no effect on their teammates. However, the player has influence over their companions in The Sith Lords, the player's actions determining not only what side the player is on, but their teammates as well. The influence the player has on another character can be minor, from converting a character from the dark side to the light, to something as major as teaching them the ways of the Jedi themselves. Influence can be lost, however, if the player makes an action inconsistent with past decisions, causing the player to pay very close attention before reacting in any way.[4][5][6] The series includes "Gray Jedi" who tend to follow their own path as far as the Force is concerned rather than obeying the light or dark side.[7][8]
+
+Lightsabers[edit]
+See also: Lightsaber
+The series includes a high level of lightsaber customization including crystal colors and blade styles.[9][10] The developers of the series "fought" to expand the number of lightsaber colors.[11] The game includes the ubiquitous colors blue and green[12] but also colors such as orange and yellow.[13][14] Danny Paez, for Inverse, commented that "KOTOR's spectrum of lightsaber crystals led to gamers obsessing over collecting them all to design the lightsaber of their dreams. This led to fans going out of their way to explore every nook and cranny of the games".[15]
+
+Synopsis[edit]
+Plot[edit]
+Four thousand years prior to the Star Wars films,[note 1] Darth Malak – Darth Revan's apprentice – has unleashed a Sith armada against the Republic. Many Jedi, scattered and left vulnerable by Malak's aggression, die in battle while others swear loyalty and allegiance to Malak. The game opens with the player's character awakening aboard a doomed Republic capital ship with no recollection of their past. After escaping the ship and crash-landing on Taris, the player gradually gathers companions and pieces together their past while attempting to stop Malak's forces. To accomplish this, the main character and their companions search for Star Maps that together reveal the location of the Star Forge, an ancient space station that creates massive amounts of material for Malak.
+The main character's actions and speech influence whether they align with the light or dark side of the Force. Depending on the character's alignment, they eventually reach the Star Forge either to defeat the Sith (the light-side path) or to usurp control of the Sith from Malak (the dark side path). A light-aligned character and their companions are hailed as saviors and heroes; a dark side character stands before the remaining Sith forces as the new Sith Lord.
+The Sith Lords takes place five years after the events of Knights of the Old Republic, in a time when the Jedi have been nearly exterminated by the Sith. The player's character is a former Jedi Knight exiled from the Jedi Order, referred to as "the Exile" or "Jedi Exile". During the Mandalorian Wars, the Exile served under Revan who ordered the activation of a devastating gravitational superweapon – the Mass Shadow Generator – that caused so many deaths to the point where they stripped themself of all connections to the Force unconsciously to save themself, and was removed from the Jedi Order. Throughout the game, the player's character restores a connection to the Force while, with the help of their new companions, try to stop the Sith. Unlike the previous game where your actions affect the fate of the galaxy, here your actions affect only the planets you visit. You can choose to either help or hinder the Republic's attempt to rebuild these planets. In the end, if the character is light-aligned, the Mass Shadow Generator is activated and destroys Malachor V and the Exile goes into unknown space to find Revan. A dark-aligned character, however, takes over the Sith academy on Malachor V and the Mass Shadow Generator is destroyed.
+The Old Republic takes place 300 years after the previous two games, shortly after the establishment of a tenuous peace between the re-emergent Sith Empire and the Galactic Republic. The Jedi are held responsible for the success of the Sith and chose to relocate from Coruscant to Tython, where the Jedi Order had been initially founded, to seek guidance from the Force. The Sith control Korriban, where they re-established a Sith Academy. The game begins as new conflicts arise.[19]
+
+Characters[edit]
+Main article: List of Star Wars: Knights of the Old Republic characters
+Locations[edit]
+See also: List of Star Wars planets and moons
+Several new planets make appearances in the series as major locations. These include, for example, Dantooine and Korriban, the locations for the Jedi Academy and the Sith Academy, respectively; aboard the Star Forge space station where the final battle between master and apprentice takes place in KotOR; and war-ravaged Telos and its orbiting Citadel Station. Travel between locations happens aboard the freighter Ebon Hawk, which is also a playable location, though no combat takes place on board, except for three instances in KotOR 2 where you have to fight off Sith attackers, the character Visas Marr, and members of the Red Eclipse slavers. A space station near Yavin is also playable location in the PC version of KotOR and is available to Xbox players via download from Xbox Live. In The Old Republic, players have access to even more planets, like Ord Mantell, Nal Hutta, Balmorra, Alderaan, Tatooine, Dromund Kaas, Taris, Belsavis, Voss, Hoth, Corellia, Ilum and Quesh, and the moon Nar Shaddaa.
+
+Video games[edit]
+Further information: List of Star Wars video games
+
+List of games
+
+
+Title
+
+Details
+
+
+Star Wars: Knights of the Old RepublicOriginal release dates:NA: 16 July 2003EU: 12 September 2003
+
+Release years by system:2003 · Windows, Xbox2004 · macOS2013 · iOS2014 · Android2021 · Switch
+
+
+Notes:
+Action role-playing game set millenia before The Phantom Menace.Developed by BioWare, published by Lucasfilm Games, ported to macOS by Aspyr.
+
+
+Star Wars Knights of the Old Republic II: The Sith LordsOriginal release dates:NA: 12 December 2004EU: 11 February 2005AU: 15 February 2005
+
+Release years by system:2004 · Xbox2005 · Windows2015 · macOS2020 · Android, iOS2022 · Switch
+
+
+Notes:
+Action role-playing game and direct sequel to Knights of the Old Republic.Developed by Obsidian Entertainment, published by Lucasfilm Games, ported to macOS by Aspyr.
+
+
+Star Wars Knights of the Old Republic IIICancellation date:2006
+
+Proposed system release:2006 · Windows, Xbox 360
+
+
+Notes:
+Was to be a direct sequel to Knights of the Old Republic II.Would have been published by Lucasfilm Games.Canceled in favor of what would become The Old Republic.
+
+
+Star Wars: The Old RepublicOriginal release dates:NA: 20 December 2011EU: 20 December 2011AU: 1 March 2012
+
+Release years by system:2011 · Windows
+
+
+Notes:
+Massively multiplayer online role-playing game and indirect sequel to Knights of the Old Republic and Knights of the Old Republic II.Developed by BioWare, published by Electronic Arts, currently maintained by Broadsword Online Games.Received eight expansions: Rise of the Hutt Cartel, Galactic Starfighter, Galactic Strongholds, Shadow of Revan, Knights of the Fallen Empire, Knights of the Eternal Throne, Onslaught, and Legacy of the Sith.
+
+
+Star Wars: Knights of the Old Republic RemakeProposed release date:To be announced
+
+Proposed system release:To be announced · PlayStation 5To be announced · Windows, Xbox Series
+
+
+Notes:
+Action role-playing game and remake of Knights of the Old Republic.Being developed by Saber Interactive, to be published by Lucasfilm Games. Development was started by Aspyr.To be a PlayStation 5 exclusive for an unknown duration before being released for other platforms.
+Release timelineMain series in bold2003Knights of the Old Republic2004Knights of the Old Republic II2005200620072008200920102011The Old Republic20122013The Old Republic: Rise of the Hutt Cartel2014The Old Republic: Shadow of Revan2015The Old Republic: Knights of the Fallen Empire2016The Old Republic: Knights of the Eternal Throne201720182019The Old Republic: Onslaught202020212022The Old Republic: Legacy of the Sith2023TBARemake of Knights of the Old Republic
+Original series[edit]
+Star Wars: Knights of the Old Republic[edit]
+Main article: Star Wars: Knights of the Old Republic (video game)
+Star Wars: Knights of the Old Republic (KotOR) is the first installment in the Knights of the Old Republic series. KotOR is the first role-playing video game set in the Star Wars universe. The game was released on the Xbox on July 15, 2003, in North America and on September 12, 2003, in Europe. The PC version was released on November 19, 2003, in North America and on December 5, 2003, in Europe. The iOS version was released on May 30, 2013, and an Android release followed on December 28, 2014. The Nintendo Switch version was released on November 11, 2021.
+
+Star Wars Knights of the Old Republic II: The Sith Lords[edit]
+Main article: Star Wars Knights of the Old Republic II: The Sith Lords
+Star Wars Knights of the Old Republic II: The Sith Lords (KotOR II) is the second installment in the video game franchise. The game was released on the Xbox in North America on December 6, 2004, in Europe on February 11, 2005, and in Australia on February 15, 2005. The PC version was released in North America on February 8, 2005, and in Europe on February 11, 2005. Per request as to have time to deal with other matters, BioWare, the original developer, handed over the job to Obsidian Entertainment.[3]
+In addition to technical changes – such as more combat animation and interface scaling – The Sith Lords includes several drastic changes from the original game's features.[20] As mentioned earlier in the gameplay section, the player's actions now affect not only the player themselves but their teammates as well. The player can also teach some teammates the ways of the Jedi. The player also has more diversity when upgrading items, and can even create certain items, such as computer spikes and explosives, themselves.
+In a similar way the player's actions and alignment with the light or dark side affects their teammates (both a teammate's alignment and who teams with the player in the first place), gender is also a factor when it comes to companionships and gameplay in general. In addition the appearance (due to choices) also affects your teammates. For example, choosing a female character teams the player with Mical the Disciple, while being male teams the player with Brianna the Handmaiden.
+
+Star Wars: Knights of the Old Republic III (cancelled)[edit]
+In 2003, LucasArts cancelled the Proteus console MMOG project during its design phase. The game was intended to be an in-house sibling to Star Wars Galaxies.[21] Upon its cancellation, the Proteus project's team and elements of its designs were applied to developing Star Wars: Knights of the Old Republic 3. According to designer John Stafford, the team "wrote a story, designed most of the environments/worlds, and many of the quests, characters, and items."[22] The game was cancelled as part of cuts initiated in 2004 aimed at positioning LucasArts for future success.[23] Concept art from the cancelled Knights of the Old Republic 3 project was published in the book Rogue Leaders: The Story of LucasArts (2008); the artwork includes depictions of Taloraan, Rodia, and a Mandalorian city, as well as a Coruscant vehicle and a new character named Naresha.[24]
+
+Star Wars: The Old Republic[edit]
+Main article: Star Wars: The Old Republic
+Star Wars: The Old Republic (also known as SWTOR) was released for the Microsoft Windows platform on December 13, 2011, in North America and Europe, and released in Australia on March 1, 2012. It was first confirmed by Electronic Arts CEO John Riccitiello at E3 2008. The game was developed by BioWare, who developed the first Knights of the Old Republic game. It takes place 300 years after the first two installments, as new conflicts arise between the Republic and the Sith Empire. Players participate in a period of time known as the Cold War in the galaxy, after the First Great Galactic War, which leads into events in the Second Great Galactic War.
+The game has received six storyline expansions and two smaller add-ons focusing on new gameplay mechanics.
+
+
+Star Wars: The Old Republic expansions
+
+
+Title
+
+Launch
+
+Description
+
+
+Storylines
+
+
+Rise of the Hutt Cartel
+
+April 14, 2013
+
+It is centered on the rising threat of the Hutt Cartel, which has arisen to challenge the Galactic Republic and the Sith Empire for control of the galaxy. The level cap was raised to 55, with the leveling from 50 onwards centered on the new planet Makeb.
+
+
+Shadow of Revan
+
+December 9, 2014
+
+It is centered on the Order of Revan, an army seeking to establish a new galactic rule. It is led by the reborn Revan, who is depicted in Shadow of Revan as a canonical male character. The campaign raised the level cap to 60, and takes place on two new worlds: Rishi, a tropical pirate haven on the edge of the galaxy, and Yavin 4 (which first appeared in the original Star Wars film), home of an ancient Sith warrior sect called the Massassi.
+
+
+Knights of the Fallen Empire
+
+October 27, 2015
+
+The largest expansion to The Old Republic, it features a renewed focus on cinematic storytelling, as well as new planets, new companions, and a dynamic story affected by player choices, introducing the new threat of the Eternal Empire and its leader, the Emperor of the Eternal Throne. At Level 60, the player's character is frozen in carbonite and awakens five years later to find that the Eternal Empire has become the dominant force in the galaxy. The player becomes the "Outlander" and builds an alliance to wage war against the Eternal Empire.
+
+
+Knights of the Eternal Throne
+
+December 2, 2016
+
+Set in the aftermath of the events of Fallen Empire, the Outlander leads the Alliance against the forces of Empress Vaylin. Eternal Throne also features two new gameplay features, Galactic Command and Uprisings, allowing the player to participate in new battles and expand their influence across the galaxy.
+
+
+Onslaught
+
+October 22, 2019
+
+It focuses on the reignited war between the Republic and Sith Empire; the player chooses to support one side. It also introduces the Nautolans as a playable species.
+
+
+Legacy of the Sith
+
+February 15, 2022
+
+It focuses on the return of Darth Malgus and the rise of a new cult of dark lords. It was released on February 15, 2022, in celebration of The Old Republic's 10th anniversary.
+
+
+Gameplay mechanics
+
+
+Galactic Starfighter
+
+February 4, 2014
+
+Introduced 12v12 space-based PvP combat on two maps, with 2 'capture-the-flag' combat missions.
+
+
+Galactic Strongholds
+
+October 14, 2014
+
+Introduced player housing and flagships for guilds.
+
+
+Remake[edit]
+In September 2021, Knights of the Old Republic — Remake, a graphically updated remake of the original game, was announced as in development by Aspyr in collaboration with Sony Interactive Entertainment, for Microsoft Windows and PlayStation 5. It will be a timed console exclusive for PlayStation 5 before releasing on other platforms.[25][26][27] On the remake's development, lead producer Ryan Treadwell wrote: "We’re rebuilding it from the ground up with the latest tech to match the groundbreaking standard of innovation established by the original, all while staying true to its revered story".[25] Several individuals who worked on the original game are returning for the remake, such as former BioWare developers and Jennifer Hale (reprising her role of Bastila).[28][29] However, certain original cast members have since been deceased or will not be returning, such as Tom Kane who has retired for medical reasons.[30] Little information was otherwise revealed about the project.[25]
+In July 2022, Bloomberg reported that the remake has been "delayed indefinitely" after Aspyr "abruptly fired the game's art director and design director".[31] Bloomberg stated that this occurred after the vertical slice demo was shown to production partners Sony and Lucasfilm[31][32] – Aspyr's studio heads put the project on hold as the demo gameplay "wasn't where they wanted it to be [...], according to two people who were in the meeting".[31] The remake may not be released until 2025,[33] per Bloomberg's sources, instead of its intended 2022 release.[31] In August 2022, Aspyr was reportedly removed from the project and replaced by Saber Interactive, which along with Aspyr is owned by Embracer Group.[34] In September 2023, Kotaku reported that 2021 teaser trailer for the remake has been "hidden" on the "official YouTube channel" and the majority of social media posts "from the original 2021 PlayStation Showcase had also been deleted" which sparked speculation on the status of the remake.[35] In response, Sony stated that the delisting occurred because the music license expired.[35] By February 2024,  Embracer Group planned to sell off Saber in a US$500 million deal. Saber is anticipated to continue developing Knights of the Old Republic - Remake as a privately owned firm.[36]
+
+Other games[edit]
+Select characters from the series have also made a non-canon appearance in the mobile turn-based role-playing game Star Wars: Galaxy of Heroes, released on iOS and Android in November 2015, also published by Electronic Arts.  While most of the game's playable characters come from the 2012 mainstream Star Wars continuity that Lucasfilm established under The Walt Disney Company, several characters from the Knights of the Old Republic series are also included, mostly due to Electronic Arts being responsible for both Heroes and Knights.  All new players are given a Jedi Consular who wields a green lightsaber and has the ability to heal.
+
+Comics[edit]
+The first issue of the Star Wars: Knights of the Old Republic (2006) new comic book series based on the game
+The original Star Wars: Tales of the Jedi (and specifically Star Wars: Tales of the Jedi - Knights of the Old Republic) comic book series preceded these games, first published in 1993 by Dark Horse Comics.  They formed the basis for the game setting, as well as inspiration for the game characters and story.[37]
+The second comic series, titled Star Wars: Knights of the Old Republic, takes places around 3964 BBY, approximately eight years prior to the story of the video game series, and focuses on Zayne Carrick, a Padawan framed for the murder of his fellow Padawans by his masters, who are members of a mysterious Jedi Covenant. The series was written by John Jackson Miller with art by Brian Ching. And published monthly from March 1, 2006, to February 17, 2010, by Mike Richardson and Dark Horse Comics.
+An webcomic series, titled Star Wars: The Old Republic: Threat of Peace, was written by game developer Robert Chestney with art by Alex Sanchez. The story spans ten years from the signing of the Treaty of Coruscant to the events that start the game. The comic was produced by Dark Horse and released bi-monthly from February 27, 2009, to March 2010. It is separated into three acts titled Act 1: Treaty of Coruscant, Act 2: New Galactic Order and Act 3: Uncertain Surrender.
+A second webcomic series, titled The Old Republic: Blood of the Empire, was written by Alexander Freed, with art by David Ross, and follows the story of a Sith apprentice on a dangerous secret mission set 25 years before the Treaty of Coruscant. The comic was produced by Dark Horse and released weekly from April 23, 2010, to August 13, 2010. It is separated into three acts titled, Act 1: Shades of the Sith, Act 2: The Broken World and Act 3: Burn the Future.
+Threat of Peace and Blood of the Empire were published in printed format from July 7 to December 2, 2010. A third series by Alexander Freed and David Ross, titled Star Wars: The Old Republic: The Lost Suns, was released, in printed form, monthly from June 8 to October 12, 2011, by Dark Horse. It follows Satele Shan's son Theron Shan.
+
+Novels[edit]
+A 256-page novel called Star Wars: The Old Republic: Deceived was released by Del Rey on March 22, 2011. Written by Paul S. Kemp, it tells of Darth Malgus, the Sith Lord responsible for the sacking of Coruscant. Another novel written by Sean Williams called Star Wars: The Old Republic: Fatal Alliance was published on July 21, 2010. Drew Karpyshyn wrote a novel titled Star Wars: The Old Republic: Revan, published on November 15, 2011. It features Revan, revealing his fate after the Knights of the Old Republic game. Karpyshyn wrote another novel, Star Wars: The Old Republic: Annihilation, that was released on November 13, 2012.
+
+Films[edit]
+Cinematic trailers[edit]
+Main article: Star Wars: The Old Republic § Cinematic trailers
+Bioware released six short films as cinematic trailers for The Old Republic and its expansion packs.
+
+Film adaptation[edit]
+In April 2019, Kathleen Kennedy was asked by MTV News about a potential Knights of the Old Republic adaptation and stated, "Yes, we are developing something to look at. Right now, I have no idea where things might fall".[38] The following month, BuzzFeed News reported that Laeta Kalogridis had been hired in the spring of 2018 to write a film based on the 2003 video game, and that she was close to completing the first script of a potential trilogy.[39] Representatives refused to comment,[39] and nothing has been reported since.
+
+Reception[edit]
+The general critical response of Knights of the Old Republic was overwhelmingly positive. KotOR won numerous awards, including Game Developers Choice Awards' game of the year, BAFTA Games Awards' best Xbox game of the year, and Interactive Achievement Awards for best console RPG and best computer RPG.[40] KotOR has seen success as the game of the year from many sources including IGN, GameSpot, Computer Gaming World, PC Gamer, GMR Magazine, The Game Developers Choice Awards, Xbox Magazine, and G4TV.[40]
+Interactive Achievement Awards awarded it for best story and best character development.[40] IGN gave KotOR additional awards in Best Sound (Xbox category), Best Story (PC category), Xbox RPG Game of the Year 2003, PC RPG Game of the Year 2003, Xbox Game of the Year 2003, PC Game of the Year 2003, and Overall Game of the Year 2003 across all platforms. G4TV's game review show X-Play picked KotOR as the second "best game ever" since the show began.[citation needed] The game is also part of the Xbox Platinum Series/Classics for sales in excess of one million units.[citation needed] In 2007, a story twist within the game was ranked number two in Game Informer's list of the top ten video game twists of all time.[41]
+The Sith Lords was generally well received by fans and critics alike. Mirroring the success of the first game, The Sith Lords has garnered over thirty-five "Game of the Year" awards.[42] The game received high marks from major reviewers - 8.5/10 from GameSpot, 4.5/5 from Gamespy and 93% from IGN. Based on 30 professional reviews, Metacritic gave the game an average rating of 85 out of 100,[43] compared 93 for Knights of the Old Republic.[44] The game was however criticized for being incomplete due to a rushed deadline.[45]
+The Old Republic has received generally positive reviews from critics, with a score of 85 on Metacritic[46] and an 83.87% on GameRankings.[47] G4TV gave a review of 5/5 and praised the game for "Top notch music and voice acting" and "hundreds of hours of content."[48] PC Gamer gave a 93/100, praising the story, voice acting, and the amount of content available.[49] Gamespy gave a review of 4/5, praising the story lines and companion system but criticising the "standard kill and fetch" quests.[50] GameSpot gave the game 8.0/10, saying "[The Old Republic] isn't the next step in online role-playing games. Instead, it's a highly entertaining refinement of what has come before it."[51] GamesRadar gave the game 8/10 calling it "an extremely satisfying experience that sets the stage for a bright future".[52] The game has received a 9.0/10 "Amazing" rating from IGN.[53]
+
+Notes[edit]
+
+
+^ KOTOR I is set in 3956 BBY (3956 years before the Battle of Yavin in which the first Death Star was destroyed.)[16] KOTOR II: The Sith Lords is set 5 years later.[3] The Old Republic is set 300 years after KOTOR I & II.[17] The comic series starts 8 years before the games.[18]
+
+
+References[edit]
+
+
+^ "Games on". Gog.com. Retrieved December 19, 2016.
+
+^ "Aspyr, Lucasfilm Games & Sony Interactive Entertainment Announce Star Wars: Knights of the Old Republic - Remake". BusinessWire.com. September 9, 2021. Retrieved September 13, 2021.
+
+^ a b c Star Wars Knights of the Old Republic II: The Sith Lords Developer Interview 2. GameSpot. May 8, 2004. Retrieved August 22, 2007.
+
+^ Duckworth, Joshua (April 23, 2022). "Star Wars: Knights of the Old Republic Remake Has to Emphasize Light vs. Dark Side Choices". Game Rant. Retrieved November 15, 2022.
+
+^ Brown, Joey (June 1, 2022). "Knights of the Old Republic 2: How Light and Dark Side Choices Impact the Main Character and Story". Game Rant. Retrieved November 15, 2022.
+
+^ Wilder, Nicholas (January 12, 2020). "A Retrospective Look at Star Wars: Knights of the Old Republic's Story". Game Rant. Retrieved November 15, 2022.
+
+^ "The History Of The Grey Force In Star Wars". Gizmodo Australia. August 3, 2017. Retrieved November 15, 2022.
+
+^ Amoroso, Daniel (October 20, 2022). "Star Wars Could Use More Games About Grey Jedi". Game Rant. Retrieved November 15, 2022.
+
+^ MacReady, Melody (May 25, 2022). "Star Wars: 10 Best Lightsaber Customization Across The Games, Ranked". ScreenRant. Retrieved November 15, 2022.
+
+^ Mason, Paul (April 28, 2021). "Knights of the Old Republic Remake's Lightsaber Mechanics Have a Ton of Potential". Game Rant. Retrieved November 15, 2022.
+
+^ "Boss Fight Books' Knights of the Old Republic Studies a Studio on the Verge of a Golden Age". Paste. April 24, 2019. Retrieved November 15, 2022.
+
+^ Cao, Caroline (April 22, 2022). "Every Star Wars Lightsaber Color Explained". /Film. Retrieved November 15, 2022.
+
+^ Rob, Leane (October 21, 2019). "Star Wars Jedi: Fallen Order Brings Back Orange Lightsabers". Den of Geek. Retrieved November 15, 2022.
+
+^ Raymond, Charles Nicholas (February 2, 2020). "Star Wars: Rey's Yellow Lightsaber Real Meaning Explained". ScreenRant. Retrieved November 15, 2022.
+
+^ Paez, Danny (October 22, 2019). "'Jedi Fallen Order' lightsaber crafting might mimic the best Star Wars RPG". Inverse. Retrieved November 15, 2022.
+
+^ Richter, Lena (2020). The Transmedia Franchise of Star Wars TV. Cham: Springer Nature. p. 156. ISBN 9783030529581. Retrieved April 12, 2021.
+
+^ Tringham, Neal Roger (2014). Science Fiction Video Games. Boca Raton, Florida: CRC Press. p. 237. ISBN 9781482203899. Retrieved April 12, 2021.
+
+^ "Star Wars: the Old Republic era". Library Thing. Retrieved April 12, 2021.
+
+^ "Star Wars: The Old Republic | The Setting". www.swtor.com.
+
+^ Star Wars Knights of the Old Republic II: The Sith Lords Developer Interview 2. GameSpot. July 14, 2004.  Event occurs at 2:56. Retrieved August 22, 2007. ...as you increase the resolution in the game, the interfaces will scale the same way
+
+^ Smith, Rogue Leaders, 171.
+
+^ Smith, Rogue Leaders, 202.
+
+^ Smith, Rogue Leaders, 176.
+
+^ Smith, Rogue Leaders, 202-203.
+
+^ a b c Gach, Ethan (September 9, 2021). "Star Wars: Knights Of The Old Republic Gets PS5 Remake". Kotaku. Retrieved September 9, 2021.
+
+^ Grubb, Jeff (September 9, 2021). "Knights of the Old Republic returns with remake that is a timed exclusive to PS5". VentureBeat. Retrieved September 9, 2021.
+
+^ Gartenberg, Chaim (September 9, 2021). "Star Wars: Knights of the Old Republic is getting a remake for the PS5". The Verge. Retrieved September 9, 2021.
+
+^ Valentine, Rebekah (September 9, 2021). "KOTOR Remake: Jennifer Hale Will Reprise Her Role as Bastila Shan". IGN. Retrieved September 11, 2021.
+
+^ Brooks, Dan (September 9, 2021). "Star Wars: Knights of the Old Republic Strikes Back with New Remake". StarWars.com. Retrieved September 10, 2021.
+
+^ Duckworth, Joshua (September 11, 2021). "Popular Knights of the Old Republic Voice Actor Tom Kane Can't Return for Remake Due to Serious Health Reasons". Game Rant. Retrieved September 11, 2021.
+
+^ a b c d Schreier, Jason (July 26, 2022). "Star Wars Knights of the Old Republic Game Paused Amid Studio Shakeup". Bloomberg News. Retrieved July 26, 2022.
+
+^ Scharnagle, Jessica (July 26, 2022). "Star Wars Knights of the Old Republic remake infinitely delayed, report says". Dot Esports. Retrieved July 27, 2022.
+
+^ Goslin, Austen (July 26, 2022). "Star Wars: Knights of the Old Republic PS5 remake reportedly 'delayed indefinitely'". Polygon. Retrieved July 27, 2022.
+
+^ Plunkett, Luke (August 22, 2022). "Sounds Like The KOTOR Remake Is In Even Bigger Trouble". Kotaku. Retrieved November 24, 2022.
+
+^ a b Gach, Ethan (September 29, 2023). "Sony Deletes Mentions Of Troubled Star Wars: KotOR PS5 Remake, Hides Trailer [Update]". Kotaku. Retrieved September 29, 2023.
+
+^ Schreier, Jason (February 29, 2024). "Embracer Group to Sell Saber, Developer of a New 'Star Wars' Game Remake, in $500 Million Deal". Bloomberg.com. Retrieved May 2, 2024.
+
+^ James Hoare (January 30, 2012). "How Star Wars: The Old Republic owes it all to Tales of the Jedi, an interview with Tom Veitch". scifinow.co.uk. Retrieved January 30, 2012.
+
+^ MTV News (April 16, 2019). "#Lucasfilm president Kathleen Kennedy talked to us about the future of #StarWars – including a Knights of the Old Republic movie and female filmmakers taking the helm, as well as Palpatine's surprise return in the trailer for @StarWars #EpisodeIX". Twitter. Retrieved March 6, 2023.
+
+^ a b Aurthur, Kate (May 24, 2019). "A New "Star Wars" Movie Based On "Knights Of The Old Republic" Is In The Works". BuzzFeed News. Archived from the original on January 29, 2023. Retrieved March 6, 2023.
+
+^ a b c "Critical Acclaim". BioWare. Archived from the original on January 1, 2007. Retrieved March 30, 2007.
+
+^ Game Informer Issue #168 April 2007
+
+^ "Obsidian game information". Obsidian Entertainment Inc. Archived from the original on October 25, 2007. Retrieved October 28, 2007.
+
+^ "Overview over Star Wars: Knights of the Old Republic II: The Sith Lords (PC) ratings". Metacritic. Archived from the original on May 11, 2010. Retrieved June 29, 2007.
+
+^ "Overview over Star Wars: Knights of the Old Republic (PC) ratings". Metacritic. Archived from the original on March 12, 2010. Retrieved June 29, 2007.
+
+^ Dixon, Craig (March 4, 2005). "KOTOR2: The Incompletion Controversy". TheForce.Net. Retrieved September 7, 2007.
+
+^ "Star Wars: The Old Republic". Metacritic. Retrieved July 1, 2012.
+
+^ "Star Wars: The Old Republic". Retrieved March 13, 2012.
+
+^ Keil, Matt (December 21, 2011). "Star Wars: The Old Republic Review - PC". Retrieved December 27, 2011.
+
+^ Augustine, Josh (December 22, 2011). "Star Wars: The Old Republic review". PC Gamer. Retrieved December 27, 2011.
+
+^ "GameSpy: Star Wars: The Old Republic Review - Page 1". Uk.pc.gamespy.com. Retrieved February 9, 2012.
+
+^ "Star Wars: The Old Republic Review - GameSpot.com". Uk.gamespot.com. December 15, 2011. Archived from the original on March 22, 2012. Retrieved February 9, 2012.
+
+^ Cooper, Hollander (January 10, 2012). "Star Wars: The Old Republic Review". GamesRadar.
+
+^ Nick Kolan. "Star Wars: The Old Republic Review - PC Review at IGN". Pc.ign.com. Archived from the original on January 8, 2012. Retrieved February 9, 2012.
+
+
+Further reading[edit]
+Smith, Rob (2008). Rogue Leaders: The Story of LucasArts. San Francisco, CA: Chronicle Books. ISBN 978-0-8118-6184-7.
+External links[edit]
+
+
+
+Wikiquote has quotations related to Star Wars: Knights of the Old Republic.
+
+BioWare's Star Wars: Knights of the Old Republic site
+TheForce.net editorial about game problems
+Gamespy editorial on the storyline
+Star Wars: Knights of the Old Republic 0: Crossroads on Wookieepedia, a Star Wars wiki
+Official CargoBay comic listing
+vteStar Wars: Knights of the Old Republic
+Star Wars
+Video games
+Knights of the Old Republic (2003)
+Knights of the Old Republic II: The Sith Lords (2004)
+The Old Republic (2011–present)
+Rise of the Hutt Cartel (2013)
+Characters
+HK-47
+Kreia
+Comics
+Knights of the Old Republic (2006–2010)
+The Old Republic (2010–2011)
+Novels
+The Old Republic: Fatal Alliance (2010)
+The Old Republic: Revan (2011)
+The Old Republic: Annihilation (2012)
+Related
+Star Wars: Galaxy of Heroes (2015)
+The Sith Lords Restored Content Modification
+The High Republic
+The Acolyte
+
+ Category
+
+vteStar WarsFilmsSkywalker SagaOriginal trilogy
+Star Wars (1977)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Prequel trilogy
+The Phantom Menace (1999)
+Attack of the Clones (2002)
+Revenge of the Sith (2005)
+Sequel trilogy
+The Force Awakens (2015)
+The Last Jedi (2017)
+The Rise of Skywalker (2019)
+Animated
+The Clone Wars (2008)
+Other
+Rogue One (2016)
+Solo (2018)
+The Mandalorian & Grogu (2026)
+Television
+Holiday Special (1978)
+The Ewok Adventure (1984)
+Ewoks: The Battle for Endor (1985)
+Television seriesAnimated
+Droids (1985)
+Ewoks (1985)
+Clone Wars (2003)
+The Clone Wars (2008)
+episodes
+Detours (unaired)
+Rebels (2014)
+episodes
+Forces of Destiny (2017)
+Resistance (2018)
+The Bad Batch (2021)
+Visions (2021)
+Tales (2022)
+Young Jedi Adventures (2023)
+episodes
+Live-action
+The Mandalorian (2019)
+season 1
+2
+3
+The Book of Boba Fett (2021)
+Obi-Wan Kenobi (2022)
+Andor (2022)
+Ahsoka (2023)
+The Acolyte (2024)
+Skeleton Crew (2024)
+Characters
+Rebels
+The Mandalorian
+The Book of Boba Fett
+Legends
+Knights of the Old Republic
+Music and audioAudio dramas
+The Story of Star Wars
+Audio novels
+Radio dramatizations of the films
+Compositions
+"Main Title"
+"The Imperial March"
+"Ewok Celebration"
+"Duel of the Fates"
+"Star Wars Theme/Cantina Band"
+Soundtracks
+Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Ewoks
+The Phantom Menace
+Attack of the Clones
+Revenge of the Sith
+The Clone Wars
+The Force Awakens
+Rogue One
+The Last Jedi
+Solo
+The Rise of Skywalker
+Obi-Wan Kenobi
+Andor
+Other mediaAttractions
+A Galactic Spectacular
+Jedi Training: Trials of the Temple
+Star Tours
+The Adventures Continue
+Path of Jedi
+Galaxy's Edge
+Millennium Falcon – Smugglers Run
+Rise of the Resistance
+Galactic Starcruiser
+Hyperspace Mountain
+Launch Bay
+Star Wars Weekends
+Where Science Meets Imagination
+Star Wars Celebration
+In Concert
+Hyperspace Lounge
+Documentaries
+The Making of Star Wars
+SP FX: The Empire Strikes Back
+Classic Creatures: Return of the Jedi
+From Star Wars to Jedi: The Making of a Saga
+Empire of Dreams: The Story of the Star Wars Trilogy
+Science of Star Wars
+The Legacy Revealed
+Star Wars Tech
+Lego
+Droid Tales
+The Resistance Rises
+The Freemaker Adventures
+Rebuild the Galaxy
+Merchandise
+Action figures
+Kenner
+list
+Hasbro
+Vintage Collection
+Transformers
+Pez
+Force Trainer
+Shepperton Design Studios
+Trading cards
+Vinylmation
+Other
+Video games
+list
+Books
+reference books
+Star Wars Insider
+Comics
+list
+manga
+Legends
+characters
+Thrawn trilogy
+Shadows of the Empire
+Galaxies
+Knights of the Old Republic
+The Force Unleashed
+The Old Republic
+The High Republic
+Production
+George Lucas
+Lucasfilm
+Cast
+film
+television series
+Changes in film re-releases
+Han shot first
+Filming locations
+Opening crawl
+Art
+Sources and analogues
+comparison to Star Trek
+Accolades
+The Force Awakens
+Special effects of The Empire Strikes Back
+Duel of the Fates
+Light & Magic
+Cultural impact
+Star Wars fandom
+501st Legion
+Rebel Legion
+Religion
+Chewbacchus
+Jediism
+Jedi census phenomenon
+Star Wars Day
+Star Wars and Other Galactic Funk
+Fan websites
+Wookieepedia
+TheForce.Net
+Spaceballs
+Force for Change
+Chewbacca defense
+Yoda conditions
+Death Star (business)
+Strategic Defense Initiative
+List of organisms named after the Star Wars series
+Robot Chicken: Star Wars
+The Family Guy Trilogy
+"The Saga Begins"
+Space Janitors
+The Simpsons Disney+ shorts
+The Force Awakens from Its Nap
+Rogue Not Quite One
+May the 12th Be with You
+
+
+ Category
+
+vteBioWareA subsidiary of Electronic ArtsBaldur's Gate
+Baldur's Gate
+Tales of the Sword Coast
+II: Shadows of Amn
+Throne of Bhaal
+Neverwinter Nights
+Neverwinter Nights
+Shadows of Undrentide
+Hordes of the Underdark
+Kingmaker
+Star Wars
+Knights of the Old Republic
+The Old Republic
+Rise of the Hutt Cartel
+Mass Effect
+Mass Effect
+Galaxy
+Mass Effect 2
+Mass Effect 3
+Andromeda
+Legendary Edition
+Dragon Age
+Origins
+Awakening
+Dragon Age II
+Legends
+Inquisition
+The Veilguard
+Other games
+Shattered Steel
+MDK2
+Jade Empire
+Sonic Chronicles: The Dark Brotherhood
+Anthem
+Cancelled games
+Command & Conquer
+Shadow Realms
+People
+David Gaider
+Manveer Heir
+Jennifer Hepler
+Jeff Hickman
+Casey Hudson
+Drew Karpyshyn
+Mike Laidlaw
+Kevin Martens
+Ray Muzyka
+James Ohlen
+Mac Walters
+Patrick Weekes
+Greg Zeschuk
+Related
+Beamdog
+Mythic Entertainment
+NWScript
+Black Isle Studios
+Obsidian Entertainment
+inXile Entertainment
+Troika Games
+Motive Studios
+Archetype Entertainment
+
+ List
+ Category
+
+vteDisney franchises and seriesWalt DisneyStudiosWalt Disney Productions
+Oswald the Lucky Rabbit⸿
+Mickey Mouse
+Fantasia
+Silly Symphonies
+Donald Duck
+Goofy
+Snow White
+Cinderella
+Alice in Wonderland
+Peter Pan
+Tinker Bell (Disneytoon Studios)
+Sleeping Beauty
+101 Dalmatians
+The Jungle Book
+Winnie the Pooh
+Walt DisneyAnimation Studios
+Aladdin
+Atlantis
+Beauty and the Beast
+The Emperor's New Groove
+Frozen
+Hercules
+The Hunchback of Notre Dame
+Lilo & Stitch
+The Lion King
+The Little Mermaid
+Moana
+Mulan
+Pocahontas
+Prep & Landing
+Tangled
+Tarzan
+Wreck-It Ralph
+Zootopia
+Walt DisneyPictures†
+Air Bud
+Beverly Hills Chihuahua
+The Chronicles of Narnia¶
+Dexter Riley
+Father of the Bride
+Flubber
+Freaky Friday
+Herbie
+Hocus Pocus
+Honey, I Shrunk the Kids
+Maleficent
+The Mighty Ducks
+The Muppets
+National Treasure
+The Parent Trap
+Pirates of the Caribbean
+The Santa Clause
+The Shaggy Dog
+Sister Act
+Step Up⁋
+Tron
+Turner & Hooch
+Unbreakable⸿
+Who Framed Roger Rabbit
+Witch Mountain
+Pixar
+Cars
+Finding Nemo
+The Incredibles
+Inside Out
+Monsters, Inc.
+Toy Story
+Marvel Studios
+Marvel Cinematic Universe
+Avengers
+Captain America
+Spider-Man #
+Lucasfilm
+Indiana Jones§
+Star Wars
+20th CenturyStudios‡
+Alien Nation
+Alien
+Alien vs. Predator
+Alvin and the Chipmunks
+Avatar
+Behind Enemy Lines
+Cheaper by the Dozen§
+Diary of a Wimpy Kid§
+Die Hard
+Dr. Dolittle
+Fantastic Four *
+The Fly
+The Hills Have Eyes
+Home Alone
+Ice Age§
+Independence Day
+Kingsman
+Maze Runner
+Night at the Museum§
+The Omen
+Percy Jackson
+Planet of the Apes
+Predator
+Revenge of the Nerds
+Rio
+The Rocky Horror Show
+Taken
+World of Watches
+X-Men *
+Disney GeneralEntertainment ContentDisney Channel
+The Cheetah Girls
+Descendants
+Halloweentown
+High School Musical
+
+Zombies
+20th Television$
+American Story
+Buffyverse
+Family Guy
+Firefly
+M*A*S*H
+The Simpsons
+The X-Files
+Others
+Spider-Man in television
+X-Men in television
+Disney Experiences
+Pirates of the Caribbean
+Disney ConsumerProducts
+Disney Fairies
+Disney Princess
+Disney Tsum Tsum
+Disney Villains
+Marvel Universe
+Mickey Mouse & Friends
+Donald Duck
+The Muppets
+Disney PublishingWorldwide
+A Twisted Tale
+Kingdom Keepers
+W.I.T.C.H.
+Disney Games
+Marvel Games
+Hulk
+Marvel vs. Capcom
+Marvel's Spider-Man
+Questprobe
+Punisher
+Spider-Man
+X-Men
+Pirates of the Caribbean video games
+The Simpsons video games
+Star Wars video games
+Battlefront
+Knights of the Old Republic
+Lego
+Rogue Squadron
+Club Penguin
+Disney Infinity
+Disney's Activity Center
+Disney's Animated Storybook
+Disney's Magical Quest
+Disney's Print Studio
+Illusion
+The Incredible Machine
+Kim Possible
+Kingdom Hearts◈
+Monkey Island
+Spectrobes
+Tap Tap
+
+
+† Includes Touchstone Pictures and Hollywood Pictures
+‡ Includes Searchlight Pictures, 20th Century Animation, and related assets
+$ Includes FX Networks, 20th Television Animation, and related assets
+§ Shared with Walt Disney Pictures
+¶ Shared with 20th Century Studios
+* Shared with Marvel Studios
+⸿ Shared with Universal Pictures
+# Shared with Sony Pictures
+⁋ Shared with Lionsgate
+◈ Shared with Square Enix
+ Category
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Knights_of_the_Old_Republic&oldid=1252099226"

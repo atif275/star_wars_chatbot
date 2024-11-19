@@ -1,0 +1,384 @@
+2007 video game
+
+
+2007 video gameStar Wars Battlefront: Renegade SquadronNorth American cover artDeveloper(s)Rebellion DevelopmentsPublisher(s)LucasArtsProducer(s)James SmithDesigner(s)Mike RosserProgrammer(s)Richard MayArtist(s)Daniel MeeuwsWriter(s)Gordon RennieSeriesStar Wars: BattlefrontPlatform(s)PlayStation PortableReleaseNA: October 9, 2007
+AU: October 10, 2007
+EU: October 12, 2007Genre(s)Third-person shooterMode(s)Single-player, multiplayer online
+Star Wars Battlefront: Renegade Squadron is a third-person shooter video game based on the Star Wars franchise. It is the third entry in the Star Wars: Battlefront series and the first handheld exclusive. It was released on October 9, 2007, in North America and later in Australia and Europe, as a PlayStation Portable (PSP) exclusive. Renegade Squadron was one of the first games available in a bundle pack with the newly released PSP redesign.
+The game's single-player campaign follows the eponymous Rebel Alliance covert ops unit Renegade Squadron and depicts various battles throughout the Galactic Civil War from their perspective, starting with their formation by Han Solo prior to the Battle of Yavin, and ending with the Battle of Endor, which marked the defeat of Galactic Empire. The campaign is part of the now non-canonical Star Wars Legends continuity. The game also features several types of multiplayer modes.  In contrast with previous titles in the series that require characters to have a set class, players in Renegade Squadron are able to build their character as they see fit.
+Renegade Squadron received a mixed reaction from the video gaming community.  The game was considered an improvement to its predecessor (the PSP version of Star Wars: Battlefront II) and it was praised for its customization options and online play, but the single-player campaign was criticized for being brief and shallow. Opinions on the graphics were mixed, and the controls were generally described as inadequate.
+
+
+Gameplay[edit]
+The overall structure of Renegade Squadron is similar to other games in the Battlefront series in that it is a war game played primarily from a third-person view.[1][2]  Battles take place on the ground and in space and require the player to capture command posts, specific areas of territory represented by floating icons on the playing field and colored dots on the player's heads-up display.[3]  Each map has a set number of command posts, and it is beneficial for the player to occupy as many as possible (space battles use a modified command post system).  Each side has a set number of reinforcement tickets at the beginning of the battle—any time a soldier dies, that team loses one ticket when that soldier respawns.[4]  To win a match, a player must capture every command post or reduce their opponent's ticket count to zero.[5]
+At the ending of each mission, every time the character respawns, and when at a command post, it is possible for the player to adjust their character's weapons, appearance, and other traits to their liking.[6]  The player gets 100 credits to purchase weapons and equipment for their character.[7]  In previous games in the series, players chose a character's class before battle from a list of pre-made options, such as pilot or other regular infantry units.  Each class had a specific combination of weapons and equipment.[1][8]  Before Renegade Squadron's release, LucasArts stated that the customization engine would allow millions of different character combinations.[9]  Another new feature allows players to enter asteroid bases on some space maps.[10]  In addition, players can earn medals by achieving set objectives, such as destroying a certain number of spaceships.[11]
+
+Single-player[edit]
+There are three options for single play: the campaign, instant action, and galactic conquest.  During the story campaign, the player takes control of Renegade Squadron, under the command of Col Serra and occasionally Han Solo.  Serra describes the formation of the unit in the beginning cutscene of the campaign; the player then starts a series of missions with a range of different objectives, with voiced cutscenes in a static, motion comic style between the missions to provide background information and move the story along.[12] The final mission features the Battle of Endor, where the objectives are similar to the corresponding footage in Return of the Jedi.
+
+Players have the ability to customize the appearance and weaponry of their individual characters.
+With instant action, players are able to take part in battles against computer-controlled opponents.  There are four types of missions.  Conquest is the Battlefront standard and pits two opposing forces against each other on a space or ground map, with the objective of controlling all of the command posts on the map, or defeating every member of the opposing force.[5]  There are also three variants of capture the flag, including a new mode called Hero flag, whereby players are permitted to control famous Star Wars characters during standard flag battles by physically carrying their team's flag.[13]  These heroes span the Clone Wars and Civil War periods and include Asajj Ventress, Jango Fett, and Kit Fisto.[10]
+A holdover from previous Battlefront games,[1][4] galactic conquest is played as a type of turn-based board game with segmented turns, similar to Risk.[14] The board is a simplified representation of the Star Wars galaxy, with four quadrants containing several planets each.  The player and the AI opponent each start with several planets (including a headquarters planet which has more reinforcements), which generate revenue each turn in the form of galactic credits.[14]  Credits are used to purchase reinforcements and hire special commanders, who are leaders like Admiral Ackbar and Tarkin.[10]  During each turn, a player is allowed to move reinforcements around their controlled planets and attack opponent-controlled planets.[15]  Attacking a planet initiates either a ground or space battle, which can be fought manually or automatically.  The player wins by conquering all of their opponent's planets.[11]
+
+Multiplayer[edit]
+In addition to the single-player story missions, Renegade Squadron allows up to 16 players to compete via the PSP's infrastructure mode, which is a Wi-Fi internet connection.  It can also support eight-person matches with ad-hoc, which is a local connectivity option for players in close physical proximity.[9]   The multiplayer game types are limited to conquest and capture the flag.  A GameSpy network account is required to play using infrastructure, and offers players a rankings system so they can track their performance.[11]
+
+Plot[edit]
+Renegade Squadron takes place during the original Star Wars film trilogy, mostly during and in-between The Empire Strikes Back and Return of the Jedi. Some time after the conclusion of the Galactic Civil War with the defeat of the Galactic Empire, the New Jedi Order is formed by Luke Skywalker. The game begins with Tionne Solusar, the New Jedi Order's chief historian, researching the forces of the Rebel Alliance during the Galactic Civil War. Tionne finds several vague references to a "Renegade Squadron" and its commander, Col Serra, who were apparently involved in covert ops missions during the war.[5]  Tionne manages to contact Serra and he candidly relates the entire history of the unit.[15] The single-player campaign follows the major exploits of Renegade Squadron throughout the war, as told in flashbacks by Serra to Tionne.[15]
+Renegade Squadron is formed shortly before the Battle of Yavin at the request of Han Solo and General Jan Dodonna,[16] who are looking for experienced warriors who require no additional training.[13]  Solo contacts one of his former smuggling associates, Col Serra, and asks him to help. Serra agrees to Solo's request and puts together a unit of mercenaries, bounty hunters, smugglers, and other fringe-types who will work behind-the-scenes to further the goals of the Alliance.  All of the members of Renegade Squadron are wanted by the Empire and generally harbor an intense hatred for it, ensuring that they will remain loyal to the Alliance.
+Under Serra's command, the unit is responsible for several operations undertaken for the Alliance throughout the war. The unit operates in secrecy and is able to work anonymously at several major incidents, including the Battles of Yavin, Hoth, and Endor.[17]  The unit is made up of skilled pilots in addition to ground operatives, and, as such, is able to assist in missions both in space and planetside.  The unit is considered elite by the Alliance,[18] and despite its anonymity, takes part in several high-profile battles against Imperials, including the bounty hunter IG-88 and the Sith Lord Darth Vader.[13]  After the Battle of Endor, which marks the ultimate defeat of the Empire, the squadron is disbanded, its purpose fulfilled.  Its surviving members disappear, many of them returning to their former criminal roots.[19]
+
+Development[edit]
+
+
+"First off, we all know about the fact that the game is built from the ground up for the PSP. From this we crafted a twofold mission statement, or main goal for the project: 
+1) Deliver a fun, compelling game with all the features and highlights of a traditional Battlefront experience that the millions of fans out there have come to expect. 
+2) Consider the PSP audience that likes to play games on the go and sometimes for shorter periods of time compared to the consoles."
+
+
+—K.C. Coleman, assistant producer at LucasArts[13]
+
+LucasArts announced Renegade Squadron in May 2007.  The announcement stated that the game would be the only original Battlefront game of 2007, and it was to be developed by British-based independent game design company Rebellion Developments.[9]  Despite having never worked on a Star Wars game, Rebellion had prior development experience with other PlayStation Portable titles, such as a port of the third-person shooter game Gun.[20]
+The game's developers made it clear that it was being designed specifically for the PSP.[21]  LucasArts made this decision after Rebellion convinced them that the PSP's multiplayer capabilities were well-suited to another Battlefront game,[22] in addition to the strong sales of Battlefront II on the PSP.[23] The game's lead designer, Mike Rosser, stated that the development team tried to retain some aspects of Battlefront II, specifically its "fast and furious action".[20]  Other elements borrowed from Battlefront II included the controls—LucasArts solicited feedback from players of the previous game and subsequently decided to make Renegade Squadron's controls more "arcadey" so players could learn them faster.[22]  After screenshots of the game were released, several forum posts from fans complained about the game's visuals compared to its predecessor.  In response, Rosser claimed that Renegade Squadron "boasts a longer view distance, higher resolution textures and better lighting".[13]
+The design team stated repeatedly that the focus of Renegade Squadron was its customization system.[20][21]  There were initially concerns in Rebellion that the feature would lead to unbalanced gameplay; lead programmer Richard May stated he was "worried it might lead to uber-classes and be a balancing nightmare, losing some of the trade-off structure that the old class system provided."[13]  Prolific testing of the game eventually assured LucasArts that the system had been implemented appropriately.[22]
+The game's setting was based primarily on the Clone Wars and Civil War eras of Star Wars history.[20]  Rebellion took inspiration for several missions from comments made in passing from the Star Wars films.  Rosser stated in an interview, "For instance, a diversionary attack on Sullust is mentioned during a conversation between Vader and the Emperor in Return of the Jedi. In Renegade Squadron, you'll get to take part in that attack."[20]  The planet of Boz Pity was similarly mentioned in Star Wars: Episode III – Revenge of the Sith but wasn't portrayed in the movie, so Renegade Squadron's artists took the opportunity to create the planet based on ancient Cambodian architecture like Angkor Wat.[13]  Concept art for the game was provided by Rebellion's comic artists, and the cutscenes were based on the company's comic properties like 2000 AD.[10]  While storyboarding the in-game cinematics, Rebellion assistant producer James Valls was careful to ensure that Renegade Squadron was in accordance with established Star Wars canon.[24]
+
+Release[edit]
+Renegade Squadron was featured at the LucasArts booth at Comic-Con 2007 as part of the "25 Years of LucasArts Games" display, along with other upcoming games like Lego Indiana Jones: The Original Adventures and The Force Unleashed.[13]  The game was released on October 9, 2007, in North America,[25] and on October 10 and 12 in Australia and Europe respectively.  LucasArt's official launch event was at the Sony PlayStation Store in the Metreon shopping center in San Francisco.  Star Wars fans attended in costume, including the 501st Squadron, a large Star Wars cosplaying fanclub. Attendees were eligible to win several prizes.  In addition, the first 200 customers to purchase Sony's new Star Wars PSP bundle were given a Han Solo-in-carbonite case for their PSP.[24]  The bundle was announced in July 2007 as the second available PSP-2000 bundle (after Daxter) and titled the Star Wars Battlefront PSP Entertainment Pack.[26]  Bundled PSPs were presented in a white case with a black silkscreen of Darth Vader on the battery cover, in addition to the copy of Renegade Squadron.[26]
+LucasArts and Rebellion have discussed downloadable content for Renegade Squadron, but were not strongly invested in exploring the prospect during the game's development.[13]  LucasArts has also stated that issues with Sony have hindered its implementation.[23]  Rebellion has considered the possibility of a comic book or novel based on Renegade Squadron.[20]
+
+Reception[edit]
+ReceptionAggregate scoresAggregatorScoreGameRankings72%[27]Metacritic73/100[28]Review scoresPublicationScore1Up.comC+[29]Eurogamer6 of 10[30]GameSpot8 of 10[5]GameTrailers8.2 of 10[31]GameZone8 of 10[16]IGN7.9 of 10[12]
+Critical reception of the game was mixed, and as of March 2009 it holds a score of 73/100 on media aggregator site Metacritic, which indicates "mixed or average reviews".[28] Reviewers praised the game's customization options and multiplayer, and it was accepted as marginally superior to Battlefront II on PSP,[14][32] though one reviewer stated "it's not a true sequel."[15]  The game won the Reader's PSP Game of the Month Award from IGN for October 2007, with one fan stating that the game was more "Star Wars-like" than its predecessor.[33] It was the second best-selling PSP game in the US the week of its release and was still among the list of GameFly's most-rented PSP games in December 2007.[34][35]  It continued to be a top seller in the US and UK several months after its release.[36][37][38][39][40] The game was later re-released as a Greatest Hits title,[41] indicating that it had sold at least 250,000 copies.[42]
+Comments about Renegade Squadron's controls were mostly negative, and they were typically described as clumsy or sluggish.[17][31] GameZone referred to the space dogfights as "unplayable" and  Eurogamer called the lock-on feature "a waste of time".[16][30] One reviewer complained about the PSP's lack of a second analog nub.[43]  Despite the criticism, a few reviewers were more favorable towards the controls, with GameSpot noting that they were an improvement over Battlefront II.[5]
+Reviewers were polarized on the game's graphics. The cutscenes during the single-player campaign were accepted positively,[5][12][31] but reception of the in-game visuals was less glowing.  GamePro stated that the "character and vehicle models look great",[7] but the visuals were also described as "blah" and "substandard".[12][18] GameDaily said "the graphics look good but there's a lack of polish."[44]
+Though the single-player campaign was criticized for being short,[12][45] Renegade Squadron's multiplayer was widely praised.[7][31]  GameSpot noted that the game included an infrastructure mode, a feature which Battlefront II did not have,[5] and GameZone commented that the game ran smoothly in multiplayer even when handling the maximum number of players.[16]  GameSpy described the multiplayer as "fantastic",[45] and GamesRadar said that it promised hours of satisfaction.[43]  Many reviewers said that the multiplayer was the most important part of the game,[18][31] with some of the less positive reviews advising players to play the game primarily for the multiplayer experience.[15][32][46]
+
+References[edit]
+
+
+^ a b c Colayco, Bob (22 September 2004). "Star Wars Battlefront Review for Xbox". GameSpot. Archived from the original on 13 November 2009. Retrieved 9 March 2009.
+
+^ Sandoval, Angelina (6 October 2004). "Star Wars Battlefront Review". GameZone. Archived from the original on 25 January 2009. Retrieved 9 March 2009.
+
+^ "Xbox Review: Star Wars Battlefront". Computer and Video Games. 20 October 2004. Retrieved 9 March 2009.
+
+^ a b McTague, Bob (21 September 2004). "Star Wars Battlefront Review". 1UP.com. Archived from the original on 5 January 2010. Retrieved 9 March 2009.
+
+^ a b c d e f g Kevin VanOrd (9 October 2007). "Star Wars Battlefront: Renegade Squadron for PSP review". GameSpot. Archived from the original on 31 October 2007. Retrieved 16 February 2009.
+
+^ Sinclair, Brendan (10 May 2007). "Star Wars opens new PSP Battlefront". GameSpot. Archived from the original on 30 September 2007. Retrieved 5 February 2009.
+
+^ a b c Hall, Spenser (10 October 2007). "Review: Star Wars Battlefront: Renegade Squadron (PSP)". GamePro. Archived from the original on 23 October 2008. Retrieved 10 March 2009.
+
+^ Zacarias, Eduardo (9 November 2005). "Star Wars Battlefront II Review - PSP". GameZone. Archived from the original on 30 September 2008. Retrieved 11 April 2009.
+
+^ a b c "Star Wars Battlefront: Renegade Squadron Sends PSP System Owners to the Front" (Press release). LucasArts. 10 May 2007. Retrieved 28 February 2009.
+
+^ a b c d "Star Wars Battlefront: Renegade Squadron Developer Blog (page 2)". IGN. 24 July 2007. Archived from the original on 10 May 2008. Retrieved 8 March 2009.
+
+^ a b c LucasArts/Rebellion Developments (9 October 2007). Star Wars Battlefront: Renegade Squadron Game Manual. LucasArts.
+
+^ a b c d e Miller, Greg (5 November 2007). "Star Wars Battlefront: Renegade Squadron Review". IGN. Archived from the original on 22 February 2009. Retrieved 16 February 2009.
+
+^ a b c d e f g h i "Star Wars Battlefront: Renegade Squadron Developer Blog (page 3)". IGN. 24 July 2007. Archived from the original on 5 October 2008. Retrieved 8 March 2009.
+
+^ a b c Workman, Robert (11 October 2007). "Star Wars Battlefront: Renegade Squadron on PSP review". GameDaily. Archived from the original on 20 October 2008. Retrieved 9 March 2009.
+
+^ a b c d e Wesley Yin-Poole (15 October 2007). "Star Wars Battlefront: Renegade Squadron review". VideoGamer.com. Archived from the original on 9 January 2009. Retrieved 16 February 2009.
+
+^ a b c d Angelina Sandoval (15 October 2007). "Star Wars Battlefront: Renegade Squadron Review". GameZone. Archived from the original on 31 December 2008. Retrieved 16 February 2009.
+
+^ a b Reiner, Andrew. "Star Wars Battlefront: Renegade Squadron". Game Informer. Archived from the original on 14 March 2008. Retrieved 10 March 2009.
+
+^ a b c Tracy Erickson (11 October 2007). "PSP review, Star Wars Battlefront: Renegade Squadron". Pocket Gamer (UK). Archived from the original on 21 September 2008. Retrieved 16 February 2009.
+
+^ Rebellion Developments (9 October 2007). Star Wars Battlefront: Renegade Squadron (PSP). LucasArts. Tionne: And Renegade Squadron was disbanded after that? / Col Serra: We disbanded ourselves, faded back into the shadows again.
+
+^ a b c d e f Fleenor, James (16 September 2007). "Star Wars Battlefront: Renegade Squadron Developer Interview". ComicsAlliance. Archived from the original on 1 April 2008. Retrieved 8 March 2009.
+
+^ a b "GameSpy Interview with KC Coleman". GameSpy. 6 June 2007. Archived from the original on 27 December 2008. Retrieved 8 March 2009.
+
+^ a b c "Star Wars Battlefront: Renegade Squadron Interview (page 2)". GameSpy. 6 June 2007. Archived from the original on 9 October 2008. Retrieved 8 March 2009.
+
+^ a b "GameSpy Interview with KC Coleman (page 3)". GameSpy. 6 June 2007. Archived from the original on 12 October 2008. Retrieved 8 March 2009.
+
+^ a b "Star Wars Battlefront: Renegade Squadron Developer Blog (page 1)". IGN. 24 July 2007. Archived from the original on 26 January 2013. Retrieved 8 March 2009.
+
+^ "Star Wars Battlefront: Renegade Squadron Now Available" (Press release). LucasArts. 9 October 2007. Retrieved 6 February 2009.
+
+^ a b "Star Wars Battlefront PSP Entertainment Pack news release" (Press release). LucasArts. 11 July 2007. Retrieved 6 February 2009.
+
+^ "Star Wars Battlefront: Renegade Squadron for PSP". GameRankings. CBS Interactive. Archived from the original on 20 May 2019. Retrieved 21 November 2018.
+
+^ a b "Star Wars Battlefront: Renegade Squadron for PSP Reviews". Metacritic. CBS Interactive. Archived from the original on 29 March 2019. Retrieved 21 November 2018.
+
+^ Dan Hsu (9 October 2007). "Star Wars Battlefront: Renegade Squadron". 1UP.com. Archived from the original on 12 October 2007. Retrieved 16 February 2009.
+
+^ a b Whitehead, Dan (12 October 2007). "Star Wars Battlefront: Renegade Squadron review". Eurogamer. Archived from the original on 26 August 2009. Retrieved 9 March 2009.
+
+^ a b c d e "Star Wars Battlefront: Renegade Squadron". GameTrailers. 9 October 2007. Archived from the original on 5 October 2008. Retrieved 16 February 2009.
+
+^ a b Keller, Matt (23 October 2007). "Star Wars Battlefront: Renegade Squadron Review". PALGN. Archived from the original on 21 March 2008. Retrieved 9 March 2009.
+
+^ IGN PlayStation Team (31 October 2007). "IGN: Game of the Month: October 2007". IGN. Archived from the original on 10 December 2008. Retrieved 16 February 2009.
+
+^ "Gamasutra cross-platform US sales". Gamasutra. Archived from the original on 15 January 2008. Retrieved 16 February 2009.
+
+^ "Assassin's Creed, Mass Effect unshakeable". Gamasutra. Archived from the original on 13 February 2008. Retrieved 16 February 2009.
+
+^ Cowan, Danny (19 October 2007). "Saling The World: Orange Box Still Tops, PS3 Cuts Spark Sales". Gamasutra. Archived from the original on 8 May 2009. Retrieved 21 March 2009.
+
+^ Cowan, Danny (26 October 2007). "Saling The World: Ratchet & Clank Future Rockets to Top of U.S. PS3 Chart in Debut Week". Gamasutra. Archived from the original on 8 May 2009. Retrieved 21 March 2009.
+
+^ Cowan, Danny (2 November 2007). "Saling The World: Guitar Hero III Sells Out; Resellers Swoop In". Gamasutra. Archived from the original on 8 May 2009. Retrieved 21 March 2009.
+
+^ Cowan, Danny (7 December 2007). "Saling The World: Wii Fit, Lost Odyssey Lead Multiplatform Sales in Japan". Gamasutra. Archived from the original on 8 May 2009. Retrieved 21 March 2009.
+
+^ Cowan, Danny (21 December 2007). "Saling The World: Final Fantasy IV, Time Crisis 4 Lead Shift in Japanese Sales". Gamasutra. Archived from the original on 8 May 2009. Retrieved 21 March 2009.
+
+^ "List of PSP Greatest Hits". Sony. Archived from the original on 23 February 2009. Retrieved 2 April 2009.
+
+^ Haynes, Jeff (8 May 2006). "E3 2006: PSP Greatest Hits Program to be Launched". IGN. Archived from the original on 9 November 2007. Retrieved 2 April 2009.
+
+^ a b Antista, Chris (10 October 2007). "Star Wars Battlefront: Renegade Squadron". GamesRadar. Archived from the original on 16 June 2011. Retrieved 16 February 2009.
+
+^ Workman, Robert (11 October 2007). "Star Wars Battlefront: Renegade Squadron on PSP review (page 2)". GameDaily. Archived from the original on 14 December 2007. Retrieved 14 December 2008.
+
+^ a b Phil Theobald (10 October 2007). "Star Wars Battlefront: Renegade Squadron review". GameSpy. Archived from the original on 2 March 2009. Retrieved 16 February 2009.
+
+^ Chris Scullion (12 October 2007). "PSP Review: Star Wars Battlefront: Renegade Squadron". Computer and Video Games. Retrieved 16 February 2009.
+
+
+External links[edit]
+Official website
+Battlefront series official site
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteRebellionVideo gamesSniper Elite
+Sniper Elite
+Sniper Elite V2
+Sniper Elite III
+Zombie Army Trilogy
+Sniper Elite 4
+Zombie Army 4: Dead War
+Sniper Elite 5
+Alien vs. Predator
+Alien vs Predator (1994)
+Aliens versus Predator (1999)
+Aliens vs. Predator: Requiem (2007)
+Aliens vs. Predator (2010)
+Delta Force
+Delta Force: Urban Warfare
+Delta Force: Black Hawk Down
+Delta Force: Black Hawk Down – Team Sabre
+Star Wars: Battlefront
+Star Wars Battlefront: Renegade Squadron
+Star Wars Battlefront: Elite Squadron
+Gunfighter
+Gunfighter: The Legend of Jesse James
+Gunfighter II: Revenge of Jesse James
+Other games
+Battlezone
+Call of Duty: World at War – Final Fronts
+Dead to Rights: Reckoning
+Evil Genius 2: World Domination
+Free Running
+Gunlok
+Judge Dredd: Dredd vs. Death
+Miami Vice: The Game
+Mission Impossible
+The Mummy
+NeverDead
+PDC World Championship Darts 2009
+Rogue Trooper
+Rogue Warrior
+Shellshock 2: Blood Trails
+Skyhammer
+Strange Brigade
+Atomfall
+Ports and games co-developed
+Checkered Flag
+James Bond 007: From Russia with Love
+Gun: Showdown
+Harry Potter and the Order of the Phoenix
+Iron Storm
+Midnight Club: Street Racing
+Medal of Honor: Underground
+PDC World Championship Darts Pro Tour
+Snood
+The Simpsons Game
+Tiger Woods PGA Tour Golf
+Tom Clancy's Rainbow Six
+Cancelled games
+Legions of the Undead
+BooksLabels
+Solaris Books
+Abaddon Books
+Works
+2000 AD
+Judge Dredd Megazine
+
+Authority control databases: National FranceBnF data
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Battlefront:_Renegade_Squadron&oldid=1217309467"

@@ -1,0 +1,91 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+| name   = Star Wars sequel trilogy
+| title  = ''[[Star Wars]]'' [[Star Wars sequel trilogy|sequel trilogy]]
+| state  = {{{state|autocollapse}}}
+| bodyclass = hlist
+
+| group1 = Films
+| list1  =
+* ''[[Star Wars: The Force Awakens|The Force Awakens]]'' (2015)
+** [[List of accolades received by Star Wars: The Force Awakens|accolades]]
+** [[List of box office records set by Star Wars: The Force Awakens|box office records]]
+* ''[[Star Wars: The Last Jedi|The Last Jedi]]'' (2017)
+* ''[[Star Wars: The Rise of Skywalker|The Rise of Skywalker]]'' (2019)
+** ''[[Star Wars: Duel of the Fates|Duel of the Fates]]''
+
+| group2 = Series
+| list2  =
+* ''[[Lego Star Wars: The Resistance Rises|The Resistance Rises]]'' (2016)
+* ''[[Star Wars Resistance|Resistance]]'' (2018–2020)
+
+| group3 = Specials
+| list3  =
+* ''[[The Lego Star Wars Holiday Special|The Holiday Special]]'' (2020)
+* ''[[Lego Star Wars: Terrifying Tales|Terrifying Tales]]'' (2021)
+* ''[[Lego Star Wars: Summer Vacation|Summer Vacation]]'' (2022)
+
+| group4 = [[List of Star Wars characters|Characters]]
+| list4  =
+{{navbox|subgroup
+| group1 = [[Resistance (Star Wars)|Resistance]]
+| list1  =
+* [[Admiral Ackbar]]
+* [[BB-8]]
+* [[C-3PO]]
+* [[Chewbacca]]
+* [[Finn (Star Wars)|Finn (FN-2187)]]
+* [[Princess Leia|General Leia Organa]]
+* [[Han Solo]]
+* [[Lando Calrissian]]
+* [[Maz Kanata]]
+* [[Poe Dameron]]
+* [[R2-D2]]
+* [[Rose Tico]]
+* [[Vice-Admiral Holdo]]
+* [[Wedge Antilles]]
+
+| group2 = [[First Order (Star Wars)|First Order]]
+| list2  =
+* [[General Hux]]
+* [[Captain Phasma]]
+* [[Kylo Ren|Supreme Leader Kylo Ren / Ben Solo]]
+* [[Palpatine|Emperor Palpatine / Darth Sidious]]
+* [[Supreme Leader Snoke]]
+
+| group4 = [[Jedi|Jedi Order]]
+| list4  =
+* [[Kanan Jarrus]]
+* [[Qui-Gon Jinn]]
+* [[Obi-Wan Kenobi]]
+* [[Rey (Star Wars)|Rey]]
+* [[Darth Vader|Anakin Skywalker]]
+* [[Luke Skywalker]]
+* [[Ahsoka Tano]]
+* [[Mace Windu]]
+* [[Yoda]]
+}}
+| group5 = Soundtracks
+| list5  =
+* ''[[Star Wars: The Force Awakens (soundtrack)|The Force Awakens]]''
+* ''[[Star Wars: The Last Jedi (soundtrack)|The Last Jedi]]''
+* ''[[Star Wars: The Rise of Skywalker (soundtrack)|The Rise of Skywalker]]''
+
+| group6 = Novelizations
+| list6  =
+* ''[[Star Wars: The Force Awakens (novel)|The Force Awakens]]'' (2015)
+
+| group7 = Video games
+| list7  =
+* ''[[Lego Star Wars: The Force Awakens]]'' (2015)
+* [[Star Wars Battlefront II (2017 video game)|''Battlefront II'' DLCs]] (2017–2020)
+
+| group8 = Inspired media
+| list8  =
+* ''[[The Love Hypothesis]]'' (2021)
+* ''[[Robot Chicken]]'' [[Robot Chicken season 11|Season 11]] (2021–2022)
+
+}}<noinclude>
+{{collapsible option}}
+{{italic title|string=Star Wars}}
+[[Category:Star Wars navigational boxes|sequel trilogy]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars sequel trilogy.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_sequel_trilogy"

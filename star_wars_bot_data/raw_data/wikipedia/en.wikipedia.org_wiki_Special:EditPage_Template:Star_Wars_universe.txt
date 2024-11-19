@@ -1,0 +1,240 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+| name      = Star Wars universe
+| title     = Fictional universe of ''[[Star Wars]]''
+| state     =
+| bodyclass = hlist
+
+| group1 = Concepts
+| list1  =
+* [[The Force]]
+* [[Architecture of Star Wars|Architecture]]
+* [[Clone Wars (Star Wars)|Clone Wars]]
+* [[Languages in Star Wars|Languages]]
+* [[Physics and Star Wars|Physics]]
+
+| group2 = [[List of Star Wars characters|Characters]]
+| list2  = {{Navbox|subgroup
+  | groupwidth = 4em
+  | group1 = [[List of Star Wars films|Films]]
+  | list1  =
+* [[Admiral Ackbar]]
+* [[Padmé Amidala]]
+* [[Cassian Andor]]
+* [[Wedge Antilles]]
+* [[BB-8]]
+* [[Tobias Beckett]]
+* [[Jar Jar Binks]]
+* [[C-3PO]]
+* [[Lando Calrissian]]
+* [[Chewbacca]]
+* [[Poe Dameron]]
+* [[Count Dooku|Count Dooku / Darth Tyranus]]
+* [[Jyn Erso]]
+* [[Boba Fett]]
+* [[Jango Fett]]
+* [[Finn (Star Wars)|Finn (FN-2187)]]
+* [[Bib Fortuna]]
+* [[Saw Gerrera]]
+* [[General Grievous]]
+* [[Vice-Admiral Holdo]]
+* [[Jabba the Hutt]]
+* [[General Hux]]
+* [[Qui-Gon Jinn]]
+* [[K-2SO]]
+* [[Maz Kanata]]
+* [[Obi-Wan Kenobi]]
+* [[Orson Krennic]]
+* [[Darth Maul]]
+* [[Mon Mothma]]
+* [[Nien Nunb]]
+* [[Princess Leia|Leia Organa]]
+* [[Palpatine|Emperor Palpatine / Darth Sidious]]
+* [[Captain Phasma]]
+* [[Admiral Piett]]
+* [[Qi'ra]]
+* [[R2-D2]]
+* [[Kylo Ren|Kylo Ren / Ben Solo]]
+* [[Rey (Star Wars)|Rey]]
+* [[Darth Vader|Anakin Skywalker / Darth Vader]]
+* [[Luke Skywalker]]
+* [[Supreme Leader Snoke]]
+* [[Han Solo]]
+* [[Grand Moff Tarkin]]
+* [[Rose Tico]]
+* [[Quinlan Vos]]
+* [[Wicket W. Warrick]]
+* [[Watto]]
+* [[Mace Windu]]
+* [[Yoda]]
+
+  |group2 = [[List of Star Wars television series|Television<br>series]]
+  |list2  =
+* [[The Armorer]]
+* [[Cad Bane]]
+* [[Ezra Bridger]]
+* [[The Client (Star Wars)|The Client]]
+* [[Cara Dune]]
+* [[Moff Gideon]]
+* [[Grogu|Din Grogu]]
+* [[IG-11]]
+* [[Kanan Jarrus|Kanan Jarrus / Caleb Dume]]
+* [[Greef Karga]]
+* [[Bo-Katan Kryze]]
+* [[Kuiil]]
+* [[The Mandalorian (character)|The Mandalorian / Din Djarin]]
+* [[Migs Mayfeld]]
+* [[Captain Rex|Captain Rex / CT-7567]]
+* [[Fennec Shand]]
+* [[Hera Syndulla]]
+* [[Ahsoka Tano]]
+* [[Asajj Ventress]]
+* [[Paz Vizsla]]
+* [[Sabine Wren]]
+
+  |group3 = [[Star Wars video games|Video games]]
+  |list3  =
+* [[HK-47|B-1 (Mister Bones)]]
+* [[Cal Kestis]]
+* [[Iden Versio]]
+
+  |group4 = Other
+  |list4  =
+* [[Doctor Aphra]]
+* [[Darth Bane]]
+* [[Black Krrsantan]]
+* [[Darth Plagueis]]
+* [[Ren (Star Wars)|Ren]]
+* [[Grand Admiral Thrawn|Grand Admiral Thrawn / Mitth'raw'nuruodo]]
+* [[Cobb Vanth]]
+
+|group6 = ''[[Star Wars Legends|Legends]]''
+|list6  = {{Navbox|subgroup
+  |groupwidth = 4em
+  |group1 = Books
+  |list1  = 
+* [[Mara Jade]]
+* [[Jacen Solo|Jacen Solo / Darth Caedus]]
+* [[Tag and Bink]]
+
+  |group2 = Video games
+  |list2  = 
+* [[HK-47]]
+* [[Kreia|Kreia / Darth Traya]]
+}}
+
+|group7 = Lists
+|list7  =
+* ''[[List of Star Wars Rebels characters|Rebels]]''
+* ''[[List of The Mandalorian characters|The Mandalorian]]''
+** ''[[List of The Book of Boba Fett characters|The Book of Boba Fett]]''
+* ''[[List of Star Wars Legends characters|Legends]]''
+** ''[[Characters of the Star Wars: Knights of the Old Republic series|Knights of the Old Republic]]''
+
+  |group8 = Groups
+  |list8  =
+* [[Skywalker family]]
+* [[Max Rebo Band]]
+* Military groups
+** [[Clone trooper]]s
+** [[Stormtrooper (Star Wars)|Stormtrooper]]s
+}}
+
+|group6 = Organizations
+|list6  = {{Navbox|subgroup
+  | groupwidth = 10em
+  | group1 = Republican factions
+  | list1  =
+* [[Jedi]]
+* [[Galactic Republic]]
+** [[Star Wars: The High Republic|High Republic]]
+* [[Rebel Alliance]]
+* [[Resistance (Star Wars)|Resistance]]
+
+  | group2 = Imperialist factions
+  | list2  =
+* [[Sith]]
+* [[Galactic Empire (Star Wars)|Galactic Empire]]
+* [[First Order (Star Wars)|First Order]]
+
+  | group3 = Independent factions
+  | list3  =
+* [[Clone Wars (Star Wars)|Confederacy of Independent Systems]]
+* [[Guardians of the Whills]]
+* [[Mandalorians]]
+}}
+
+| group7 = [[List of Star Wars planets and moons|Planets</br>and moons]]
+| list7  =
+* [[Alderaan]]
+* [[Coruscant]]
+* [[Dagobah]]
+* [[Endor (Star Wars)|Endor]]
+* [[Hoth]]
+* [[Jakku]]
+* [[Naboo]]
+* [[Tatooine]]
+** [[Mos Eisley]]
+* [[Yavin]]
+
+| group8 = [[List of Star Wars creatures|Creatures]] 
+| list8  = {{Navbox|subgroup
+  | groupwidth = 10em
+  | group1 = Sapient species
+  | list1  =
+* [[List of Star Wars species (A–E)|A–E]]
+** [[Ewok]]
+* [[List of Star Wars species (F–J)|F–J]]
+** [[Hutt (Star Wars)|Hutt]]
+* [[List of Star Wars species (K–O)|K–O]]
+* [[List of Star Wars species (P–T)|P–T]]
+** [[Tusken Raiders]]
+* [[List of Star Wars species (U–Z)|U–Z]]
+** [[Wookiee]]
+  | group2 = Other creatures
+  | list2  =
+* [[Bantha]]
+* [[Droid (Star Wars)|Droid]]
+* [[Sarlacc]]
+}}
+
+| group9 = [[Technology in Star Wars|Technology]]
+| list9  = {{Navbox|subgroup
+  | groupwidth = 10em
+  | group1 = [[List of Star Wars weapons|Weapons]]
+  | list1  =
+* [[Blaster (Star Wars)|Blaster]]
+* [[Lightsaber]]
+
+  | group2 = [[List of Star Wars air, aquatic, and ground vehicles|Terrestrial vehicles]] 
+  | list2  =
+* [[Landspeeder]]
+* [[Sandcrawler]]
+* [[Speeder bike]]
+* [[Walker (Star Wars)|Walker]]
+
+  | group3 = [[List of Star Wars starfighters|Starfighters]]
+  | list3  =
+* [[A-wing]]
+* [[X-wing fighter|X-wing]]
+* [[Y-wing]]
+* [[TIE fighter]]
+
+  | group4 = [[List of Star Wars spacecraft|Spacecraft]]
+  | list4  =
+* [[Death Star]]
+* ''[[Millennium Falcon]]''
+* [[Star Destroyer]]
+* ''[[Tantive IV]]''
+}}
+
+| group10 = Games
+| list10  =
+* [[Dejarik]]
+* [[Sabacc]]
+
+| below   =
+* {{Icon|Category}} [[:Category:Star Wars|Category]]
+
+}}<noinclude>
+{{documentation}}
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Documentation(view source) (template editor protected)Template:Documentation subpage(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Sandbox other(view source) (template editor protected)Template:Star Wars universe/doc(edit)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Documentation(view source) (template editor protected)Module:Documentation/config(view source) (template editor protected)Module:Documentation/styles.css(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars universe.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_universe"

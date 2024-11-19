@@ -1,0 +1,427 @@
+1998 video game
+1998 video gameStar Wars: Droid WorksDeveloper(s)Lucas LearningPublisher(s)Lucas LearningDesigner(s)Collette MichaudProgrammer(s)Jonathan BlossomArtist(s)Richard HerronWriter(s)Collette MichaudJohn WhitmanEngineSith (rendering and gameplay)INSANE (cutscenes and video)Platform(s)Windows, MacintoshReleaseNA: October 21, 1998[1]Genre(s)EducationalMode(s)Single-player
+Star Wars: DroidWorks is a 1998 edutainment computer game and the premiere title from LucasArts subsidiary Lucas Learning. It uses the same engine as LucasArts' previous title Star Wars: Jedi Knight. The creators aimed to create a game that would be both appealing and nonviolent. The game's original release date was moved up by months, which resulted in the development team cutting some planned game features.
+The game's plot involves the player saving the galaxy by manufacturing droids with specific abilities, such as the ability to see in the dark or jump, to complete missions. The educational portions of these missions teach players about concepts such as energy, force, motion, simple machines, light, and magnetism.
+Star Wars: DroidWorks received high praise from critics, sold well, and won numerous awards and accolades.
+
+
+Plot and gameplay[edit]
+In Star Wars: Droid Works the player can customize their droid to perform tasks needed.
+C-3PO, R2-D2, and the player are sent by the Rebellion to Tatooine to shut down production at an Imperial droid factory. In the tutorial, the player must complete eight training missions and four secret missions, each requiring droids with specific abilities, before proceeding to the droid factory. In the Jawa Droid Workshop, players can paint and name their creations and get a full 360-degree view of other works in progress.[2]
+Overall, the player can choose from 87 droid parts, which can be combined in 25 million different combinations.[2] Through experiential learning, players learn about the scientific principles of energy, force, motion, simple machines, light, and magnetism.[3] Players are also encouraged to utilize mathematics, logic, and critical thinking.[2] An in-game 'InDex' provides explanations on various scientific concepts through internet links.[2]
+
+Development and release[edit]
+Conception[edit]
+The game was developed by Lucas Learning, which was originally created to produce consumer products but was re-imagined as a developer of direct-to-school products in the fall of 1998.[4][5] Star Wars: DroidWorks was the first title from Lucas Learning and eventually became one of a series of Star Wars games to be released as edutainment titles.[5] This game marked George Lucas' first foray into the edutainment market.[3] Lucas' directive to the company was to design a game that would allow players to explore and create in a manner similar to playing with Erector Sets and Lego.[6] DroidWorks was only one out of a total of 175 titles created by third-party software developers for the newly launched iMac.[7] Susan Schilling, the general manager of Lucas Learning, and Clent Richardson, the senior director of worldwide developer relations at Apple Computer, agreed that the Apple Mac was the best platform for the game.[8]
+The game was initially conceived by project leader, Collette Michaud, who pitched a game where players could design their own Star Wars droid and watch them move.[6] As the game shifted toward a physics-based educational puzzle game mid-development, resources were redirected accordingly. Susan Schilling said that DroidWorks did not require the player to use bombs or guns, noting that the only weapon required is the player's mind.[9] The team made a concerted effort to make the game equally appealing to all children; recent research had shown that children liked interactive software and to "make their own story", so the team wanted the program to encourage learning about math, science, and computers.[9] It would be the player's decisions and curiosity that would ultimately lead to his or her success.[10] In a press release, Lucas Learning described DroidWorks as a "unique combination of construction set and strategy game".[11] The development team consulted with both a kid advisory group and subject matter experts to make the game appealing to young players and scientifically accurate.[6]
+
+Design[edit]
+The game uses audio tracks similar to those from the film series and includes clips from the original Star Wars trilogy.[12] It uses the same first-person shooter engine as many other contemporary LucasArts' titles.[13] The game was built using a modified version of the Sith game engine which was developed for LucasArts' Star Wars: Jedi Knight, with changes to ensure that the physics engine would be realistic.[14] While the Star Wars universe was known for its combative atmosphere, the design team tried to incorporate minimal violence. This approach is visible in the ways players progress - rather than pitting the player's droid against enemies, the landscape itself becomes an obstacle passable to only certain droid types. This effectively prevents those who have not yet acquired the parts necessary to complete a level from doing so.[6] One of the removed features would have allowed players to place droid parts in locations other than where they were intended, for instance, an arm could be attached to a droid's head.[14]
+
+Release[edit]
+While the developers planned a "luxurious" development schedule which would have culminated in the game's release in Christmas 1998, the marketing department thought the game should be released on Labor Day instead. This new deadline meant that various cuts had to be made to the design. A demo of the game premiered at the 1998 Macworld Expo.[8]
+That June, The Washington Times reported that the game was scheduled for release (for both Macintosh and PC) in September.[10] Ultimately, the game missed the Labor Day deadline and was released on 21 October.[15] The game was directly made available to schools, along with other edutainment titles from Lucas Learning.[5] The game was marketed and packaged as an entertainment title, and was advertised in gaming magazines and Family PC.[16]
+The developers' original claim that the game blurred the line between entertainment and education presented difficulties for marketers as they had to decide whether to place the game on "game" or "education" shelves. In March 1999, the game was "currently available wherever software is sold".[15] By June, however, the game was noted as being sold at two-store specialty groups.[17] Fortunately, Lucas Arts' previous successes and association with the Star Wars title enabled DroidWorks to be distributed at retail stores, such as Walmart and Costco.[14]
+
+Reception[edit]
+Sandra Vogel of The Scotsman noted that, while part of the game's success was due to its association with George Lucas, it had a "pedigree all its own", including a series of gaming awards.[3] Multimedia Schools praised its user-friendliness, tutorials, replayability, and the ease of installation, giving the title 5 stars.[2] Computer Shopper noted that while the game was an exploitation of the Star Wars brand, it used the association to ensure the "productive" game received an audience.[18] Similarly, Daily Record wrote that the title was "yet another spin-off from the incredible marketing hype" of the upcoming film, but praised the game for its imagination, magic, and 3D environments.[19] The Washington Times thought the game would appeal to all fans of the Star Wars sequel trilogy.[12] Daily Herald said the game had a broader appeal than the computer-programming video game The Robot Club.[20] Knight Ridder said the game offered an opportunity for parents and children to work together to build robots and solve missions, in a method similar to the tradition of building Soap Box Derby racers, and praised its slick graphics.[21] The Washington Post thought the game was a worthy piece of kidware.[22] Birmingham Evening Mail praised the game's blend of fun and education.[23] The Boston Globe thought it was a standout educational title.[24] Rocky Mountain News complimented the game's ease of use, sense of humor, and surreptitious educational content.[9]
+KidsWorld said the game was "slow and jerky" on a 133 Pentium, and recommended at least a 166 Pentium, or above.[25] Computer Gaming World gave the game 4/5 stars, writing as a minor criticism that, while the game features millions of possible robots, only a select few are useful in the game.[26] Boys' Life praised the educational content, but thought that some of the environments were creepy.[27] ICR and Literacy included a transcript of three children playing the game, which demonstrated how one child was learning how to interpret the game's symbols and articulate herself.[28] PC Magazine praised the game for its ability to make learning fun.[29] Complete Sourcebook on Children's Software (1999, Vol. 7) gave it a rating of 4.5/5 stars.[30] Lisa Karen Savignano of AllGame wrote that the game successfully combined puzzle solving, education and action into an enjoyable title.[31] SuperKids offered a rave review, deeming the program both "intellectually stimulating" and "viscerally captivating", noting that their playtests had brought out a rare "curiosity-driven patience and tenacity" in the young gamers.[32] PC Accelerator thought the game proved that "educational game" was an oxymoron and suggested that people would have been more interested in prequel games.[33]
+The game was included in National Association for Gifted Children magazine's Parenting for High Potential 1999 list of favorite holiday educational toys, and commented that the game sufficiently challenges young players.[34] In January, Software Industry Report noted that the game was a popular title on the Mac.[35] Playthings, in June, noted that the PC game was selling "robustly" at $30.[17]
+
+Awards and accolades[edit]
+From October 1998 to March 1999, the game received seven awards, including the BAFTA Interactive Entertainment award and two New Media Invision awards, and was "singled out by several prominent educational software newsletters, magazines and Web sites".[15] By May 1999, the game had received two more awards.[36] The game was the highest-rated science software title from 1999 to 2000.[37] While noting that they had previously never considered including educational software in their list, the game was featured in Parenting for High Potential.[38]
+
+
+
+
+
+
+Year
+
+Nominee / work
+
+Award
+
+Result
+
+
+November 1998
+
+Star Wars DroidWorks
+
+BAFTA Interactive Entertainment Award: Children's Category
+
+Won[39][40]
+
+
+December 1998
+
+Star Wars DroidWorks
+
+SuperKids Software Award for Best of 1998: Best in Science
+
+Won[39]
+
+
+December 1998
+
+Star Wars DroidWorks
+
+BrainPlay.com Award for Best Software of 1998: Best Game
+
+Won[39]
+
+
+December 1998
+
+Star Wars DroidWorks
+
+Games Industry News award for Educational Game of the Year 1998
+
+Won[39]
+
+
+Winter 1998–99
+
+Star Wars DroidWorks
+
+Choosing Children's Software Magazine: Best Picks for the Holidays
+
+Won[39]
+
+
+December 1998
+
+Star Wars DroidWorks
+
+New Media INVISION Award: Award of Excellence
+
+Won[39][41][40]
+
+
+December 1998
+
+Star Wars DroidWorks
+
+New Media INVISION Award – Gold: Children/Young Adult
+
+Won[39][42]
+
+
+March 1999
+
+Star Wars DroidWorks
+
+CODIE Award for Children's Educational Game of 1998
+
+Won[39]
+
+
+1999
+
+Star Wars DroidWorks
+
+Codie award for Best New Home Education For Pre-Teens
+
+Won[15]
+
+
+1999
+
+Star Wars DroidWorks
+
+The Computer Museum of Boston's pick for Best Software for Kids Gallery for the 1998–99 holiday season
+
+Won[43]
+
+
+August 1999
+
+Star Wars DroidWorks
+
+Technology & Learning Magazine: 1999–2000 Software Awards of Excellence
+
+Won[39]
+
+
+August 1999
+
+Star Wars DroidWorks
+
+Association for Supervision and Curriculum Development – Only the Best: The Annual Guide to the Highest-Rated Educational Software and Multimedia
+
+Won[39]
+
+
+September 1999
+
+Star Wars DroidWorks
+
+The National Association for Gifted Children - Parenting for High Potential: 1999 Holiday Educational Toy List
+
+Won[39]
+
+
+October 2001
+
+Star Wars DroidWorks
+
+Learning Magazine 2002 Teachers' Choice Award
+
+Won[39]
+
+References[edit]
+
+
+^ "Lucas Learning Press Release". Lucas Learning. Archived from the original on 2002-02-13.{{cite web}}:  CS1 maint: bot: original URL status unknown (link)
+
+^ a b c d e "Star Wars DroidWorks. (General Interest Software/Web Sites)". 2001-11-01. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ a b c "Droid and tested in battle". 1999-04-13. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Business Sees Profits in Education: Challenging Public Schools". The Futurist. 1999-05-01. Archived from the original on 2017-06-08.
+
+^ a b c "New CD-ROM, Videodisc, and Software Titles for K-12. (Title Watch)". 2001-10-01. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ a b c d "Postmortem: LucasLearning's Star Wars DroidWorks". Retrieved 2017-02-17.
+
+^ "Flood of Application Software Announced for Macintosh – Free Online Library". www.thefreelibrary.com. Archived from the original on 2017-06-16. Retrieved 2017-02-16.
+
+^ a b "MACWORLD NY/Lucas Learning Commits to Macintosh. – Free Online Library". www.thefreelibrary.com. Archived from the original on 2017-06-16. Retrieved 2017-02-16.
+
+^ a b c "LEARNING WITHOUT TEARS WELL-CRAFTED SOFTWARE TEACHES KIDS WHILE THEY'RE BUSY HAVING FUN.(Business)(Review)". 1999-02-22. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ a b "Computer Use Expands to Take in More Games". 1998-06-23. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "This Holiday Season Lucas Learning Turns Your Kid's Mind Into Their Best Weapon. – Free Online Library".
+
+^ a b "Droids Help Players Meet Many Challenges". 1999-01-19. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ Egenfeldt-Nielsen, Simon (2013-03-13). Beyond Edutainment: Exploring the Educational Potential of Computer Games. Lulu Press, Inc. ISBN 9781447693598.[permanent dead link‍]
+
+^ a b c "Postmortem: LucasLearning's Star Wars DroidWorks". Retrieved 2017-02-17.
+
+^ a b c d "Lucas Learning Ltd. Wins Prestigious Codie Award; SIIA Recognizes Star Wars DroidWorks for Software Excellence. – Free Online Library". Archived from the original on 2017-06-16. Retrieved 2017-02-16.
+
+^ Ito, Mizuko (2012-02-10). Engineering Play: A Cultural History of Children's Software. MIT Press. ISBN 9780262291552.
+
+^ a b "Los Angeles.(strong sales of toys tied to movie 'Star Wars: Episode I – The Phantom Menace')". 1999-06-01. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Star Wars DroidWorks.(Lucas Learning division children's software)(Product Information)". 1998-12-01. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Games; Join in the Robot Wars". 1999-04-16. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Software". 1998-11-23. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "The Arizona Republic Computer Games Column". 1998-12-22. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Screen Shots". 1999-01-08. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Meet the Red Devils". 1999-05-15. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "KIDS' SOFTWARE FROM GEMS TO JUNK BEST OF NEW PROGRAMS CHALLENGE AND INSTRUCT CHILDREN'S SOFTWARE BEST OF NEW PROGRAMS TEACH YOUNG". 1999-12-12. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Star Wars DroidWorks. – Free Online Library". www.thefreelibrary.com. Retrieved 2017-02-16.
+
+^ Computer Gaming World. Golden Empire Publications.
+
+^ Inc, Boy Scouts of America (1998-11-01). Boys' Life. Boy Scouts of America, Inc. {{cite book}}: |last= has generic name (help)
+
+^ Gamble, Nikki; Easingwood, Nick (2001-03-01). ICT and Literacy: Information and Communications Technology, Media, Reading, and Writing. A&C Black. ISBN 9780826425539.
+
+^ Inc, Ziff Davis (1998-12-15). PC Magazine. Ziff Davis, Inc. {{cite book}}: |last= has generic name (help)
+
+^ Complete Sourcebook on Children's Software. Active Learning Associates, Incorporated. 1999-01-01. ISBN 9781891983030.
+
+^ "Star Wars: DroidWorks – Review – allgame". 2014-11-16. Archived from the original on 2014-11-16. Retrieved 2017-02-17.{{cite web}}:  CS1 maint: bot: original URL status unknown (link)
+
+^ "SuperKids Software Review of Star Wars DroidWorks". www.superkids.com. Retrieved 2017-02-17.
+
+^ PC Accelerator 09 May 1999. May 1999.
+
+^ "Games, Toys to Boost Imagination, Skills". 1999-11-24. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "OVER 1,300 NEW MACINTOSH TITLES INTRODUCED SINCE DEBUT OF POPULAR iMAC". 1999-01-11. Archived from the original on 2017-06-08. {{cite journal}}: Cite journal requires |journal= (help)
+
+^ "Lucas Learning Ltd. Releases Star Wars: Episode I – The Gungan Frontier; Star Wars Creatures and Plants Offer Different Breed of Adventure. – Free Online Library". www.thefreelibrary.com. Archived from the original on 2017-06-16. Retrieved 2017-02-16.
+
+^ Group, Gale (2001-01-01). ERA. Gale Research. ISBN 9780787634513. {{cite book}}: |last= has generic name (help)
+
+^ Parenting for High Potential. National Association for Gifted Children. 1996-01-01.
+
+^ a b c d e f g h i j k l "Lucas Learning – Awards – Star Wars Software Products". 12 December 2001. Archived from the original on 12 December 2001.{{cite web}}:  CS1 maint: bot: original URL status unknown (link)
+
+^ a b "Lucas Learning Ltd. Grabs Two Awards of Excellence for Flagship Product; Star Wars DroidWorks Takes Honors at BAFTA, NewMedia Invision Awards Ceremonies. – Free Online Library".
+
+^ "NewMedia INVISION 98 Award Winners Announced. – Free Online Library".
+
+^ "Newmedia". HyperMedia Communications, Incorporated. 1 January 1998 – via Google Books.
+
+^ "The Computer Museum of Boston Picks Two Broderbund Titles as Year's Top Software. – Free Online Library".
+
+
+External links[edit]
+Droidworks homepage
+Postmortem of the game
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Droid_Works&oldid=1192361849"

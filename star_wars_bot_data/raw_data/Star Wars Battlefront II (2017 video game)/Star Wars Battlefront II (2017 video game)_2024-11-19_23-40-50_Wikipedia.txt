@@ -1,0 +1,732 @@
+2017 video game
+Not to be confused with Star Wars: Battlefront II (2005 video game).
+This article has multiple issues. Please help improve it or discuss these issues on the talk page. (Learn how and when to remove these messages)
+
+This article may require cleanup to meet Wikipedia's quality standards. The specific problem is: too lengthy article with unnecessary information, requires cleanup. Please help improve this article if you can. (October 2024) (Learn how and when to remove this message)This article needs additional citations for verification. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: "Star Wars Battlefront II" 2017 video game – news · newspapers · books · scholar · JSTOR (October 2024) (Learn how and when to remove this message)
+
+ (Learn how and when to remove this message)
+
+
+2017 video gameStar Wars Battlefront IIDeveloper(s)DICE[a]Publisher(s)Electronic ArtsDirector(s)Bernd DiemerProducer(s)Paul KeslinCraig McLeodJames SaltDesigner(s)Niklas FegraeusLinus JosephsonProgrammer(s)Jonas KjellströmArtist(s)Andrew HamiltonWriter(s)Walt Williams[1]Mitch Dyer[1]Composer(s)Gordy HaabSeriesStar Wars: BattlefrontEngineFrostbite 3Platform(s)PlayStation 4WindowsXbox OneReleaseNovember 17, 2017Genre(s)First-person shooter, third-person shooterMode(s)Single-player, multiplayer
+Star Wars Battlefront II is an action shooter video game based on the Star Wars franchise. It is the fourth main installment of the Star Wars: Battlefront series and a sequel to the 2015 reboot of the series. It was developed by DICE, in collaboration with Criterion Games and Motive Studios, and published by Electronic Arts. The game was released worldwide on November 17, 2017, for the PlayStation 4, Windows, and Xbox One. The game features both single-player and multiplayer modes and overall includes more content than its predecessor. The single-player campaign of the game is set between the films Return of the Jedi and The Force Awakens, and follows an original character, Iden Versio, the commander of an Imperial special ops strike force dubbed Inferno Squad, who defects to the New Republic after becoming disillusioned with the Galactic Empire's tactics. Most of the story takes place during the final year of the Galactic Civil War, before the Empire's definitive defeat at the Battle of Jakku.
+Upon release, Battlefront II received mixed reviews from critics, with praise for the multiplayer, gameplay, balancing, visuals, and variety, but criticism for its single-player modes, campaign, microtransactions, and progression system. The game was also subject to widespread criticism regarding the status of its loot boxes, which could give players substantial gameplay advantages if purchased with real money. A response from EA's community team on Reddit on the topic became the single most down-voted comment in the site's history, amassing over 600,000 downvotes. In response, EA removed microtransactions from the game.[2]
+Since its release, the game received numerous content additions through free updates in an attempt to repair its reputation after launch, which brought in a large number of new players. These updates ended on April 29, 2020, after Electronic Arts concluded that the game had reached its desired number of players and had substantially improved since the initial release. A Celebration Edition of the game, which includes all in-game cosmetic options, was released on December 5, 2019.
+
+
+Gameplay[edit]
+This section needs additional citations for verification. Please help improve this article by adding citations to reliable sources in this section. Unsourced material may be challenged and removed. (June 2020) (Learn how and when to remove this message)
+Star Wars Battlefront II features content from the Clone Wars, which was absent in the game's predecessor.
+Star Wars Battlefront II is a third- and first-person shooter with both single-player and multiplayer game modes. Different gameplay options are available; players can partake in ground battles as soldiers or space battles as starfighters. It includes three distinct eras from the Star Wars saga: the Clone Wars, with battles between the Galactic Republic and the Confederacy of Independent Systems; the Galactic Civil War, with battles between the Rebel Alliance and the Galactic Empire; and the war between the Resistance and the First Order. Each faction has its type of soldiers (e.g. clone troopers for the Republic, battle droids for the CIS, and stormtroopers for the Empire and the First Order) and starfighters. While the soldiers have identical controls and differ only in appearance, the starfighters feature unique abilities that offer a more varied gameplay style.[3]
+Battles take place across a variety of maps, which can vary based on the era. At launch, the game featured a total of 15 locations from the Star Wars universe, including Kamino, Kashyyyk, Naboo, Mos Eisley, Yavin IV, Hoth, Cloud City, Endor, the Death Star II, Jakku, Takodana, and Starkiller Base, as well as some space-exclusive locations, namely Ryloth, Fondor, and the Unknown Regions. Since then, eight more maps have been added: Crait, Jabba's Palace, Kessel, Geonosis, Felucia, Ajan Kloss, Scarif, and another space-only location, D'Qar. Some of the ground locations are also limited to certain game modes.
+
+Classes[edit]
+Battlefront II features class-based gameplay. All factions have the same four soldiers classes—Assault, Heavy, Officer, and Specialist—and three starfighter classes—Fighter, Interceptor, and Bomber (although the Resistance and the First Order do not feature the Bomber class). The ground battles feature additional Reinforcement classes, which are unlocked by trading in 'battle points', earned from defeating enemies and completing map-specific objectives. All factions have three soldier Reinforcements—the Enforcer, Aerial, and Infiltrator—and two vehicle Reinforcements—the Speeder and Armor. The Republic, CIS, Rebels, Empire, and First Order have an additional Reinforcement class—the Artillery—which is featured only in specific maps for the Galactic Assault mode (e.g. the MTT for the Separatists, which is available only on Naboo and Kashyyyk).
+All classes can be leveled up except Artillery. After reaching a new level, the player is awarded a Skill Point that can be used to unlock or upgrade a Star Card. Star Cards are the main form of progression in Battlefront II, and can be equipped on a certain class to increase one of their stats, such as health regeneration or damage output, or to replace one of their abilities with a new one. Up to three Star Cards can be equipped at the same time for each class. Players can also customize their soldier classes by purchasing new appearances or unlocking new weapons through milestones. Although the game features limited weapon customization, each weapon is unique and offers a different playstyle. Furthermore, players can unlock weapon attachments, which can alter a weapon's stats like range and fire rate. The Reinforcement classes can also be leveled up and customized, but their weapons and abilities cannot be changed.
+
+Heroes[edit]
+Aside from the basic soldier and Reinforcement classes, players can take on the role of several heroes or villains based on iconic Star Wars characters. Unlike Battlefront, heroes are an actual class (rather than a bonus) and can be leveled up and receive new appearances. In multiplayer, heroes are only available in the Galactic Assault and Supremacy modes, and, similarly to Reinforcements, are unlocked by trading in 4000 'battle points'. In the former mode, players can select any hero from the roster offered by the game; in the latter, only era-specific heroes are available. Both sides are allocated a maximum of two heroes in Supremacy, and three in Galactic Assault. There are also several hero-centered game modes, like Heroes Vs Villains and Hero Showdown where only heroes can be used without the aforementioned limitations.[4]
+
+Synopsis[edit]
+Setting and characters[edit]
+Star Wars Battlefront II's single-player campaign has players explore various locations across the Star Wars galaxy, including familiar planets featured in the films, such as Endor, Naboo, Takodana, Bespin, and Jakku, as well as Fondor, Pillio, and Vardos, all three of which are new to the franchise. The events of the campaign begin around the time of Return of the Jedi's climax, and depict the final year of the Galactic Civil War, which ended with the Battle of Jakku that marked the Galactic Empire's defeat. The final level takes place 29 years after the conclusion of the Galactic Civil War, around the time of The Force Awakens. The Resurrection DLC expands upon the game's ending, featuring three additional levels that take place during The Force Awakens.
+The campaign's protagonist and main playable character is Iden Versio (voiced by Janina Gavankar), the commander of Inferno Squad, a group of elite Imperial soldiers. Inferno Squad also includes Del Meeko (T. J. Ramini) and Gideon Hask (Paul Blackthorne), and is supervised by Iden's strict father, Admiral Garrick Versio (Anthony Skordi). In certain levels of the game, players take control of iconic Star Wars characters from the films instead of Iden, such as Luke Skywalker (Matthew Mercer), Leia Organa (Misty Lee), Han Solo (John Armstrong), Lando Calrissian (Billy Dee Williams), and Kylo Ren (Matthew Wood). Supporting characters include Rebel soldier and Inferno Squad member Shriv Suurgav (Dan Donohue), Imperial Protectorate Gleb, former smuggler and pirate-turned-tavern keeper Maz Kanata (Grey Griffin), Imperial defector Ralsius Paldora (Oliver Vaquer), and Iden and Del's daughter Zay (Brittany Volcy).
+
+Plot[edit]
+Iden Versio is captured by the Rebel Alliance and interrogated for the codes to unlock an Imperial transmission aboard the Invincible Faith, a Mon Calamari Star Cruiser. She activates her droid, Dio, which sneaks to her cell and frees her; Iden had allowed herself to be captured to erase the Imperial transmission, which would reveal the Emperor's plan to ambush the Rebels at Endor. She successfully erases it, then escapes the ship by launching herself into space, whereupon she is intercepted by the Corvus, Inferno Squad's flagship. Aboard the Corvus, Iden confirms the mission's success to fellow squad members Del Meeko and Gideon Hask.
+Later on Endor, Inferno Squad secures the perimeter around the shield generator protecting the Death Star II. Soon, the shield generator is destroyed by a Rebel squad, and the Inferno Squad watches with shock and horror as the Death Star II explodes moments later. Vice Admiral Sloane orders a full retreat, and Inferno Squad escapes the moon aboard TIE fighters before it is overrun by Rebel forces. After destroying a squadron of Rebel starfighters around the Death Star II's ruins, Inferno Squad arrives on Admiral Garrick Versio's Star Destroyer, the Eviscerator, where he informs Iden of the Emperor's death. A messenger droid then displays a hologram of the late Emperor issuing his last command: to initiate Operation: Cinder. Admiral Versio sends Iden and Hask to an Imperial shipyard over Fondor to protect Moff Raythe's Star Destroyer, the Dauntless, which hosts experimental satellites vital to the success of Operation: Cinder. The Dauntless comes under attack from a Rebel Star Cruiser, but Iden and Hask manage to board it and destroy its ion cannons, before freeing the Star Destroyer, allowing it to open fire on the Cruiser and destroy it.
+Meanwhile, Del arrives on Pillio to destroy one of the Emperor's hidden bases. He encounters Luke Skywalker, who helps him fend off the local wildlife and gain access to the base, discovering it contains the Emperor's spoils of conquest, one of which Luke claims for himself. The pair part amicably, as Del begins to question the Empire's goals and motives. Later, Inferno Squad is sent to Iden's homeworld, the Imperial-controlled planet Vardos, to retrieve Protectorate Gleb, just as Operation: Cinder is about to begin. After witnessing the satellites for Operation: Cinder slowly destroying Vardos with storms, Iden and Del, disillusioned by the Empire's actions, abort their mission to try to evacuate civilians, causing Hask to betray them. The pair return to the Corvus and make their escape, now traitors to the Empire. Seeking out the Rebel Alliance, they meet General Lando Calrissian, who gives them the choice of helping stop Operation: Cinder, or escaping to start new lives. Choosing to help, they aid Leia Organa in protecting Naboo, destroying the satellites for Operation: Cinder, and reactivating the planet's defenses. After Naboo is liberated, Inferno Squad joins the New Republic.
+Months later, Inferno Squad – Iden, Del, and Shriv Suurgav – is sent to Takodana to find General Han Solo, who has gone missing during his mission to extract critical data from an Imperial defector that can help liberate Kashyyyk. After Solo and the defector make their way past a squad of stormtroopers and back to the Millennium Falcon, Inferno Squad arrives to help them flee the planet. The recovered data reveals that Admiral Versio is commanding Imperial operations on both Bespin and Sullust. On Bespin, Iden and Del attempt to capture the Admiral, but are led into a trap by Hask. The pair escape, destroying a Star Destroyer fueling station in the process. On Sullust, Lando and Shriv investigate a hidden Imperial weapons cache and find a weapons factory instead, which they destroy.
+With both operations crippled, the Imperial fleet makes a last stand at Jakku. During the battle, Iden shoots down Hask and boards the Eviscerator, intending to rescue her father. Admiral Versio decides to go down with his ship, feeling obligated to die with the Empire he fought to protect, and urges Iden to escape and live a new life, commending her for seeing the Empire's weaknesses. Iden takes an escape pod and reunites with Del and Shriv. Iden and Del embrace and kiss, as the battle marks the end of the Galactic Empire.
+Three decades later, Del is captured on Pillio by Protectorate Gleb, who hands him over to Kylo Ren and the First Order. Ren uses the Force to interrogate Del about the location of the map leading to Luke Skywalker, before leaving him to Hask, who expresses disgust at Del choosing to father a daughter with Iden instead of becoming a soldier and killing him. Hask then tells Gleb that the New Republic cannot find out about "Project Resurrection" and orders her to leave the Corvus on Pillio as bait to lure Iden out of hiding.
+
+Resurrection DLC[edit]
+Shriv Suurgav, now an agent for the Resistance, discovers the abandoned Corvus and informs Iden and her daughter Zay, revealing that Del had been helping the Resistance investigate rumors of mass disappearances that may be connected to Project Resurrection. They head to Athulla, where Del was last seen, and are ambushed by a Jinata Security fleet, which they destroy. The survivors admit that they had been kidnapping children on behalf of the First Order and that Project Resurrection had been moved to Vardos.
+On Vardos, Iden and Shriv investigate, leaving Zay on the Corvus, and are captured by Hask, who reveals that he killed Gleb and Del and that the First Order has used Starkiller Base to destroy the Hosnian system, effectively wiping out the New Republic. He then orders his Star Destroyer, the Retribution, to destroy the Corvus, though Zay survives by taking an escape pod. Iden and Shriv escape after the Jinata Security, angry at the First Order for betraying them, attack Hask's men, and make their way to Zay. Deciding to help the Resistance, the trio use stolen TIE fighters to board the Retribution, whereupon they search the ship for information on Project Resurrection, eventually discovering that it involves the First Order kidnapping children and indoctrinating them to become stormtroopers. They also learn that the First Order has built up a massive fleet large enough to retake the galaxy and steal the plans of a First Order Dreadnought.
+While Shriv goes to look for a ship to escape with, Iden and Zay destroy the Retribution's hyperspace generators, causing it to pull out of hyperspace near Starkiller Base, just as the Resistance destroys it. Hask ambushes them and shoots Iden before she throws him to his death. Iden then succumbs to her injury, not before ordering Zay to escape with the Dreadnought plans and without her. Zay reunites with Shriv and the pair escape the Retribution, before linking up with the Resistance. They transmit the plans to Leia Organa, who orders them to head to the Outer Rim to gather more allies.
+
+Post-launch content[edit]
+It was confirmed during EA Play 2017 that Star Wars: Battlefront II will not feature a Season Pass. Instead, all downloadable content was released via free title updates, split into multiple "seasons".[5][6][7][8]
+Since April 29, 2020, after EA concluded that the game had reached its desired number of players and had substantially improved since its initial release, the game no longer receives support for new content updates.[9]
+
+The Last Jedi Season[edit]
+The first season, based on the 2017 film Star Wars: The Last Jedi, was released on December 5, 2017, ten days before the release of the film. It added content based on the film, including a space map over D'Qar, a new Galactic Assault map on the planet Crait, Finn and Captain Phasma as heroes for the Resistance and First Order, respectively, and Tallie Lintra's RZ-2 A-Wing as a new hero ship.[10] The Last Jedi season also included a continuation of the single-player campaign, titled Battlefront II: Resurrection, which was made available on December 13.[10][11]
+
+Solo: A Star Wars Story Season[edit]
+On May 3, 2018, EA Star Wars announced on Twitter stating that the second season of content would be based on the film Solo: A Star Wars Story.[12] The first part of the season was released on May 16 and added a new game mode called Hero Showdown, starfighters to the Arcade, and a returning map from 2015's Star Wars Battlefront, Jabba's Palace, along with skins for Leia Organa and Lando Calrissian based on their disguises in Return of the Jedi. The second part was released on June 12 and added a new map set in the mines of the planet Kessel and a new variation of the Millennium Falcon (based on its appearance in Solo) as a hero ship, along with reintroducing the game mode Extraction, initially available only on the two new maps added with this season. New skins were also released for Han Solo, Lando Calrissian, and Chewbacca, based on their appearances in Solo.[13]
+
+Clone Wars Season[edit]
+In February 2018, the game's design director, Dennis Brännvall, teased that content based on the Clone Wars era, primarily the animated series Star Wars: The Clone Wars, will be released at some point in the future.[14] At EA Play 2018 it was revealed that said content will be released in the fall of the same year, and will include a new Galactic Assault map set on Geonosis, new clone trooper skins, and Anakin Skywalker, Obi-Wan Kenobi, General Grievous and Count Dooku as new playable heroes, with the actors who voiced them in The Clone Wars recording new voice lines for them.[15][16] On October 30, Grievous was added as a new villain for the Separatists, along with an alternative skin. On November 28, the Geonosis map and Obi-Wan Kenobi were added to the game, along with new reinforcement classes, 212th Attack Battalion clone skins, and new skins for Grievous and Obi-Wan.[17]
+An update released on January 23, 2019, added Count Dooku to the game and made the Geonosis map available for other game modes. On February 27, Anakin Skywalker was added, along with new skins for him, Dooku, and clone troopers, voice lines for all heroes, and a rework of emotes.[18] On March 26, the widely anticipated Capital Supremacy mode was released, along with the Infiltrator class and a major gameplay overhaul. On April 24, a new Kashyyyk map for Capital Supremacy was added, alongside some challenges and a new skin for Leia Organa, in celebration of Star Wars Day. On May 22, a new Kamino map for Capital Supremacy was added.[19] On June 21, a new Naboo map for Capital Supremacy was added, alongside new skins for Anakin Skywalker and clone troopers, the Droideka as a new variation of the Enforcer class for the Separatists, and the TX-130 assault tank as a new variation of the Armor class for the Republic.[20]
+An update released on August 28, 2019, added new skins for battle droids, the maps from Capital Supremacy to the Heroes vs. Villains mode, and new Star Cards to replace the Health on Kill ones, with Health on Kill now becoming a passive ability for all heroes. On September 25, a new Felucia map for Capital Supremacy was added, along with Clone Commandos as a new variation of the Enforcer class for the Republic, a new skin for Luke Skywalker, and two game modes: an offline mode called Instant Action, and a PvE game mode called Co-Op, both of which included all Capital Supremacy maps released thus far.[21] Furthermore, the Daily Crates and the Extraction mode were removed (the latter being merged with Strike). On October 23, the Ewok Hunt and Co-Op modes received major overhauls, and a Felucia map for Heroes vs. Villains was added, alongside new skins for the Jet Trooper, Luke Skywalker, and Han Solo.[22]
+
+The Rise of Skywalker Season & Celebration Edition[edit]
+On December 5, 2019, a Celebration Edition of the game was released, including all cosmetic options released thus far; it can be bought both separately or as an upgrade to the original version. Along with the Celebration Edition came an update, originally meant for late November, which added new skins for the Infiltrator and Enforcer classes and a gameplay overhaul. On December 17, an update was released that added content based on the film Star Wars: The Rise of Skywalker, including a new Ajan Kloss map, Co-Op to the sequel trilogy era, new skins for Rey, Finn and Kylo Ren, and new Reinforcement classes for the sequel trilogy era (the Ovissian Gunner as the Enforcer and the Caphex Spy as the Infiltrator for the Resistance, and the Sith Trooper as the Infiltrator and the Jet Trooper as the Aerial for the First Order). On February 3, 2020, an update originally meant for late January added BB-8 and BB-9E as new heroes for the Resistance and First Order, respectively, Capital Supremacy and Instant Action to the sequel trilogy era, and several gameplay changes.[23]
+
+Original Trilogy updates[edit]
+On February 26, 2020, a major update added content based on the original Star Wars trilogy, including the Co-Op mode, four new weapons (three of them returning from 2015's Star Wars: Battlefront), and the Infiltrator class, along with new skins for this era's pre-existing Reinforcement classes. It also added a new Geonosis map to Heroes vs. Villains, and the maps from the prequel era Capital Supremacy to Co-Op, along with several changes to the gameplay.[24] The next update, initially meant for late March, was delayed twice: once for "mid-April",[25] and the second time for late April. The update was released on April 29, and added content based on the film Rogue One, including a Scarif map and new skins for both Rebel soldiers and Imperial stormtroopers. It also added a new offline game mode called Instant Action Missions (which was merged with the original Instant Action), Capital Supremacy to the original trilogy era, and new skins for Rey, Kylo Ren, Emperor Palpatine, and Darth Maul, and made Palpatine and Chewbacca available as heroes for the sequel trilogy era, and Yoda and Darth Maul for the original trilogy era.[9]
+
+Development and marketing[edit]
+On May 10, 2016, the development of Star Wars Battlefront II was announced, led by DICE, with Motive Studios being responsible for the single player campaign and Criterion Games responsible for the starfighters gameplay and mechanics.[26] The sequel to 2015's rebooted Star Wars Battlefront features content from the sequel trilogy of films.[27] Creative director Bernd Diemer has stated that the company has replaced the Season Pass system of paid expansion of content, because that system was determined to have "fragmented" the player community of the 2015 predecessor game. The new expansion system is designed to allow all players "to play longer".[8] Executive producer Matthew Webster announced on April 15, 2017, at Star Wars Celebration that the worldwide release of the game would be November 17, 2017.[28] The Battlefront II beta test period started on October 4, 2017, for players who pre-ordered the game. It was expanded to an open beta on October 6 and ran until October 11.[29][30] A 10-hour trial version was made available to EA Access and Origin Access subscribers on November 9, 2017.[31]
+A tie-in novel, Star Wars Battlefront II: Inferno Squad, was released on July 25, 2017. Written by Christie Golden, it serves as a direct prelude to the game and follows the exploits of the Galactic Empire's titular squad as it seeks to eliminate what was left of Saw Gerrera's rebel cell after the events of the 2016 film Rogue One.[32] On November 10, 2017, Electronic Arts announced the first in a series of free downloadable content for the game, featuring the planets D'Qar and Crait and the playable hero characters Finn and Captain Phasma. This content is a direct tie-in to December's Star Wars: The Last Jedi.[33]
+
+Reception[edit]
+ReceptionAggregate scoreAggregatorScoreMetacritic(PS4) 68/100[34](XONE) 66/100[35](PC) 65/100[36]Review scoresPublicationScoreDestructoid5/10[37]Edge4/10[38]Electronic Gaming Monthly7/10[39]Game Informer6.5/10[40]GameRevolution[41]GameSpot6/10[43]GamesRadar+[42]Giant Bomb[44]IGN6.5/10[45]
+8.8/10[46]PC Gamer (US)63/100[47]
+Critical response[edit]
+Star Wars Battlefront II received "mixed or average" reviews, according to review aggregator Metacritic.[36][34][35] Metacritic user reviews for the PlayStation 4 version reached a low rating of 0.8/10, labeled as "overwhelming dislike", due to the controversies (see below) and review bombing.[48]
+In his 4 out of 5-star review for GamesRadar+, Andy Hartup praised the multiplayer but criticized the single-player modes, saying the game has a "very strong multiplayer offering tarnished by overly complicated character progression, and a lavish, beautiful story campaign lacking in substance or subtlety."[42] Game Revolution felt the campaign started strong but weakened as it progressed, praising the multiplayer gameplay while criticizing the microtransactions, loot box progression system, and locking of heroes.[41]
+For EGM's review, Nick Plessas praised the multiplayer combat, balancing, and variety, but criticized the game's sustained focus on loot crates.[39] Andrew Reiner of Game Informer gave the game 6.5/10, writing "Answering the call for more content, Star Wars Battlefront II offers a full campaign and more than enough multiplayer material, but the entire experience is brought down by microtransactions."[40] IGN's Tom Marks also gave the game 6.5/10, saying "Star Wars Battlefront 2 has great feeling blasters, but its progression system makes firing them an unsatisfying grind."[45]
+The game was nominated for "Best Shooter", "Best Graphics" and "Best Multiplayer" in IGN's Best of 2017 Awards,[49][50][51] and was a runner-up for "Most Disappointing Game" in Giant Bomb's 2017 Game of the Year Awards.[52] In Game Informer's Reader's Choice Best of 2017 Awards, fewer readers voted for the game for "Best Co-Op Multiplayer".[53] The website also awarded the game for "Best Graphics", "Best Audio" and "Biggest Disappointment" in their 2017 Shooter of the Year Awards.[54]
+In 2019, two years after the game's release, IGN published a new review of the game, after 2 years worth of updates. In the new review, David Jagneaux gave the game 8.8/10 (compared to the original review's 6.5/10), saying "After over two years of updates and changes, EA and DICE have redeemed this gorgeous shooter and turned it into one of the best multiplayer adaptations of the Star Wars universe to date." Jagneaux noted that the significant improvements were to the multiplayer portion of the game and that the single-player story remained "overly safe, short, and disappointing".[46]
+
+Sales[edit]
+In the U.S., Star Wars Battlefront II was the second best-selling title in November, behind Call of Duty: WWII.[55] Within its first week on sale in Japan, the PlayStation 4 version sold 38,769 copies, placing it at number four on the all-format sales chart.[56] By December 2017, the game had sold 9 million copies worldwide. In January 2018, EA announced that the game missed their sales target as they had hoped to sell 10 million copies in that time, and blamed the loot crate controversy.[57]
+
+Accolades[edit]
+
+
+Year
+Award
+Category
+Result
+Ref.
+
+
+2017
+
+Game Critics Awards
+
+Best Action Game
+
+Nominated
+
+[58][59]
+
+
+Best Online Multiplayer
+
+Won
+
+
+Gamescom 2017
+
+Best Action Game
+
+Nominated
+
+[60]
+
+
+Best Multiplayer Game
+
+Nominated
+
+
+Ping Awards
+
+Best International Game
+
+Nominated
+
+[61]
+
+
+Golden Joystick Awards
+
+Most Wanted Game
+
+Nominated
+
+[62]
+
+
+Titanium Awards
+
+Best Interpretation
+
+Nominated
+
+[63]
+
+
+Best Action Game
+
+Nominated
+
+
+2018
+
+21st Annual D.I.C.E. Awards
+
+Outstanding Achievement in Character (Iden Versio)
+
+Nominated
+
+[64][65]
+
+
+Outstanding Achievement in Sound Design
+
+Nominated
+
+
+2018 Italian Video Game Awards
+
+People's Choice
+
+Nominated
+
+[66]
+
+
+2018 SXSW Gaming Awards
+
+Excellence in Convergence
+
+Won
+
+[67][68]
+
+
+16th Annual Game Audio Network Guild Awards
+
+Audio of the Year
+
+Nominated
+
+[69]
+
+
+Music of the Year
+
+Nominated
+
+
+Sound Design of the Year
+
+Nominated
+
+
+Best Interactive Score
+
+Nominated
+
+
+Best Cinematic/Cutscene Audio
+
+Nominated
+
+
+Best Audio Mix
+
+Nominated
+
+
+Nickelodeon's 2018 Kids' Choice Awards
+
+Favorite Video Game
+
+Nominated
+
+[70][71]
+
+
+14th British Academy Games Awards
+
+Audio Achievement
+
+Nominated
+
+[72][73]
+
+
+2018 Webby Awards
+
+Action
+
+Nominated
+
+[74]
+
+
+ASCAP Composers' Choice Awards
+
+2017 ASCAP Video Game Score of the Year
+
+Won
+
+[75][76]
+
+
+Develop Awards
+
+Sound Design (EA DICE)
+
+Won
+
+[77]
+
+Microtransactions controversy[edit]
+During pre-release beta trials, the game's publisher EA was criticized by gamers and the gaming press for introducing a loot box monetization scheme that gave players substantial gameplay advantages through items purchased in-game with real money.[78] Responding to the controversy, developers had adjusted the number of in-game items a player receives through playing the game. However, after the game went into pre-release several players and journalists who received the pre-release copy of the game reported various controversial gameplay features, such as rewards being unrelated to the player's performance in the game.[79] The poorly-weighed reward system combined with a weak inactivity detection allowed many players to use rubber bands to tightly tie their game controllers for automatically farming points during multiplayer battles, ruining the experience of other active online players.[80]
+
+"Pride and accomplishment" comment[edit]
+On November 12, 2017, a Reddit user complained that although they spent US$80 to purchase the Deluxe Edition of the game, Darth Vader remained inaccessible for play and the use of this character required 60,000 credits. Players estimated that it would take 40 hours of "grinding" to accumulate enough credits to unlock a single hero.[81][82] In response to the community's backlash, EA's Community Team defended the controversial changes by saying their intent to make users earn credits to unlock heroes was to give users "a sense of pride and accomplishment" after unlocking a hero.[81][83] This response frustrated many Reddit users, resulting in hundreds of negative replies and a comment score of negative 667,821, making it the most downvoted comment in the site's history.[84][85][86] In 2019, the comment was inducted into the Guinness World Records.[86] In response to the community's outrage, EA lowered the cost of credits to unlock heroes by 75%.[87][88] However, the credits awarded for completing the campaign were also reduced.[89]
+On the day before release, EA disabled microtransactions entirely, citing players' concerns that they gave buyers unfair advantages. They stated their intent to reintroduce them at a later date after unspecified changes had been made.[90] The uproar from social media and poor press reception on its microtransactions had a negative impact on EA's share price which dropped by 2.5% on the launch day of the game. Analysts in Wall Street also lowered their expectations of the game's financial prospects.[91] A Wall Street analyst writing for CNBC noted how video games are still the cheapest entertainment medium per hour of use, and even with the added microtransactions, playing Battlefront II was still notably cheaper than paying to see the theatrical release of a film.[92] By the end of November 2017, EA had lost $3 billion in stock value since the launch of the game.[93] On March 16, 2018, developer DICE announced an overhaul for the progression and economic system. Loot crates will only contain credits, one of the in-game currencies, and cosmetic items while crystals, the other in-game currency, can be bought solely to purchase cosmetic items for characters in the game. Progression for player abilities, or "Star Cards", is now linear as players must play a certain class or hero to unlock a "Skill Point" for that trooper or hero, which can then be used to purchase a new card or upgrade one the player already owns. The first part of this update was released on March 21, which included permanently unlocking all heroes and vehicles for players regardless of progression,[94] while the second part was released in April.[95]
+
+Government responses[edit]
+This section needs to be updated. Please help update this article to reflect recent events or newly available information. (May 2019)
+On November 15, two days before its release, the Belgian gambling regulator announced that it was investigating the game, alongside Overwatch, to determine whether loot boxes constituted unlicensed gambling. In response to the investigation, EA claimed that Battlefront II's loot boxes do not constitute gambling.[96] The Belgian Gaming Commission ultimately declared loot boxes to be illegal under gambling laws but found that Battlefront II was not in violation as EA had temporarily removed micro-transactions from the game.[97] After the investigation reported its conclusion, the Minister of Justice of Belgium Koen Geens expressed that if they prove loot boxes violate gambling laws he would start working on banning loot boxes in any future video games sold in the entire European Union.[98][99]
+Reacting to the conclusion of the Belgian gambling regulator's investigation, the head of the Dutch Gambling commission announced the start of their own investigation of Battlefront II and the issue in general, and asked parents "to keep an eye at the games their children play".[100] Chris Lee, a member of the Hawaii House of Representatives, called Star Wars: Battlefront II "an online casino designed to trap little kids" and announced his intention to ban such practices in the state of Hawaii.[101] Another representative compared playing Battlefront II to smoking cigarettes, saying: "We didn't allow Joe Camel to encourage your kids to smoke cigarettes, and we shouldn't allow Star Wars to encourage your kids to gamble."[102][103] Singapore's National Council on Problem Gambling are monitoring the situation following the uproar on the game, as loot boxes do not fall under the Remote Gambling Act.[104] Authorities in Australia are also investigating the situation.[105] The Parliament of the United Kingdom investigated the concerns around loot boxes and whether they constitute gambling, and were later told by EA that lootboxes are "quite ethical and fun" and that they are the equivalent of Kinder Eggs.[106][107] The UK Parliament later said that loot boxes do constitute gambling and should be regulated as such.[108]
+
+Notes[edit]
+
+
+^ Motive Studios was responsible for the single player campaign and Criterion Games was responsible for the starfighter gameplay and mechanics.
+
+
+References[edit]
+
+
+^ a b "Star Wars Battlefront 2's Writers Revealed". gamespot.com. April 18, 2017. Archived from the original on May 30, 2019. Retrieved June 10, 2017.
+
+^ "Star Wars Battlefront 2's Loot Box Controversy Explained". GameSpot. Retrieved August 27, 2024.
+
+^ EA Star Wars (April 15, 2017). Star Wars Battlefront II: Full Length Reveal Trailer. Archived from the original on December 2, 2019. Retrieved April 16, 2017 – via YouTube.
+
+^ Walker, Ian (June 9, 2020). "In Star Wars Battlefront II, I'd Rather Play A Grunt Than A Hero". Kotaku Australia. Archived from the original on November 25, 2020. Retrieved August 27, 2024.
+
+^ Walton, Mark (June 11, 2017). "Star Wars: Battlefront 2: Free DLC, better weapons, and new character classes". Ars Technica. Archived from the original on January 25, 2021. Retrieved June 11, 2017.
+
+^ Strawhun, Aiden (June 10, 2017). "Star Wars Battlefront 2's DLC Plans Hinted in Origin Store Page". GameSpot. Archived from the original on February 10, 2021. Retrieved June 10, 2017.
+
+^ IGN (June 10, 2017). "E3 2017: EA Press Conference and EA Play – IGN LIVE". Archived from the original on June 10, 2017. Retrieved June 11, 2017 – via YouTube.
+
+^ a b Rosenberg, Adam (April 15, 2017). "It looks like 'Star Wars: Battlefront II' will ditch the Season Pass". Mashable. Archived from the original on April 16, 2017. Retrieved June 17, 2017.
+
+^ a b "After 2+ years of free content, the vision for Star Wars Battlefront II is now complete". April 28, 2020. Archived from the original on April 27, 2023. Retrieved April 29, 2020.
+
+^ a b "Choose a Side: The Last Jedi Season is Coming". EA. November 9, 2017. Archived from the original on November 16, 2017. Retrieved November 16, 2017.
+
+^ Makuch, Eddie (June 10, 2017). "E3 2017:Star Wars: Battlefront 2's DLC Maps, Modes, And Characters Are Free". GameSpot. Archived from the original on December 4, 2020. Retrieved June 10, 2017.
+
+^ Electronic Arts [@EAStarWars] (May 3, 2018). "We've got a really good feeling about this. #StarWarsBattlefrontII: The Han Solo Season arrives this month. Details come out of hyperspace next week" (Tweet) – via Twitter.
+
+^ Star Wars Battlefront 2: The Han Solo Season on YouTube
+
+^ "Clone Wars Content Is Coming To Star Wars Battlefront II". Bleeding Cool. February 7, 2018. Archived from the original on December 4, 2018. Retrieved February 7, 2018.
+
+^ Goldfarb, Andrew (June 9, 2018). "E3 2018: Star Wars Battlefront 2 Clone Wars Content Revealed". IGN. Archived from the original on October 21, 2018. Retrieved October 20, 2018.
+
+^ Fiduccia, Christopher (October 18, 2018). "Star Wars: The Clone Wars Voice Actors Returning for Battlefront II Content". ScreenRant. Archived from the original on October 21, 2018. Retrieved October 20, 2018.
+
+^ THE BATTLE OF GEONOSIS UPDATE IS HERE ON NOVEMBER 28 Archived December 4, 2018, at the Wayback Machine EA.com Website. Retrieved 12/3/18
+
+^ Arts, Electronic (February 26, 2019). "Clone Army Updates Coming to Star Wars Battlefront™ II February 27". Electronic Arts Inc. Archived from the original on November 8, 2020. Retrieved March 10, 2020.
+
+^ https://www.reddit.com/r/StarWarsBattlefront/comments/bpt5se/community_transmission_kamino_comes_to_capital/ Archived May 9, 2022, at the Wayback Machine Community Transmission — Kamino Comes to Capital Supremacy reddit.com Website. Retrieved 8/26/19
+
+^ https://www.reddit.com/r/StarWarsBattlefront/comments/bxvwz0/community_transmission_where_are_those_droidekas/ Archived June 8, 2019, at the Wayback Machine Community Transmission - Where are those Droidekas? reddit.com Website. Retrieved 8/26/19
+
+^ https://www.ea.com/games/starwars/battlefront/battlefront-2/news/roadmap-august-2019-update Archived August 27, 2019, at the Wayback Machine THE LATEST STAR WARS BATTLEFRONT II ROADMAP EA.com Website. Retrieved 8/26/19
+
+^ "What's new this October in Star Wars Battlefront II". Archived from the original on July 9, 2022. Retrieved October 15, 2019.
+
+^ Brown, Fraser (December 5, 2019). "Star Wars Battlefront 2: Celebration Edition launches today". PC Gamer. Archived from the original on December 11, 2019. Retrieved April 30, 2020.
+
+^ "Star Wats Battlefront II - The Age of Rebellion Update". Archived from the original on February 28, 2020. Retrieved February 28, 2020.
+
+^ "Star Wars Battlefront 2 Battle of Scarif update pushed back to mid-April". March 23, 2020. Archived from the original on March 25, 2020. Retrieved March 25, 2020.
+
+^ O'Connor, Alice (June 12, 2016). "Star Wars-O-Rama: Battlefront 2 And Beyond". Rock, Paper, Shotgun. Archived from the original on March 31, 2019. Retrieved June 12, 2016.
+
+^ Makuch, Eddie (May 10, 2016). "Star Wars Battlefront 2 Confirmed, Features Content From "The New Movies"". GameSpot. Archived from the original on December 31, 2018. Retrieved May 10, 2016.
+
+^ Star Wars (April 15, 2017). Star Wars Celebration Orlando 2017 Live Stream – Day 3 The Star Wars Show LIVE!. Archived from the original on December 31, 2020. Retrieved April 16, 2017 – via YouTube.
+
+^ "Star Wars Battlefront 2 beta hits in October with ground and space battles". Polygon. July 10, 2017. Archived from the original on September 2, 2017. Retrieved August 21, 2017.
+
+^ "Star Wars Battlefront 2 Beta Extended For PS4, Xbox One, And PC; Here's When It Ends". Gamespot. October 9, 2017. Archived from the original on October 11, 2017. Retrieved October 10, 2017.
+
+^ Faller, Patrick (November 10, 2017). "Star Wars Battlefront 2 Origin/EA Access Trial Gives You 10 Hours of Playtime on Xbox One And PC". GameSpot. Archived from the original on November 14, 2017. Retrieved November 13, 2017.
+
+^ Faller, Patrick. "Star Wars: Battlefront 2's Campaign Is Set Up In A New Novel". GameSpot. Archived from the original on September 12, 2017. Retrieved June 3, 2017.
+
+^ Purchese, Robert (November 10, 2017). "Star Wars Battlefront 2's free The Last Jedi DLC gets a release date". Eurogamer. Archived from the original on November 12, 2017. Retrieved November 13, 2017.
+
+^ a b "Star Wars Battlefront II for PlayStation 4 Reviews". Metacritic. Archived from the original on November 9, 2020. Retrieved November 17, 2019.
+
+^ a b "Star Wars Battlefront II for Xbox One Reviews". Metacritic. Archived from the original on November 9, 2020. Retrieved November 17, 2019.
+
+^ a b "Star Wars Battlefront II for PC Reviews". Metacritic. Archived from the original on August 2, 2019. Retrieved November 17, 2019.
+
+^ "Review: Star Wars Battlefront II". destructoid.com. Archived from the original on November 9, 2020. Retrieved November 17, 2019.
+
+^ "Star Wars Battlefront II". Edge. No. 314. December 8, 2017. pp. 104–106. ISSN 1350-1593.
+
+^ a b Plessas, Nick (November 14, 2017). "Star Wars Battlefront II review". Electronic Gaming Monthly. Archived from the original on July 10, 2019. Retrieved November 14, 2017.
+
+^ a b Reiner, Andrew (November 14, 2017). "The Dark Side of Gaming – Star WarBattlefront II – Xbox One". Game Informer. Archived from the original on March 6, 2021. Retrieved November 14, 2017.
+
+^ a b Faulkner, Jason (November 15, 2017). "Star Wars Battlefront 2 Review – Born to Lose, Pay-to-Win". Game Revolution. Archived from the original on February 15, 2021. Retrieved November 15, 2017.
+
+^ a b Hartup, Andy (November 13, 2017). "Star Wars: Battlefront II Review". GamesRadar+. Archived from the original on March 24, 2021. Retrieved November 13, 2017.
+
+^ Fillari, Alessandro (November 20, 2017). "Star Wars Battlefront II Review". GameSpot. Archived from the original on January 18, 2021. Retrieved November 21, 2017.
+
+^ Ryckert, Dan (November 20, 2017). "Star Wars: Battlefront II Review". Giant Bomb. Archived from the original on November 5, 2019. Retrieved November 17, 2019.
+
+^ a b Marks, Tom (November 17, 2017). "Star Wars Battlefront 2 Review". IGN. Archived from the original on November 27, 2017. Retrieved November 18, 2017.
+
+^ a b Jagneaux, David (December 18, 2019). "Star Wars Battlefront 2 Review (2019)". IGN. Archived from the original on December 18, 2019. Retrieved December 18, 2019.
+
+^ Wilde, Tyler (November 17, 2017). "Star Wars Battlefront 2 Review". PC Gamer. Archived from the original on January 24, 2021. Retrieved November 17, 2017.
+
+^ Grill, Scott (November 17, 2017). "'Star Wars Battlefront 2' Community Wins, DICE Turns Off Microtransactions After Massive Backlash". The Inquisitr. Archived from the original on November 21, 2017. Retrieved November 21, 2017.
+
+^ "Best of 2017 Awards: Best Shooter". IGN. November 30, 2017. Archived from the original on December 25, 2017. Retrieved January 9, 2018.
+
+^ "Best of 2017 Awards: Best Graphics". IGN. November 30, 2017. Archived from the original on January 8, 2018. Retrieved January 9, 2018.
+
+^ "Best of 2017 Awards: Best Multiplayer". IGN. November 30, 2017. Archived from the original on December 22, 2017. Retrieved January 9, 2018.
+
+^ "Game of the Year 2017 Day One: Old, Disappointing, Shopkeepers, and Looks". Giant Bomb. December 25, 2017. Archived from the original on December 26, 2017. Retrieved January 9, 2018.
+
+^ Cork, Jeff (January 4, 2018). "Reader's Choice Best of 2017 Awards (Page 2)". Game Informer. Archived from the original on January 7, 2018. Retrieved January 9, 2018.
+
+^ Bertz, Matt (January 6, 2018). "The 2017 Shooter of the Year Awards". Game Informer. Archived from the original on January 7, 2018. Retrieved January 9, 2018.
+
+^ Makuch, Eddie (December 14, 2017). "Top 20 Best-Selling Games in the US For November 2017". GameSpot. Archived from the original on January 27, 2018. Retrieved January 26, 2018.
+
+^ Romano, Sal (November 22, 2017). "Media Create Sales: 11/13/17 – 11/19/17". Gematsu. Archived from the original on February 28, 2018. Retrieved March 1, 2018.
+
+^ Sarkar, Samit (January 30, 2018). "Star Wars Battlefront 2 sales miss targets, EA blames loot crate controversy (update)". Polygon. Archived from the original on May 18, 2021. Retrieved March 4, 2018.
+
+^ "Game Critics Awards: Best of E3 2017 (2017 Nominees)". Game Critics Awards. Archived from the original on October 10, 2018. Retrieved January 9, 2018.
+
+^ "Game Critics Awards: Best of E3 2017 (2017 Winners)". Game Critics Awards. Archived from the original on August 10, 2015. Retrieved January 9, 2018.
+
+^ Khan, Zubi (August 21, 2017). "Gamescom 2017 Award Nominees". CGM. Archived from the original on January 20, 2018. Retrieved January 19, 2018.
+
+^ "Nommés aux Ping Awards 2017" (in French). Ping Awards. November 8, 2017. Archived from the original on October 31, 2018. Retrieved December 11, 2018.
+
+^ Gaito, Eri (November 13, 2017). "Golden Joystick Awards 2017 Nominees". Best in Slot. Archived from the original on January 10, 2018. Retrieved January 9, 2018.
+
+^ "The list of finalists for the Fun & Serious Titanium Awards has been revealed". Fun & Serious Game Festival. 2017. Archived from the original on November 12, 2019. Retrieved November 8, 2019.
+
+^ Makuch, Eddie (January 14, 2018). "Game of the Year Nominees Announced for DICE Awards". GameSpot. Archived from the original on January 17, 2018. Retrieved January 17, 2018.
+
+^ Makuch, Eddie (February 22, 2018). "Legend of Zelda: Breath Of The Wild Wins Game Of The Year At DICE Awards". GameSpot. Archived from the original on February 23, 2018. Retrieved February 24, 2018.
+
+^ "Italian Video Game Nominees and Winners 2018". Italian Video Game Awards. March 14, 2018. Archived from the original on March 21, 2018. Retrieved June 2, 2019.
+
+^ McNeill, Andrew (January 31, 2018). "Here Are Your 2018 SXSW Gaming Awards Finalists!". SXSW. Archived from the original on February 2, 2018. Retrieved February 1, 2018.
+
+^ IGN Studios (March 17, 2018). "2018 SXSW Gaming Awards Winners Revealed". IGN. Archived from the original on March 18, 2018. Retrieved March 18, 2018.
+
+^ "2018 Awards". Game Audio Network Guild. Archived from the original on April 14, 2018. Retrieved April 14, 2018.
+
+^ "NICKELODEON ANNOUNCES 2018 KIDS' CHOICE AWARDS NOMINATIONS". Nick.com. February 26, 2018. Archived from the original on June 12, 2018. Retrieved March 3, 2018.
+
+^ Drysdale, Jennifer (March 24, 2018). "2018 Kids' Choice Awards: The Complete Winners List". Entertainment Tonight. Archived from the original on March 25, 2018. Retrieved March 25, 2018.
+
+^ deAlessandri, Marie (March 15, 2018). "Hellblade: Senua's Sacrifice at forefront of BAFTA Games Awards nominations". MCV. Archived from the original on May 18, 2022. Retrieved March 15, 2018.
+
+^ Makedonski, Brett (April 12, 2018). "BAFTA names What Remains of Edith Finch its best game of 2017". Destructoid. Archived from the original on April 13, 2018. Retrieved April 13, 2018.
+
+^ "2018 Winners". The Webby Awards. April 24, 2018. Archived from the original on October 15, 2019. Retrieved June 25, 2018.
+
+^ "Vote in the 2018 ASCAP Composers' Choice Awards!". American Society of Composers, Authors and Publishers. April 9, 2018. Archived from the original on October 6, 2018. Retrieved April 23, 2018.
+
+^ ASCAP (May 24, 2018). "Prolific Film Composer John Powell Recognized With ASCAP Henry Mancini Award; Composer And Songwriter Germaine Franco Receives ASCAP Shirley Walker Award at 2018 ASCAP Screen Music Awards" (Press release). PR Newswire. Archived from the original on May 24, 2018. Retrieved May 24, 2018.
+
+^ Barton, Seth (July 12, 2018). "The Develop Awards 2018: All the winners!". MCV. Archived from the original on February 13, 2021. Retrieved September 4, 2018.
+
+^ Purchese, Robert (November 9, 2017). "The price and state of Star Wars Battlefront 2 loot crates at launch". Eurogamer. Archived from the original on November 12, 2017. Retrieved November 12, 2017.
+
+^ "Here's how Star Wars Battlefront 2's progression will work: levels, loot crates, and Star Cards". gamesradar. Archived from the original on July 2, 2017. Retrieved November 13, 2017.
+
+^ "Star Wars: Battlefront 2 players are using elastic bands to cheat their way to credits". Eurogamer.net. November 24, 2017. Archived from the original on January 16, 2021. Retrieved November 29, 2017.
+
+^ a b Good, Owen S. (November 11, 2017). "Star Wars Battlefront 2 heroes come at a substantial cost". Polygon. Archived from the original on November 13, 2017. Retrieved November 13, 2017.
+
+^ Gach, Ethan. "Unlocking Heroes in Star Wars Battlefront II Could Take A Long Time [Update]". Kotaku. Archived from the original on November 12, 2017. Retrieved November 13, 2017.
+
+^ Matney, Lucas. "EA response to 'Battlefront II' complaint is the most downvoted comment in Reddit history". TechCrunch. Archived from the original on March 5, 2021. Retrieved November 13, 2017.
+
+^ Salinis, Sara (November 13, 2017). "EA's new Star Wars game is so unpopular a developer is apparently getting death threats". CNBC. Archived from the original on November 13, 2017. Retrieved November 13, 2017.
+
+^ "EA's defense of Star Wars: Battlefront II is now Reddit's most downvoted comment | GamesBeat". venturebeat.com. November 13, 2017. Archived from the original on November 13, 2017. Retrieved November 13, 2017.
+
+^ a b Messner, Steven (September 6, 2019). "EA's infamous defense of Battlefront 2's awful grind wins a Guinness World Record". PC Gamer. Archived from the original on January 25, 2021. Retrieved September 7, 2019.
+
+^ Arts, Electronic (November 13, 2017). "Change will be a Constant in Star Wars Battlefront II". ea.com. Archived from the original on November 13, 2017. Retrieved November 13, 2017.
+
+^ Kim, Matt (November 13, 2017). "EA Lowers the Cost of Unlocking Star Wars Battlefront 2 Heroes by 75 Percent". Archived from the original on November 14, 2017. Retrieved November 13, 2017.
+
+^ O'Connor, James (November 14, 2017). "Star Wars Battlefront 2 has reduced the credits awarded for finishing the campaign". Archived from the original on November 14, 2017. Retrieved November 14, 2017.
+
+^ Makuch, Eddie (November 16, 2017). "Star Wars: Battlefront 2 Removes Microtransactions, But They're Coming Back Later". Archived from the original on November 17, 2017. Retrieved November 16, 2017.
+
+^ "Wall Street is freaking out as EA caves again to social media outrage over its 'Star Wars' game". CNBC. November 17, 2017. Archived from the original on January 25, 2021. Retrieved November 18, 2017.
+
+^ Kim, Tae (November 20, 2017). "Gamers are overreacting to EA's 'Star Wars' controversy; publishers should raise prices: Analyst". CNBC. Archived from the original on November 20, 2017. Retrieved November 21, 2017.
+
+^ Chalk, Andy (November 28, 2017). "Electronic Arts stock sheds $3 billion in value after Battlefront 2". PCGamer. Archived from the original on January 1, 2021. Retrieved November 29, 2017.
+
+^ Pereira, Chris (March 22, 2018). "Star Wars Battlefront 2 Makes Big Changes in New Update". GameSpot. Archived from the original on March 23, 2018. Retrieved March 23, 2018.
+
+^ "Revamped Progression is Coming Soon". March 16, 2018. Archived from the original on April 2, 2018. Retrieved April 2, 2018.
+
+^ Bailey, Dustin (November 15, 2017). "The Dutch Gaming Authority is investigating whether online loot boxes constitute gambling". PCGamesN. Archived from the original on November 16, 2017. Retrieved November 17, 2017.
+
+^ "Video game loot boxes declared illegal under Belgium gambling laws". BBC. April 26, 2018. Archived from the original on February 25, 2020. Retrieved February 23, 2020.
+
+^ "Geens wil gokken in games verbieden". VTM NIEUWS. Archived from the original on November 21, 2017. Retrieved November 22, 2017.
+
+^ "Belgium says loot boxes are gambling, wants them banned in Europe". pcgamer. Archived from the original on November 21, 2017. Retrieved November 22, 2017.
+
+^ "Zorgen online games voor een gokverslaving bij kinderen?". Zorgen online games voor een gokverslaving bij kinderen? (in Dutch). Archived from the original on August 20, 2019. Retrieved November 22, 2017.
+
+^ Lee, Chris (November 21, 2017). Highlights of the predatory gaming announcement. Honolulu. Archived from the original on March 28, 2021. Retrieved November 22, 2017.
+
+^ Plunkett, Luke. "Hawaii Wants To Fight The 'Predatory Behavior' Of Loot Boxes". Kotaku. Archived from the original on November 22, 2017. Retrieved November 22, 2017.
+
+^ "State Legislators Weigh Law to Block Sale of 'Battlefront II' to Children". Rolling Stone. Archived from the original on November 22, 2017. Retrieved November 22, 2017.
+
+^ Hio, Lester (December 10, 2017). "Loot boxes in video games: Cool rewards or gambling trap?". The Straits Times. Archived from the original on December 10, 2017. Retrieved December 10, 2017.
+
+^ "Video games could fall foul of anti-gambling laws". The Economist. December 7, 2017. Archived from the original on December 22, 2017. Retrieved December 22, 2017.
+
+^ "EA games: Loot boxes aren't gambling, they're just like a Kinder Egg". BBC. June 20, 2019. Archived from the original on February 6, 2022. Retrieved February 6, 2022.
+
+^ Diaz, Ana (June 21, 2019). "EA calls its loot boxes 'surprise mechanics,' says they're used ethically". Polygon. Archived from the original on March 18, 2021. Retrieved February 6, 2022.
+
+^ Muncy, Julie (September 13, 2019). "Loot Boxes Should Be Regulated as Gambling, Parliament Says". Wired. Archived from the original on November 28, 2021. Retrieved February 6, 2022.
+
+
+External links[edit]
+
+
+
+Wikimedia Commons has media related to Star Wars: Battlefront II (2017).
+
+Official website
+Star Wars Battlefront II at IMDb 
+Star Wars Battlefront II on starwars.com
+vteDICEA subsidiary of Electronic ArtsBattlefield series
+Battlefield 1942
+The Road to Rome
+Secret Weapons of WWII
+Battlefield Vietnam
+Battlefield 2
+Battlefield 2142
+Battlefield 1943
+Battlefield 3
+Battlefield 4
+Battlefield 1
+Battlefield V
+Battlefield 2042
+Spin-off titles
+2: Modern Combat
+Heroes
+Online
+Play4Free
+Hardline
+Bad Company
+Bad Company
+Bad Company 2
+
+Mirror's Edge series
+Mirror's Edge
+Mirror's Edge (mobile)
+Mirror's Edge Catalyst
+Star Wars: Battlefront series
+Battlefront
+Battlefront II
+Pinball games
+Dreams
+Fantasies
+Illusions
+True Pinball
+Other games
+Benefactor
+S40 Racing
+Motorhead
+Michelin Rally Masters: Race of Champions
+Diva Starz: Mall Mania
+Shrek
+RalliSport Challenge
+Midtown Madness 3
+RalliSport Challenge 2
+Ultracore
+People
+Fredrik Liljegren
+Related
+Codename Eagle
+Trauma Studios
+Faith Connors
+Frostbite
+Project Reality
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Battlefront_II_(2017_video_game)&oldid=1257009375"

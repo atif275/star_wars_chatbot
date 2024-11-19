@@ -1,0 +1,601 @@
+2023 video game
+
+
+2023 video gameStar Wars Jedi: SurvivorDeveloper(s)Respawn EntertainmentPublisher(s)Electronic ArtsDirector(s)Stig AsmussenProducer(s)Paul HatfieldDesigner(s)Jason de HerasJeff MagersProgrammer(s)Jon CarrArtist(s)Chris SuttonNate StephensWriter(s)Aaron ContrerasDanny HomanPete StewartCheyenne MorrinComposer(s)Stephen BartonGordy HaabEngineUnreal Engine 4Platform(s)PlayStation 5WindowsXbox Series X/SPlayStation 4Xbox OneReleasePS5, Windows, Xbox Series X/SApril 28, 2023PS4, Xbox OneSeptember 17, 2024Genre(s)Action-adventureMode(s)Single-player
+Star Wars Jedi: Survivor is a 2023 action-adventure game developed by Respawn Entertainment and published by Electronic Arts. The game is the sequel to Star Wars Jedi: Fallen Order (2019), taking place five years after the events of the previous game and continuing the adventure of young Jedi Knight Cal Kestis, as he and his friends continue in their struggle to survive the tyranny of the Galactic Empire. 
+Star Wars Jedi: Survivor was released for PlayStation 5, Windows, and Xbox Series X/S on April 28, 2023.[1] PlayStation 4 and Xbox One versions released on September 17, 2024.[2] Critical reception was positive, though the PC version received criticism for technical issues. A third game is currently in development.
+
+
+Gameplay[edit]
+In this gameplay screenshot, Cal Kestis, the game's player character, is fighting against Imperial Forces with a double-bladed lightsaber.
+Star Wars Jedi: Survivor retains many of the gameplay mechanics from its predecessor and introduces new elements. In lightsaber combat, Cal Kestis has access to five different lightsaber types, each with unique features. He can use the single blade and double blade stances from the previous game, Fallen Order, and the special dual-wield blade attack is expanded into its own stance. The dual-wield stance was originally intended to be a playable stance in Fallen Order, but it was only included as a special attack due to time constraints.[3] A new stance has also been added that uses a Kylo Ren-style crossguard lightsaber, which requires players to pay attention to timing windows to use effectively, particularly when blocking and parrying enemy attacks.[4] The second new stance is the blaster stance which allows the player to use a lightsaber and blaster combo allowing for both close and ranged attacks.[5] These different stances are designed to be used to combat specific types of enemies, which game director Stig Asmussen says will make the player "figure out what the best weapon of choice is".[6] Cal's Force Slow ability, which was previously used frequently in short bursts to overcome obstacles and slow individual enemies, has now been reworked in Survivor to purely function as an ultimate ability that can be unleashed in battle after a long cooldown to slow the entire world around Cal,[7] including enemies and mid-air projectiles, similar to Kylo Ren's Force Stasis ability in Star Wars: The Force Awakens.[8] Player cosmetic customization options have been greatly expanded in Survivor over the limited options available in Fallen Order.[9] Survivor allows the player to customize Cal's entire outfit,[10] along with his hairstyle and facial hair.[11] A white blade is a new color option in lightsaber customization.[12]
+The level design of Jedi: Survivor features larger, more expansive maps populated with more non-player characters compared to Fallen Order.[13][14] Lead level designer Martin Badowsky said that Respawn wanted Koboh to feature a dense central area with more open outskirts areas as the player explores outwards. In addition, the Mantis landing pads have been moved to more central locations on planets to provide easier access to the various regions.[15] The planet Koboh has been described as a "home away from home" that the player will revisit throughout the game, and with each revisit, new pathways will open up. Design director Jeff Magers said that "By exploring the worlds, players will both make Cal more their own through customization" and many of the optional areas contain skills, upgrades and perks that will make Cal "more powerful and equipped to take on the challenges ahead".[15] By comparison, revisiting planets like Bogano in Fallen Order was done primarily in service of progressing the plot rather than for encouraging exploration. Exploration is made easier in Survivor with the addition of fast travel at meditation points where the player can be quickly transported to another meditation point on the planet that they have already discovered.[16] However, Respawn wanted to ensure that using fast travel was not necessary to ordinarily traverse the environment or to complete the story.[15] Fast travel was absent in Fallen Order and was a much-requested feature.[16] Scattered throughout Koboh are seven High Republic-era Jedi Chambers for the player to discover.[17] Jedi Meditation Chambers feature puzzles and challenges for the player to complete and provide rewards such as perks or skill points for the player to upgrade their abilities.[18] Jedi Chambers become available once the player has rescued the droid ZN-A4 from the Chamber of Duality.
+
+Synopsis[edit]
+Setting and characters[edit]
+Cameron MonaghanDebra WilsonDaniel RoebuckMonaghan, Wilson, and Roebuck reprise their roles as Cal Kestis, Cere Junda, and Greez Dritus respectively.
+Star Wars Jedi: Survivor takes place five years after the events of Fallen Order. The game follows Jedi Knight Cal Kestis (Cameron Monaghan) as he fights the Empire while searching for a place to hide from them. Cal's allies include: Jedi Master Cere Junda (Debra Wilson); former pilot of the Stinger Mantis Greez Dritus (Daniel Roebuck), BD-1 (Ben Burtt), a small droid; Merrin (Tina Ivlev), one of the last surviving members of the Nightsister clan of Dathomir; and Bode Akuna (Noshir Dalal), a mercenary fighting for the safety of his daughter Kata (Tajinae Turner). Other characters include Jedi Master Eno Cordova (Tony Amendola), BD-1's former owner, now helping Cere recover the Jedi Archive; and ZN-A4 (Kendal Rae), a droid from the High Republic Era formerly owned by Jedi Master Santari Khri (Tracy Ifeachor).
+
+Cody FernD.C. DouglasFern and Douglas join the cast as Dagan Gera and Rayvis respectively.
+Cal fights many enemies during his journey, such as the Pau'an Senator Daho Sejan (T. J. Ramini); Imperial Commander Lank Denvik (Gideon Emery); the Ninth Sister (Misty Lee); who is trained by the Sith Lord Darth Vader (Scott Lawrence) as part of the Imperial Inquisitorius program; former High Republic Jedi Dagan Gera (Cody Fern), who seeks to reach Tanalorr; and his right-hand man: the Gen'Dai Rayvis (D. C. Douglas), the leader of the Bedlam Raiders. Temuera Morrison voices Boba Fett, having portrayed the character several times previously.[19][20]
+
+Plot[edit]
+Five years after destroying the Jedi Holocron, Jedi Knight Cal Kestis has parted ways with Cere Junda, Greez Dritus, and Merrin to continue his battle against the Empire as a resistance fighter working under Saw Gerrera. Cal and his team infiltrate the Imperial capital world of Coruscant and steal valuable military data from Senator Daho Sejan. Cal is disheartened to learn from the data that despite all his efforts, the Empire has only become more powerful, expanding its reach farther through the galaxy. After Cal retrieves the data from Sejan, the Ninth Sister, who survived her defeat on Kashyyyk, arrives to confront and exact revenge on Cal, slaughtering Sejan and most of Cal's team. Cal fights and kills the Ninth Sister before escaping Coruscant with mercenary Bode Akuna.
+With the Stinger Mantis damaged during his escape from Coruscant, Cal decides to seek out Greez, who resides on the remote planet of Koboh, to see if he can repair the damages. After surviving a crash landing on the planet's surface, Cal finds the local population menaced by a criminal organization known as the Bedlam Raiders, led by an armored Gen'dai named Rayvis. Cal reunites with Greez, who directs him to a cave containing the parts needed to repair the Mantis.
+While exploring, Cal comes across ZN-A4 or "Zee," a droid that served the Jedi Order during the High Republic era. Zee gives Cal a High Republic tuner device and tells him she was ordered to activate a device called the Forest Array hundreds of years ago but became trapped in the caves. After freeing her, Cal travels to the Array, where he has a vision of two High Republic Jedi, Dagan Gera and Santari Khri, who discovered the mythical planet of Tanalorr hidden behind the supposedly impassable Koboh Abyss nebula. Cal activates the Array and discovers a one-armed Dagan suspended in a bacta tank. Cal frees Dagan in hopes of recruiting a fellow Jedi, but discovers that Dagan has fallen to the dark side of the Force, angry at the Jedi Order for having abandoned Tanalorr. Dagan fights Cal before escaping with the help of Rayvis and the Bedlam Raiders.
+Realizing the value of a planet inaccessible to the Empire, Cal, Bode, and Greez repair the Stinger Mantis and head for the planet Jedha, where Cere has been working with Merrin and a still-alive Eno Cordova to rebuild the Jedi Archives with the help of a resistance organization called the Hidden Path. 
+Cere and Cordova use the Archives to research Koboh and Tanalorr. Cordova explains that Dagan was the first and only pilot who managed to find a path through the Koboh Abyss. Santari developed special compasses to navigate it, and the Republic then established a settlement and Jedi Temple on Tanalorr. However, a group of raiders known as the Nihil assaulted Tanalorr, causing the Republic to withdraw from the planet and order the destruction of the compasses to keep the Nihil from using them. Dagan became obsessed with Tanalorr, believing it was his by right. After Dagan murdered several Jedi while attempting to retrieve one of the compasses, Santari severed his arm and trapped him in the bacta tank. Cordova notes that three compasses are still unaccounted for. Cal, Merrin, Bode, and Greez decide to search for them; Bode wishes to find a refuge for his young daughter Kata, while Merrin believes that the Hidden Path could use Tanalorr as their new home. During their journey, Cal and Merrin confess their feelings for each other and decide to pursue a relationship.
+Two compasses are unsalvageable, but after Cal, with Bode's help, defeats and kills Rayvis and Dagan, they discover one that Cordova is able to repair. Shortly after, the Empire launches an attack on Jedha. As chaos erupts, Bode steals the compass and murders Cordova. Cal tries to stop Bode from escaping, but Bode defeats him using Dagan's lightsaber, revealing himself to be not only an Imperial spy but a former Jedi who has since fallen to the dark side. Meanwhile, Cere prevents the Empire's forces from reaching the archive, but is killed while holding off Darth Vader to buy time for the Hidden Path to escape. Furious at Bode's betrayal, Cal uses a locator beacon to track his location to an Imperial Security Bureau (ISB) base in the Nova Garon system, commanded by Lank Denvik.
+After infiltrating the base, Cal eventually confronts Bode, who reveals that he worked in intelligence for the Jedi Order during the Clone Wars but disappeared when the Jedi Purge began. After the Inquisitorius killed his wife, Bode made a deal with Denvik to work for the ISB as a spy in exchange for keeping him and his daughter hidden from Vader. Revealing that he lured Cal to Nova Garon to create a distraction, hoping to be free of the ISB on his rendezvous to Tanalorr, Bode escapes with Kata and the compass. Cal briefly embraces the dark side in order to escape the garrison, though he stops himself from succumbing fully by sparing Denvik after Merrin talks him down.
+Cal recovers a recording left behind by Santari, explaining that the arrays on Koboh can be used to open an alternate path through the Koboh Abyss. After narrowly navigating the abyss, the group arrives at Tanalorr in one piece. There, Cal, Merrin, and Kata attempt to convince Bode to back down, but he refuses and attacks them. Bode overpowers Cal, forcing him to embrace the dark side to overpower him. Cal attempts to give Bode a second chance, but Bode refuses and nearly kills Merrin. Cal, seeing that his former friend is now beyond redemption, fatally shoots Bode.
+Afterward, the group holds a Jedi funeral to mourn Cere, Cordova, and Bode. With the planet now under their control, Cal, Merrin, and Greez decide to adopt Kata and plan to make contact with the Hidden Path to relocate them to Tanalorr.
+
+Development[edit]
+The development of a sequel to Star Wars Jedi: Fallen Order was announced in January 2022.[21] The game's title of Star Wars Jedi: Survivor was announced in May 2022 alongside the debut of a CGI teaser trailer at Star Wars Celebration.[22] The game was developed by Respawn Entertainment and was released on April 28, 2023, for PlayStation 5, Windows, and Xbox Series X/S.[23]
+Game director Stig Asmussen claimed real-time ray tracing and other next-gen capabilities enable Respawn to operate "at a quality that's much above anything that we've ever developed before." By exclusively targeting ninth-generation consoles, Survivor enjoys significantly faster load times with a development team that is no longer obligated to support the older PlayStation 4 and Xbox One consoles the first game launched on.[24] This is due to the PlayStation 5 and Xbox Series X/S consoles featuring a solid-state drive (SSD) that enables much faster asset loading times compared to a hard drive. Despite these statements, versions for PlayStation 4 and Xbox One were announced in August 2023,[25] running with lowered visual details and reduced rendering resolutions depending on the platform.[26] An update for the game taking advantage of the PlayStation 5 Pro hardware is also planned to release.[27]
+
+Marketing and release[edit]
+The first cinematic teaser for Star Wars Jedi: Survivor was released in May 2022.[28] EA showed expanded gameplay for the game at The Game Awards on December 8, while also announcing that it would be released on March 17, 2023.[29] On January 31, 2023, EA announced via X (Twitter) that the game's release would be delayed to April 28, 2023, for the Respawn development team to carry out final "bug fixes to enhance performance, stability, polish, and most importantly, the player experience".[30] A nine-minute gameplay video was released by IGN on February 7.[31] At Star Wars Celebration on April 9, 2023, a "final" gameplay trailer was released for the game which included a look at the planet of Coruscant that Cal will journey to during the game's events.[32][33]
+There are three cosmetic sets available with a pre-order of the game. The first, available with a pre-order of both the standard and deluxe editions, is a "Hermit" cosmetic set replicating Obi-Wan Kenobi's outfit from the Obi-Wan Kenobi series and Kenobi's lightsaber from Episodes I and II. The two exclusive "Scoundrel" and "Rebel Hero" cosmetic sets available with the deluxe edition replicate Han Solo's DL-44 blaster and scoundrel outfit and Luke Skywalker's yellow jacket outfit from A New Hope.[34]
+A free PC copy of Star Wars Jedi: Survivor was included with a purchase of an AMD Ryzen 7000 processor in a promotional bundle deal that ran from January 2023 until April 1, 2023.[35][36]
+
+Tie-in media[edit]
+Star Wars Jedi: Battle Scars is a tie-in novel written by Sam Maggs, released on March 7, 2023, which bridges the five year story gap between Fallen Order and Survivor.[37] The book's cover was revealed on December 1, 2022, featuring returning characters from Fallen Order including Cere Junda, Greez Dritus, Nightsister Merrin and BD-1. The Inquisitor Fifth Brother, who appeared in the TV series Star Wars Rebels and Obi-Wan Kenobi, was confirmed to appear.[38] A preview excerpt from the book was released on January 31, 2023, where Cal must infiltrate the secret headquarters of the Haxion Brood crime syndicate that featured in Fallen Order.[39]
+Following the game's initial release, Jedi Knight Cal Kestis, as he appeared in Survivor, was also introduced as a special playable character in the mobile turn-based role-playing game Star Wars: Galaxy of Heroes on iOS and Android, unlocked by completing a series of stages that recapped the events of Fallen Order with several characters from that game the player was required to collect and upgrade.[40]
+Survivor is the final Star Wars game published during Electronic Arts' exclusivity contract with Lucasfilm, which was set to expire later in the year.[41]
+
+Reception[edit]
+ReceptionAggregate scoreAggregatorScoreMetacriticPC: 78/100[42]PS5: 85/100[43]XSXS: 86/100[44]Review scoresPublicationScoreDestructoid9/10[45]Digital Trends[46]Easy Allies9/10[47]Famitsu35/40[48]Game Informer9.25/10[49]GameSpot8/10[50]GamesRadar+[51]Hardcore Gamer4/5[52]IGN9/10[53]NME[54]PC Gamer (US)80/100[55]PCGamesN8/10[56]Push Square[57]Shacknews8/10[58]The Telegraph[59]The Guardian[60]Video Games Chronicle[61]VG247[62]VideoGamer.com9/10[63]
+Star Wars Jedi: Survivor received "generally favorable" reviews from critics, according to review aggregator website Metacritic.[42][43][44]
+The Guardian called Survivor "the best Star Wars game in 20 years" that is "visually spectacular, mechanically sophisticated and riotously entertaining".[60] While disliking the "bland" story, The Verge enjoyed Survivor's mix of action-platforming, writing, and how "it manages to balance all of these different elements so that it never feels like you're stuck doing just one thing".[64] Polygon praised the visuals, but felt the game's combat broke down when fighting multiple enemies, "the battles in which you're pitted against a horde of enemies — with a melee swarm steadily hammering your block meter, and laser fire breaking your combos from afar... those fights are intolerable".[65]
+Many reviewers noted performance problems with the PC version.[66][67][68] PC Gamer's review highlighted an average of 35 frames per second with dips as low as 15-20 frames in cutscenes.[55] EA released a day one patch to improve the game's performance on PC and promised to release more patches in the following weeks.[69] EA stated that a significant reason for poor performance is players using Windows 10 with advanced processors built for Windows 11.[70]
+
+Sales[edit]
+In Japan, the PlayStation 5 version of Star Wars Jedi: Survivor sold 16,742 physical units, making it the seventh best-selling retail game during its first week of release.[71] In the United Kingdom, Star Wars Jedi: Survivor launch sales were thirty percent higher than that of Star Wars Jedi: Fallen Order.[72] In April and May 2023, Star Wars Jedi: Survivor was the most downloaded game on the US and European PlayStation Store.[73]
+
+
+Awards[edit]
+
+Awards and nominations for Star Wars Jedi: Survivor
+
+
+Year
+Award
+Category
+Result
+Ref.
+
+
+2023
+
+Golden Joystick Awards
+
+Ultimate Game of the Year
+
+Nominated
+
+[74]
+
+
+Best Lead Performer (Cameron Monaghan as Cal Kestis)
+
+Nominated
+
+
+Best Storytelling
+
+Nominated
+
+
+PlayStation Game of the Year
+
+Nominated
+
+
+The Game Awards 2023
+
+Best Performance (Cameron Monaghan as Cal Kestis)
+
+Nominated
+
+[75]
+
+
+Best Action/Adventure Game
+
+Nominated
+
+
+The Steam Awards
+
+Outstanding Story-Rich Game
+
+Nominated
+
+[76][77]
+
+
+2024
+
+66th Annual Grammy Awards
+
+Best Score Soundtrack for Video Games and Other Interactive Media
+
+Won
+
+[78][79]
+
+
+27th Annual D.I.C.E. Awards
+
+Adventure Game of the Year
+
+Nominated
+
+[80][81]
+
+
+Outstanding Achievement in Art Direction
+
+Nominated
+
+
+Outstanding Achievement in Audio Design
+
+Nominated
+
+
+Outstanding Achievement in Original Music Composition
+
+Nominated
+
+
+20th British Academy Games Awards
+
+Best Game
+
+Longlisted
+
+[82]
+
+
+Animation
+
+Nominated
+
+[83][84]
+
+
+Audio Achievement
+
+Nominated
+
+
+Music
+
+Nominated
+
+
+Narrative
+
+Nominated
+
+
+Performer in a Leading Role (Cameron Monaghan as Cal Kestis)
+
+Nominated
+
+
+Performer in a Supporting Role (Debra Wilson as Cere Junda)
+
+Nominated
+
+
+Ivor Novello Awards
+
+Best Original Video Game Score
+
+Won
+
+[85]
+
+
+Hugo Awards
+
+Best Game or Interactive Work
+
+Nominated
+
+[86]
+
+Sequel[edit]
+In 2023, Asmussen stated that he planned the Star Wars: Jedi series to be a trilogy, with the possible third installment using the new Unreal Engine 5.[87] In September 2023, Monaghan announced that the team were "in the process of [making a third game] right now".[88]
+Asmussen left EA to form his own company in 2023, but a spokesperson from EA stated that, "Veteran Respawn leaders will be stepping up to guide the team as they continue their work on Star Wars Jedi: Survivor". He told interviewers at the time that it was his intention to make the series a trilogy.[89]
+At a September 2024 presentation to investors, EA president Laura Miele announced that the third game was in production, confirming it would be the final game in the series.[90]
+
+References[edit]
+
+
+^ Zwiezen, Zack (May 27, 2022). "Star Wars Jedi: Fallen Order Sequel Coming Next Year, Will Be Next-Gen Only". Kotaku. Archived from the original on May 27, 2022. Retrieved December 5, 2022.
+
+^ Romano, Sal (August 6, 2024). "Star Wars Jedi: Survivor for PS4, Xbox One launches September 17". Gematsu. Retrieved August 6, 2024.
+
+^ Star Wars Jedi: Survivor Director on Building Great Sequels, Going Next-Gen, and More. IGN. March 1, 2023. Retrieved April 3, 2023 – via YouTube.
+
+^ Miller, Matt (December 22, 2022). "Star Wars Jedi: Survivor Preview: New Details Set The Stage". Game Informer. Archived from the original on December 20, 2022. Retrieved December 24, 2022.
+
+^ Sachary, Brandon (April 27, 2023). "Star Wars Jedi: Survivor's Best Lightsaber Stance (& How To Unlock It)". Comic Book Resources. Archived from the original on April 27, 2023. Retrieved April 27, 2023.
+
+^ Kennedy, Victoria (December 21, 2022). "Star Wars Jedi Survivor has five 'fully realised' stances, dual blade and Kylo Ren-style crossguard lightsabers detailed". Eurogamer. Archived from the original on December 28, 2022. Retrieved December 24, 2022.
+
+^ Foster, George (May 7, 2023). "Star Wars Jedi Fans Discuss What Fallen Order Did Better Than Survivor". TheGamer. Retrieved March 24, 2024.
+
+^ Fillery, Jake (December 19, 2022). "Star Wars Jedi Survivor: 6 New Force Moves In The Trailer". GameRant. Archived from the original on December 28, 2022. Retrieved December 24, 2022.
+
+^ D'Amato, Lee (February 10, 2023). "Goodbye Ponchos, Hello Improved Star Wars Jedi: Survivor Customization". ScreenRant. Archived from the original on April 3, 2023. Retrieved April 3, 2023.
+
+^ Cotts, Josh (March 4, 2023). "Star Wars Jedi: Survivor Is Making Some Much-needed Improvements". Comic Book Resources. Archived from the original on April 3, 2023. Retrieved April 3, 2023.
+
+^ Stewart, Jared (March 11, 2023). "Star Wars Jedi: Survivor's Cal Kestis Calls for a Unique Form of Character Customization". GameRant. Archived from the original on April 3, 2023. Retrieved April 3, 2023.
+
+^ Bailey, Dustin (April 4, 2023). "Star Wars Jedi: Survivor has white lightsabers, and that could have big story implications". GamesRadar+. Archived from the original on May 9, 2023. Retrieved May 9, 2023.
+
+^ Adam, Khayl (February 15, 2023). "Star Wars Jedi: Survivor Will Feature Larger Maps, Populated with More NPCs". Push Square. Archived from the original on April 3, 2023. Retrieved April 3, 2023.
+
+^ Carcasole, David (February 14, 2023). "Star Wars Jedi: Survivor Will Include Much Bigger Maps Than Before With More Enemies And NPC's Scattered Throughout". PlayStation Universe. Archived from the original on April 3, 2023. Retrieved April 3, 2023.
+
+^ a b c Saltzman, Mitchell (February 28, 2023). "How Star Wars Jedi: Survivor Evolves the Metroidvania Roots of Jedi Fallen Order". IGN. Archived from the original on February 28, 2023. Retrieved April 3, 2023.
+
+^ a b Dinsdale, Ryan (February 6, 2023). "Star Wars Jedi: Survivor Adds Much Requested Fast Travel Feature". IGN. Archived from the original on April 3, 2023. Retrieved April 3, 2023.
+
+^ Highton, Andrew (April 28, 2023). "What are Jedi Meditation Chambers in Star Wars Jedi: Survivor?". Dexerto. Archived from the original on May 6, 2023. Retrieved May 6, 2023.
+
+^ "Star Wars Jedi: Survivor - New Features and Differences". IGN. March 7, 2023. Archived from the original on April 2, 2023. Retrieved April 3, 2023.
+
+^ Greenbaum, Aaron (April 28, 2023). "Star Wars Jedi Survivor Cast: Every Character and Voice Actor". Den of Geek. Archived from the original on May 11, 2023. Retrieved May 11, 2023.
+
+^ Fillery, Jake (May 7, 2023). "Star Wars Jedi: Survivor – All Cameos In The Game". GameRant. Archived from the original on May 13, 2023. Retrieved May 11, 2023.
+
+^ Brooks, Dan (December 9, 2022). "Star Wars Jedi: Survivor: Cameron Monaghan on Cal Kestis' Next Adventure". StarWars.com. Archived from the original on December 9, 2022. Retrieved December 9, 2022.
+
+^ McWhertor, Michael (May 27, 2022). "Respawn reveals Star Wars Jedi: Survivor, its sequel to Fallen Order". Polygon. Archived from the original on December 5, 2022. Retrieved December 6, 2022.
+
+^ Moon, Mariella (May 28, 2022). "Respawn's 'Star Wars Jedi: Survivor' arrives in 2023". Engadget. Archived from the original on May 28, 2022. Retrieved December 5, 2022.
+
+^ West, Josh (October 12, 2022). "Star Wars Jedi: Survivor – Everything we know so far about the Fallen Order sequel". GamesRadar. Archived from the original on December 7, 2022. Retrieved December 5, 2022.
+
+^ Peters, Jay (August 1, 2023). "Star Wars Jedi: Survivor is coming to PS4 and Xbox One". The Verge. Vox Media, LLC. Retrieved August 1, 2023.
+
+^ Zwiezen, Zack (September 12, 2024). "Here's What Star Wars Jedi: Survivor Looks Like On Last-Gen Consoles". Kotaku. Archived from the original on September 14, 2024. Retrieved September 14, 2024.
+
+^ Carcasole, David (September 25, 2024). "Star Wars Jedi: Survivor Keeps A Locked 60FS And Ray Tracing In Performance Mode, Offers A Full 4K Quality Mode On PS5 Pro". PlayStation Universe. Retrieved November 1, 2024.
+
+^ Holt, Kris (December 9, 2022). "'Star Wars Jedi: Survivor' is a direct sequel to 'Fallen Order' arriving March 17th". Yahoo! Finance. Archived from the original on December 9, 2022. Retrieved December 9, 2022.
+
+^ Wright, Steven T. (December 5, 2022). "Star Wars Jedi: Survivor Gameplay Trailer Coming To The Game Awards". GameSpot. Archived from the original on December 5, 2022. Retrieved December 5, 2022.
+
+^ EA Star Wars [@EAStarWars] (January 31, 2023). "Star Wars Jedi: Survivor Now Arrives April 28th" (Tweet). Retrieved January 31, 2023 – via Twitter.
+
+^ Star Wars Jedi: Survivor - 9 Minutes of Gameplay. IGN. February 7, 2023. Retrieved April 3, 2023 – via YouTube.
+
+^ Blake, Vikki (April 9, 2023). "Here's Star Wars Jedi: Survivor's "final" gameplay trailer". Eurogamer. Archived from the original on April 9, 2023. Retrieved April 9, 2023.
+
+^ McWhertor, Mike (April 9, 2023). "Star Wars Jedi: Survivor's final trailer teases Cal's trip to Coruscant". Polygon. Archived from the original on April 9, 2023. Retrieved April 9, 2023.
+
+^ Nair, Rupesh (December 7, 2022). "Star Wars Jedi: Survivor – Preorder Bonus Details About the Upcoming Respawn game out including a Blaster". IGN. Archived from the original on February 8, 2023. Retrieved December 9, 2022.
+
+^ Willetts, Samuel (January 26, 2023). "Snatch Star Wars Jedi Survivor for free with AMD Ryzen 7000 CPUs". PCGamesN. Archived from the original on February 2, 2023. Retrieved April 3, 2023.
+
+^ Heaton, Andrew (January 26, 2023). "AMD Giving Away Star Wars Jedi: Survivor with Ryzen 7000 Purchases". GameRant. Archived from the original on April 5, 2023. Retrieved April 3, 2023.
+
+^ Coleman, Jack (August 20, 2022). "'Star Wars Jedi' novel will bridge gap to 'Survivor'". NME. Archived from the original on September 2, 2022. Retrieved October 8, 2022.
+
+^ Bailey, Dustin (December 1, 2022). "Star Wars Jedi: Battle Scars introduces the Fifth Brother and a stormtrooper deserter ahead of Jedi: Survivor". GamesRadar. Archived from the original on January 4, 2023. Retrieved December 2, 2022.
+
+^ "Cal Kestis Looks to Infiltrate to an Enemy Stronghold in Star Wars Jedi: Battle Scars - Exclusive Excerpt". Star Wars. January 31, 2023. Archived from the original on February 5, 2023. Retrieved February 5, 2023.
+
+^ Dowell, Meg (June 29, 2023). "Jedi Knight Cal Kestis arrives in Star Wars: Galaxy of Heroes". FanSided. Retrieved August 1, 2023.
+
+^ Andress, Joseph (March 26, 2023). "Star Wars Jedi: Survivor Signals the End of an Era". GameRant. Archived from the original on March 28, 2023. Retrieved March 28, 2023.
+
+^ a b "Star Wars Jedi: Survivor for PC Reviews". Metacritic. Archived from the original on April 29, 2023. Retrieved April 30, 2023.
+
+^ a b "Star Wars Jedi: Survivor for PlayStation 5 Reviews". Metacritic. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ a b "Star Wars Jedi: Survivor for Xbox Series X Reviews". Metacritic. Archived from the original on April 29, 2023. Retrieved April 26, 2023.
+
+^ Carter, Chris (April 26, 2023). "Review: Star Wars Jedi: Survivor". Destructoid. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Franzese, Tomas (April 26, 2023). "Star Wars Jedi: Survivor review: impressive sequel makes Cal's journey personal". Digital Trends. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Ellis, Bradley (April 26, 2023). "Review: Star Wars Jedi: Survivor". Easy Allies. Archived from the original on September 2, 2017. Retrieved April 26, 2023.
+
+^ Romano, Sal (May 24, 2023). "Famitsu Review Scores: Issue 1799". Gematsu. Archived from the original on May 24, 2023. Retrieved June 2, 2023.
+
+^ Miller, Matt (April 26, 2023). "Star Wars Jedi: Survivor Review - Capturing The Fantasy". Game Informer. Retrieved April 26, 2023.[dead link‍]
+
+^ Ramée, Jordan (April 26, 2023). "Star Wars Jedi: Survivor Review - Fear Itself". GameSpot. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Jones, Ali (April 26, 2023). "Star Wars Jedi: Survivor review: "More ambitious, confident, and heartfelt than Fallen Order"". GamesRadar+. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Dunsmore, Kevin (April 26, 2023). "Review: Star Wars Jedi: Survivor". Hardcore Gamer. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Stapleton, Dan (April 26, 2023). "Star Wars Jedi: Survivor Review". IGN. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Tucker, Jake (April 26, 2023). "'Star Wars Jedi: Survivor' review: force majeure". NME. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ a b Park, Morgan (April 26, 2023). "Star Wars Jedi: Survivor review". PC Gamer. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Nelson, Will (April 26, 2023). "Star Wars Jedi Survivor review – bigger, but not always better". PCGamesN. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Croft, Liam (April 26, 2023). "Star Wars Jedi: Survivor Review (PS5)". Push Square. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Chandler, Sam (April 26, 2023). "Star Wars Jedi: Survivor review: Ghosts of the past". Shacknews. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Hoggins, Tom (May 3, 2023). "Star Wars Jedi: Survivor review: a fizzy, fun if unfocused galactic adventure". The Daily Telegraph. Archived from the original on May 3, 2023. Retrieved May 3, 2023.
+
+^ a b Lane, Rick (April 26, 2023). "Star Wars Jedi: Survivor review – the best Star Wars game in 20 years". The Guardian. Archived from the original on April 29, 2023. Retrieved April 26, 2023.
+
+^ Middler, Jordan (April 26, 2023). "Review: Star Wars Jedi: Survivor is Star Wars at its very best". Video Games Chronicle. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ Makar, Connor (April 26, 2023). "Star Wars Jedi: Survivor review | A starbound epic that shoots for the stars". VG247. Archived from the original on April 26, 2023. Retrieved April 26, 2023.
+
+^ James, Ford (May 7, 2023). "Star Wars Jedi Survivor review – a ringing Endor-sement". VideoGamer.com. Archived from the original on May 7, 2023. Retrieved May 7, 2023.
+
+^ Webster, Andrew (April 26, 2023). "Jedi: Survivor is still the best Star Wars wish fulfillment". The Verge. Archived from the original on April 26, 2023. Retrieved April 27, 2023.
+
+^ Harper, Todd (April 26, 2023). "Star Wars Jedi: Survivor almost swept me off my feet". Polygon. Archived from the original on April 27, 2023. Retrieved April 27, 2023.
+
+^ Dinsdale, Ryan (April 28, 2023). "Star Wars Jedi: Survivor Slammed on Steam Over Performance Issues". IGN. Archived from the original on April 28, 2023. Retrieved April 28, 2023.
+
+^ Jiang, Sisi (April 27, 2023). "Star Wars Jedi: Survivor's Performance Seems To Be Struggling On PC". Kotaku. Archived from the original on April 27, 2023. Retrieved April 28, 2023.
+
+^ T. Wright, Steven (April 27, 2023). "Star Wars Jedi: Survivor Reportedly Has Serious Performance Issues On PC". GameSpot. Archived from the original on April 28, 2023. Retrieved April 28, 2023.
+
+^ Bailey, Dustin (April 26, 2023). "EA promises "weeks" of Star Wars Jedi: Survivor bug and performance fixes in what sounds like a warning". GamesRadar+. Archived from the original on April 26, 2023. Retrieved April 27, 2023.
+
+^ Park, Morgan (April 29, 2023). "EA kinda sorta apologizes for poor Star Wars Jedi: Survivor performance, cites high-end hardware as a problem". PC Gamer. Archived from the original on April 29, 2023. Retrieved April 29, 2023.
+
+^ Romano, Sal (May 11, 2023). "Famitsu Sales: 4/24/23 – 5/7/23". Gematsu. Archived from the original on May 11, 2023. Retrieved May 11, 2023.
+
+^ Robinson, Andy (May 8, 2023). "Jedi: Survivor's UK launch sales were up over 30% on Fallen Order". Video Games Chronicle. Archived from the original on May 11, 2023. Retrieved May 11, 2023.
+
+^ "Most downloaded games on PlayStation Store in May 2023". NationHive. Archived from the original on June 12, 2023. Retrieved June 12, 2023.
+
+^ Loveridge, Sam (November 10, 2023). "Here are all the Golden Joystick Awards 2023 winners". GamesRadar+. Archived from the original on November 10, 2023. Retrieved November 10, 2023.
+
+^ Spangler, Todd (November 13, 2023). "The Game Awards 2023 Nominations: Alan Wake 2, Baldur's Gate 3 Lead the Pack With Eight Noms Each (Full List)". Variety. Retrieved November 18, 2023.
+
+^ Nunnneley-Jackson, Stephany (December 15, 2023). "Here are the nominees for the Steam Awards 2023". VG247. Archived from the original on December 31, 2023. Retrieved December 31, 2023.
+
+^ Dicarlo, John (January 2, 2024). "Steam Announces Winners of 2023 Steam Awards". Game Rant. Archived from the original on January 2, 2024. Retrieved January 2, 2024.
+
+^ Minsker, Evan (November 10, 2023). "Grammy Nominations 2024: See the Full List Here". Pitchfork. Retrieved February 4, 2024.
+
+^ Horowitz, Steven; Zee, Michaela (February 4, 2024). "Taylor Swift, Victoria Monét and More Women Artists Win Big at 2024 Grammys (Complete Winners List)". Variety. Archived from the original on February 7, 2024. Retrieved February 7, 2024.
+
+^ "27th Annual D.I.C.E. Awards Finalists". interactive.org. Academy of Interactive Arts & Sciences. Retrieved January 11, 2024.
+
+^ Chandler, Sam (February 15, 2024). "The D.I.C.E. Awards 2024 winners & finalists". Shacknews. Retrieved January 16, 2024.
+
+^ "The 60 Best Video Games of 2023". bafta.org. British Academy of Film and Television Arts. December 14, 2023. Retrieved March 26, 2024.
+
+^ "Bafta Games Awards 2024: Baldur's Gate 3 and Spider-Man lead nods". BBC News. March 7, 2024. Retrieved March 7, 2024.
+
+^ "20th BAFTA Games Awards: The Nominations". BAFTA. March 7, 2024. Retrieved April 12, 2024.
+
+^ Grein, Paul (May 23, 2024). "Raye, Bruce Springsteen, Lana Del Rey & More Honored at 2024 Ivor Novello Awards: Winners List". Billboard. Retrieved May 23, 2024.
+
+^ "2024 Hugo Awards". World Science Fiction Society. March 29, 2024. Retrieved March 30, 2024.
+
+^ Gerblick, Jordan (March 1, 2023). "Star Wars Jedi: Survivor director wants a third game". GamesRadar. Archived from the original on March 2, 2023. Retrieved March 28, 2023.
+
+^ Blake, Vikki (September 24, 2023). "Star Wars: Jedi 3 is on the way, according to Cal Kestis actor Cameron Monaghan". Eurogamer. Retrieved May 31, 2024.
+
+^ "Star Wars Jedi series director Stig Asmussen is leaving Respawn". VGC. September 13, 2023. Retrieved September 22, 2024.
+
+^ "Respawn is developing 'the final chapter' of the Star Wars Jedi story, EA says". VGC. September 17, 2024. Retrieved September 22, 2024.
+
+
+External links[edit]
+
+
+
+Wikimedia Commons has media related to Star Wars Jedi: Survivor.
+
+Official website 
+vteRespawn EntertainmentA subsidiary of Electronic ArtsVideo gamesTitanfallMain series
+Titanfall
+2
+Spin-offs
+Assault
+Apex Legends
+Mobile
+Star Wars Jedi
+Fallen Order
+Survivor
+Other games
+Medal of Honor: Above and Beyond
+Colette
+People
+Mohammad Alavi
+Stig Asmussen
+Vince Zampella
+ Category
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar Wars: The High Republic
+Star Wars
+Novels
+Light of the Jedi (2021)
+Into the Dark (2021)
+The Rising Storm (2021)
+The Fallen Star (2022)
+Television
+Young Jedi Adventures (2023–present)
+The Acolyte (2024)
+Video games
+Star Wars Jedi: Survivor (2023)
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Jedi:_Survivor&oldid=1258372465"

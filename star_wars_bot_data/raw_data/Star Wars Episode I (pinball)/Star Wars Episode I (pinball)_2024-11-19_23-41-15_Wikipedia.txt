@@ -1,0 +1,284 @@
+1999 pinball machine
+
+
+Star Wars Episode IManufacturerWilliamsRelease dateJune 1999[1]SystemWilliams Pinball 2000DesignJohn PopadiukProgrammingCameron Silver, Duncan BrownArtworkDave Mueller, Paul Barker, Kevin O'ConnorMechanicsJack Skalon, Bob BrownMusicEric PryzbySoundEric PryzbyWebsiteStar Wars Episode IProduction run3,525 units (confirmed)
+Star Wars Episode I is a 1999 pinball game designed by John Popadiuk and released by Williams and the second (and last) machine to use the Pinball 2000 hardware platform. It is based on the first installment of the Star Wars prequel trilogy, The Phantom Menace.
+Released in June 1999, Star Wars Episode I was the last game manufactured by WMS industries (Williams and Bally labels) before the company announced the closure of their pinball division on October 25 of the same year.[2] The jet bumper rule of the 1.4 software reminds players of that date: The number of points for spelling Jar Jar is 19,992,510; This is the date 25-10-1999, the same day WMS announced the closing of their pinball branch.
+The game was also available as a conversion kit for Revenge From Mars which included a Star Wars Episode I playfield, game ROMs, manual, cabinet decals, translite and a manual plunger.
+
+
+Gameplay[edit]
+The goal of the game is to become a Jedi Spirit. To reach the Spirit level one must battle through Youth, Knight, and Master levels, fighting Darth Maul in a light saber battle at each level. To get to the duel one must spell "J-E-D-I" by completing the various modes started at the Holoprojector or being randomly awarded a letter through various other means. The included modes are:
+
+Ground Battle - Hit center field 4 times to destroy MTT and end mini-game.
+Sub Escape - Hit center or ramps enough times to end mini-game
+Hangar Escape - Destroy all Droids (by hitting them or using lasers) and then hit center to end mini-game
+Jar Jar Juggling - Trip Jar Jar (by hitting center) and then collect 3 items to end mini-game.
+Podracing  - Hit 3 checkered flags to end mini-game.
+Space Battle - Similar to Hangar Escape, Destroy all fighters (by hitting them or using lasers) and then hit center to end mini game
+Sith Droids - Hit the moving target 3 times to end mini-game
+R2-D2 Astrodroid - Hit center field enough times to end mini-game
+Queen’s Game - Hit all 6 cards to end mini-game. Hit the cards using the ramps, and hit center to spin the wheel. Firing a laser also spins the wheel.
+Jedi Musical Chairs - Hit 3 characters when their name is displayed to end mini-game. The character in center will always be called, and hitting left and right ramps will move them
+Watto’s Chance - Hit center field or ramps enough times to advance dialogue and end mini-game
+Destroyer Droids - Hit the moving target enough times to end mini-game
+Gungan Battle - Hit the moving target enough times to end mini-game
+
+Other ways to get Jedi Letters include:
+
+Completing C-3PO twice (the first time lights Extra Ball)
+Getting a Skill Shot 3 times
+Randomly getting one from right saucer (Mos Espa Market)
+Selecting a character with Jedi Letter in Jedi Musical Chairs
+Multiball[edit]
+Multiball is started by putting a ball into each of the saucers (Mos Espa Market and Watto’s Junk Shop).  If more than one player is playing it is possible to “steal” the other players multi-ball prep work. It's also possible to shoot the active ball into a saucered ball so both come flying back. Useful in a multiplayer game, less so in a single player (and counter-productive if it happens during a Jedi Battle).
+When multiball is started, the center target lights up for a 1,000,000 jackpot.  If 2 (or 3 if the ball saver is still running) balls drain without making the first jackpot the player will be offered the opportunity to restart the multiball by shooting either saucer. Note that the restarted multiball is only two balls but allows the player to hit the skill shot again.
+The pattern for jackpots:
+
+Center target only – 1,000,000 points
+Left and Right ramps – 1,000,000 points each
+Center target, Left and Right ramps – 1,000,000 points each with a Super Jackpot awarded for the last of the three 5,000,000 points.
+After one has lost two of the three balls in play, the multiball ends and the saucers go dark.  To relight the saucers one needs to hit either saucer once for each multiball that has been started.  So to lock the ball in the Junk Shop for the second multiball, one first needs to hit either the Junk Shop or the Market once first.
+
+References[edit]
+
+
+^ "Williams 'Star Wars Episode I'". Internet Pinball Machine Database.
+
+^ Headlam, Bruce (28 October 1999). "Pinball Line Closing Down". The New York Times.
+
+
+External links[edit]
+IPDB listing for Star Wars Episode I
+Recent Auction Results for Star Wars Episode I
+The making of the Star Wars: Episode I pinball machine is profiled in Tilt: The Battle to Save Pinball (DVD movie/documentary) (official web site)
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar Wars prequel trilogyFilmsLive-action
+The Phantom Menace (1999)
+Attack of the Clones (2002)
+Revenge of the Sith (2005)
+Animated
+The Clone Wars (2008)
+Series
+Clone Wars (2003–2005)
+The Clone Wars (2008–2014, 2020)
+Characters
+Anakin Skywalker / Darth Vader
+Boba Fett
+C-3PO
+Chewbacca
+Count Dooku / Darth Tyranus
+Darth Maul
+Emperor Palpatine / Darth Sidious
+General Grievous
+Jango Fett
+Jar Jar Binks
+Mace Windu
+Obi-Wan Kenobi
+Queen Padmé Amidala
+Qui-Gon Jinn
+Quinlan Vos
+R2-D2
+Watto
+Yoda
+Novelizations
+The Phantom Menace
+Attack of the Clones
+Revenge of the Sith
+The Clone Wars
+Soundtracks
+The Phantom Menace
+"Duel of the Fates"
+Attack of the Clones
+Revenge of the Sith
+Video gamesEpisode I
+The Phantom Menace (1999)
+Racer (1999)
+Racer Arcade (2000)
+Jedi Power Battles (2000)
+Battle for Naboo (2000)
+Obi-Wan's Adventures (2000)
+Starfighter (2001)
+Obi-Wan (2001)
+Racer Revenge (2002)
+Episode II
+The Clone Wars (2002)
+Attack of the Clones (2002)
+The New Droid Army (2002)
+Episode III
+Revenge of the Sith (2005)
+Clone Wars
+Jedi Alliance (2008)
+Lightsaber Duels (2008)
+Republic Heroes (2009)
+Clone Wars Adventures (2010)
+Lego Star Wars III: The Clone Wars (2011)
+Other
+Pit Droids (1999)
+Lego Star Wars: The Video Game (2005)
+Other
+Clone Wars
+Clone troopers
+Episode I (pinball)
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_Episode_I_(pinball)&oldid=1255467819"

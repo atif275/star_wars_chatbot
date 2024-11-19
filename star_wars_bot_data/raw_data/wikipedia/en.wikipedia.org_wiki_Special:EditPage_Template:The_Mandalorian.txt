@@ -1,0 +1,100 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+| name       = The Mandalorian
+| title      = ''[[The Mandalorian]]''
+| listclass  = hlist
+| state      = {{{state|autocollapse}}}
+
+| group1     = Episodes
+| list1      = {{Navbox|child
+| group1     = [[The Mandalorian season 1|Season 1]]
+| list1      =
+* "[[Chapter 1: The Mandalorian]]"
+* "[[Chapter 2: The Child]]"
+* "[[Chapter 3: The Sin]]"
+* "[[Chapter 4: Sanctuary]]"
+* "[[Chapter 5: The Gunslinger]]"
+* "[[Chapter 6: The Prisoner]]"
+* "[[Chapter 7: The Reckoning]]"
+* "[[Chapter 8: Redemption]]"
+
+| group2     = [[The Mandalorian season 2|Season 2]]
+| list2      =
+* "[[Chapter 9: The Marshal]]"
+* "[[Chapter 10: The Passenger]]"
+* "[[Chapter 11: The Heiress]]"
+* "[[Chapter 12: The Siege]]"
+* "[[Chapter 13: The Jedi]]"
+* "[[Chapter 14: The Tragedy]]"
+* "[[Chapter 15: The Believer]]"
+* "[[Chapter 16: The Rescue]]"
+
+| group3     = [[The Mandalorian season 3|Season 3]]
+| list3      =
+* "[[Chapter 17: The Apostate]]"
+* "[[Chapter 18: The Mines of Mandalore]]"
+* "[[Chapter 19: The Convert]]"
+* "[[Chapter 20: The Foundling]]"
+* "[[Chapter 21: The Pirate]]"
+* "[[Chapter 22: Guns for Hire]]"
+* "[[Chapter 23: The Spies]]"
+* "[[Chapter 24: The Return]]"
+}}
+
+| group2     = Characters
+| list2      = {{Navbox|child
+| group1     = [[List of The Mandalorian characters|Original]]<!-- Only characters that originate in this series belong here. -->
+| list1      =
+* [[The Armorer]]
+* [[The Client (Star Wars)|The Client]]
+* [[The Mandalorian (character)|Din Djarin / The Mandalorian]]
+* [[Cara Dune]]
+* [[Moff Gideon]]
+* [[Grogu]]
+* [[IG-11]]
+* [[Greef Karga]]
+* [[Kuiil]]
+* [[Migs Mayfeld]]
+* [[Fennec Shand]]
+* [[Paz Vizsla]]
+
+|group2     = Returning
+|list2      =
+* [[Boba Fett]]
+* [[Bib Fortuna]]
+* [[Bo-Katan Kryze]]
+* [[R2-D2]]
+* [[Luke Skywalker]]
+* [[Ahsoka Tano]]
+* [[Cobb Vanth]]
+}}
+
+| group3     = Related
+| list3      ={{Navbox|child
+| group1     = Spin-off series
+| list1      =
+* ''[[The Book of Boba Fett]]''
+* ''[[Ahsoka (TV series)|Ahsoka]]''
+* ''[[Star Wars: Skeleton Crew|Skeleton Crew]]''
+
+|group2     = Film
+|list2      =
+* ''[[The Mandalorian & Grogu]]''
+}}
+
+| group4     = See also
+| list4      =
+* [[List of accolades received by The Mandalorian|Accolades]]
+* ''[[Star Wars]]''
+* [[Mandalorians]]
+* [[Star Wars original trilogy|''Star Wars'' original trilogy]]
+* ''[[Fortnite Battle Royale#Chapter 2|Fortnite Battle Royale]]''
+
+| belowclass = hlist
+| below      = * {{Icon|Category}} [[:Category:The Mandalorian|Category]]
+}}<noinclude>
+{{documentation|content =
+{{Collapsible option}}
+{{DEFAULTSORT:Mandalorian, The}}
+[[Category:Star Wars television series navigational boxes]]
+[[Category:United States television series navigational boxes]]
+}}</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Documentation(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Documentation(view source) (template editor protected)Module:Documentation/config(view source) (template editor protected)Module:Documentation/styles.css(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:The Mandalorian.Retrieved from "https://en.wikipedia.org/wiki/Template:The_Mandalorian"

@@ -1,0 +1,72 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+ | name      = Star Wars canon novels
+ | title     = ''[[Star Wars]]'' novels (2014–present)
+ | state     = {{{state<includeonly>|autocollapse</includeonly>}}}
+ | bodyclass = hlist
+
+<!-- This nav template is for CANON works, see [[Template:Star Wars Legends novels]] for other works. -->
+<!-- These works are listed CHRONOLOGICALLY (NOT by in-universe era) to preserve a real-world perspective. A link to the full list of works in in-universe order is at the bottom of the template. -->
+
+| group1  = Film novelizations
+| list1   =
+* ''[[Star Wars: The Force Awakens (novel)|The Force Awakens]]'' (2015)
+* ''[[Rogue One: A Star Wars Story (novel)|Rogue One]]'' (2016)
+
+| group2  = Standalone
+| list2   =
+* ''[[Servants of the Empire]]'' series (2014–15)
+* ''[[Star Wars: Lords of the Sith|Lords of the Sith]]'' (2015)
+* ''[[Ahsoka (novel)|Ahsoka]]'' (2016)
+* ''[[Catalyst: A Rogue One Novel|Catalyst]]'' (2016)
+* ''[[Star Wars Battlefront II: Inferno Squad|Battlefront II: Inferno Squad]]'' (2017)
+* ''[[Dooku: Jedi Lost]]'' (2019)
+* ''[[Star Wars: Ronin: A Visions Novel|Ronin]]'' (2021)
+* ''[[Star Wars Jedi: Battle Scars|Jedi: Battle Scars]]'' (2023)
+
+| group3  = [[Star Wars: The High Republic|''The High Republic'']]
+| list3   = 
+* [[Star Wars: Light of the Jedi|''Light of the Jedi'']] (2021)
+* [[Star Wars: Into the Dark|''Into the Dark'']] (2021)
+* [[Star Wars: The Rising Storm|''The Rising Storm'']] (2021)
+* [[Star Wars: The Fallen Star|''The Fallen Star'']] (2022)
+
+| group4  = [[Grand Admiral Thrawn|''Thrawn'']]
+| list4   =
+{{navbox|subgroup
+| group1 = ''Imperial''
+| list1 =
+* ''[[Star Wars: Thrawn|Thrawn]]'' (2017)
+* ''[[Thrawn: Alliances]]'' (2018)
+* ''[[Thrawn: Treason]]'' (2019)
+
+| group2  = [[Thrawn Ascendancy|''Ascendancy'']]
+| list2   =
+* [[Star Wars: Thrawn Ascendancy: Chaos Rising|''Chaos Rising'']] (2020)
+* [[Star Wars: Thrawn Ascendancy: Lesser Evil|''Lesser Evil'']] (2021)
+}}
+
+| group5  = ''Vi Moradi and Archex''
+| list5   =
+* [[Star Wars: Phasma|''Phasma'']] (2017)
+* [[Star Wars: Galaxy's Edge: Black Spire|''Galaxy's Edge: Black Spire'']] (2019)
+
+| group6  = [[Journey to Star Wars|Journey to ''Star Wars'']]
+| list6   =
+{{navbox|subgroup
+| group1  = [[Star Wars: The Force Awakens|''The Force Awakens'']]
+| list1   =
+* [[Star Wars: Aftermath trilogy|''Aftermath'' trilogy]] (2015–2017)
+* [[Star Wars: Lost Stars|''Lost Stars'']] (2015)
+* [[Star Wars: Bloodline|''Bloodline'']] (2016)
+
+| group2  = [[Star Wars: The Last Jedi|''The Last Jedi'']]
+| list2   =
+* [[Star Wars: Leia, Princess of Alderaan|''Leia, Princess of Alderaan'']] (2017)
+
+| group3  = [[Star Wars: The Rise of Skywalker|''The Rise of Skywalker'']]
+| list3   =
+* [[Star Wars: Resistance Reborn|''Resistance Reborn'']] (2019)
+}}
+| below   = [[List of Star Wars books|List of ''Star Wars'' books]]
+}}<noinclude>{{italic title|string=Star Wars}}{{collapsible option}}
+[[Category:Star Wars literature navigational boxes|Canon novels]]</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars canon novels.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_canon_novels"

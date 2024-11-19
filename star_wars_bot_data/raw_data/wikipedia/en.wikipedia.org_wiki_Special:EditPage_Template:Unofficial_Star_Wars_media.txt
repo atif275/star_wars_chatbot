@@ -1,0 +1,87 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{navbox
+| name       = Unofficial Star Wars media
+| title      = Unofficial ''[[Star Wars]]'' media
+| listclass  = hlist
+
+| group1     = Awards
+| list1      =
+* [[The Official Star Wars Fan Film Awards|The Official ''Star Wars'' Fan Film Awards]]
+* [[Star Wars Mini Movie Awards|''Star Wars'' Mini Movie Awards]]
+
+| group2     = Fan films
+| list2      =
+* ''[[Broken Allegiance]]''
+* ''[[Chad Vader: Day Shift Manager|Chad Vader]]''
+* ''[[Crazy Watto]]''
+* ''[[The Dark Redemption]]''
+* ''[[The Dark Resurgence: A Star Wars Story|The Dark Resurgence]]''
+* ''[[Dark Resurrection]]''
+* ''[[Darth Maul: Apprentice]]''
+* ''[[Darth Vader's Psychic Hotline]]''
+* ''[[Duality (film)|Duality]]''
+* ''[[The Formula (2002 film)|The Formula]]''
+* ''[[George Lucas in Love]]''
+* ''[[Han Solo: A Smuggler's Trade]]''
+* ''[[Hardware Wars]]''
+* ''[[How the Sith Stole Christmas]]''
+* ''[[The Jedi Hunter]]''
+* ''[[Pink Five]]''
+* ''[[Pink Five Strikes Back]]''
+* ''[[Rebel Scum (film)|Rebel Scum]]''
+* ''[[Return of Pink Five]]''
+* ''[[Ryan vs. Dorkman]]''
+* ''[[Saving Star Wars]]''
+* ''[[Sith Apprentice]]''
+* ''[[Star Dudes]]''
+* ''[[Star Wars Gangsta Rap]]''
+* ''[[Star Wars: Origins]]''
+* ''[[Star Wars: Revelations]]''
+* ''[[Star Wars: SC 38 – Reimagined]]''
+* ''[[Star Wars: The Emperor's New Clones]]''
+* ''[[Star Wars: Threads of Destiny]]''
+* ''[[Star Wars Uncut]]''
+* ''[[Thumb Wars]]''
+* ''[[TIE Fighter (film)|TIE Fighter]]''
+* ''[[Trooper Clerks]]''
+* ''[[Troops (film)|Troops]]''
+* ''[[Vader Episode I: Shards of the Past]]''
+
+| group3     = Fan edits
+| list3      =
+* ''[[Harmy's Despecialized Edition]]''
+* ''[[Obi-Wan Kenobi: The Patterson Cut]]''
+* ''[[The Phantom Edit]]''
+
+| group4     = Documentaries
+| list4      =
+* ''[[A Disturbance in the Force]]''
+* ''[[Elstree 1976]]''
+* ''[[I Am Your Father]]''
+* ''[[The People vs. George Lucas]]''
+* ''[[Plastic Galaxy]]''
+* ''[[The Prequels Strike Back: A Fan's Journey]]''
+
+| group5     = Literature
+| list5      =
+* ''[[Commander Toad]]''
+* ''[[Star Warped (novel)|Star Warped]]''
+* ''[[The Love Hypothesis]]''
+
+| group6     = Musicals
+| list6      =
+* ''[[One Man Star Wars Trilogy]]''
+* ''[[Ani (musical)|Ani]]''
+
+| group7     = Other
+| list7      =
+* ''[[The Force is with Cristal Beer]]''
+
+| belowclass = hlist
+| below      =
+* {{Icon|Category}} [[:Category:Unofficial Star Wars media|Category]]
+
+}}<noinclude>
+{{italic title|string=Star Wars}}
+[[Category:Star Wars navigational boxes]]
+[[Category:Unofficial Star Wars media]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Italic title(view source) (template editor protected)Template:Navbox(view source) (template editor protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Italic title(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Unofficial Star Wars media.Retrieved from "https://en.wikipedia.org/wiki/Template:Unofficial_Star_Wars_media"

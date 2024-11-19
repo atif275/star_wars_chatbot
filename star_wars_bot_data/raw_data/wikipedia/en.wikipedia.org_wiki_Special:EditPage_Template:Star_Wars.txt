@@ -1,0 +1,264 @@
+You do not have permission to edit this page, for the following reasons:This page is currently semi-protected so that onlyestablished,registered userscan edit it.Why is the page protected?While most articles can be edited by anyone,semi-protectionis sometimes necessary to preventvandalismto popular pages.The reason for protection can be found in theprotection log. If there are no relevant entries in the protection log, the page may have been moved after being protected.What can I do?If you have a user account,log infirst. If you do not yet have an account, you maycreate one; after4 days and 10 edits, you will be able to edit semi-protected pages.Discuss this pagewith others.For move-protected pages, seerequested moves.Request that the page's protection level be reduced.Find out more about how to get started editing Wikipedia.If you have noticed an error or have a suggestion for asimple, non-controversial change, you can submit an edit request by clicking the button below and following the instructions. Anestablished usermay then make the change on your behalf. Please checkthe talk pagefirst in case the issue is already being discussed.Submit an edit requestIf you wrote any text, please save it temporarily to your device until you can edit this page.This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:<noinclude>
+{{warning|{{maroon|'''''Please read the {{large|[[Template talk:Star Wars|talk page]]}} before attempting to improve this template.'''''}}}}
+</noinclude>{{Navbox
+|name    = Star Wars
+|title   = ''[[Star Wars]]''
+|state   = {{{state|autocollapse}}}
+|bodyclass = hlist
+
+|group1 = [[List of Star Wars films|Films]]
+|list1  = {{Navbox|subgroup
+  |groupwidth = 7.5em
+  |group1 = Skywalker Saga
+  |list1  = {{Navbox|subgroup
+    |group1 = [[Star Wars original trilogy|Original trilogy]]
+    |list1  =
+<!-- PLEASE NOTE: as per consensus, films are listed with their title at 1st theatrical release - please do NOT rename them -->
+* ''[[Star Wars (film)|Star Wars]]'' (1977)
+* ''[[The Empire Strikes Back]]'' (1980)
+* ''[[Return of the Jedi]]'' (1983)
+
+    |group2 = [[Star Wars prequel trilogy|Prequel trilogy]]
+    |list2  =
+* ''[[Star Wars: Episode I – The Phantom Menace|The Phantom Menace]]'' (1999)
+* ''[[Star Wars: Episode II – Attack of the Clones|Attack of the Clones]]'' (2002)
+* ''[[Star Wars: Episode III – Revenge of the Sith|Revenge of the Sith]]'' (2005)
+
+    |group3 = [[Star Wars sequel trilogy|Sequel trilogy]]
+    |list3  =
+* ''[[Star Wars: The Force Awakens|The Force Awakens]]'' (2015)
+* ''[[Star Wars: The Last Jedi|The Last Jedi]]'' (2017)
+* ''[[Star Wars: The Rise of Skywalker|The Rise of Skywalker]]'' (2019)
+}}
+
+  | group4 = Animated
+  | list4 = 
+* ''[[Star Wars: The Clone Wars (film)|The Clone Wars]]'' (2008)
+
+  | group5 = Other
+  | list5  = 
+* ''[[Rogue One]]'' (2016)
+* ''[[Solo: A Star Wars Story|Solo]]'' (2018)
+* ''[[The Mandalorian & Grogu]]'' (2026)
+
+  | group6 = Television
+  | list6  = 
+* ''[[Star Wars Holiday Special|Holiday Special]]'' (1978)
+* ''[[Caravan of Courage: An Ewok Adventure|The Ewok Adventure]]'' (1984)
+* ''[[Ewoks: The Battle for Endor]]'' (1985)
+
+}}
+
+|group3 = [[List of Star Wars television series|Television series]]
+|list3  = {{Navbox|subgroup
+    |groupwidth = 7.5em
+    |group1 = Animated
+    |list1  = 
+* ''[[Star Wars: Droids|Droids]]'' (1985)
+* ''[[Ewoks (TV series)|Ewoks]]'' (1985)
+* ''[[Star Wars: Clone Wars (2003 TV series)|Clone Wars]]'' (2003)
+* ''[[Star Wars: The Clone Wars (2008 TV series)|The Clone Wars]]'' (2008)
+** [[List of Star Wars: The Clone Wars episodes|episodes]]
+* ''[[Star Wars Detours|Detours]]'' (unaired)
+* ''[[Star Wars Rebels|Rebels]]'' (2014)
+** [[List of Star Wars Rebels episodes|episodes]]
+* ''[[Star Wars Forces of Destiny|Forces of Destiny]]'' (2017)
+* ''[[Star Wars Resistance|Resistance]]'' (2018)
+* ''[[Star Wars: The Bad Batch|The Bad Batch]]'' (2021)
+* ''[[Star Wars: Visions|Visions]]'' (2021)
+* ''[[Star Wars: Tales|Tales]]'' (2022)
+* ''[[Star Wars: Young Jedi Adventures|Young Jedi Adventures]]'' (2023)
+** [[List of Star Wars: Young Jedi Adventures episodes|episodes]]
+
+    |group2 = Live-action
+    |list2 =
+* ''[[The Mandalorian]]'' (2019)
+** [[The Mandalorian season 1|season 1]]
+** [[The Mandalorian season 2|2]]
+** [[The Mandalorian season 3|3]]
+* ''[[The Book of Boba Fett]]'' (2021)
+* ''[[Obi-Wan Kenobi (miniseries)|Obi-Wan Kenobi]]'' (2022)
+* ''[[Andor (TV series)|Andor]]'' (2022)
+* ''[[Ahsoka (TV series)|Ahsoka]]'' (2023)
+* ''[[The Acolyte (TV series)|The Acolyte]]'' (2024)
+* ''[[Star Wars: Skeleton Crew|Skeleton Crew]]'' (2024)
+
+}}
+
+|group4 = [[List of Star Wars characters|Characters]]
+|list4  =
+* ''[[List of Star Wars Rebels characters|Rebels]]''
+* ''[[List of The Mandalorian characters|The Mandalorian]]''
+** ''[[List of The Book of Boba Fett characters|The Book of Boba Fett]]''
+* ''[[List of Star Wars Legends characters|Legends]]''
+** ''[[Characters of the Star Wars: Knights of the Old Republic series|Knights of the Old Republic]]''
+
+|group5 = [[Music of Star Wars|Music and audio]]
+|list5  = {{Navbox|subgroup
+  |groupwidth = 7.5em
+  |group1 =  Audio dramas
+  |list1  = 
+* ''[[The Story of Star Wars]]''
+* [[List of Star Wars books|Audio novels]]
+* [[Star Wars (radio series)|Radio dramatizations of the films]]
+
+  |group2 = Compositions
+  |list2  = 
+* "[[Star Wars (Main Title)|Main Title]]"
+* "[[The Imperial March]]"
+* "[[Return of the Jedi (soundtrack)|Ewok Celebration]]"
+* "[[Duel of the Fates]]"
+* "[[Star Wars Theme/Cantina Band]]"
+
+  |group3 = Soundtracks
+  |list3  = 
+* ''[[Star Wars (soundtrack)|Star Wars]]''
+* ''[[The Empire Strikes Back (soundtrack)|The Empire Strikes Back]]''
+* ''[[Return of the Jedi (soundtrack)|Return of the Jedi]]''
+* ''[[Ewoks (soundtrack)|Ewoks]]''
+* ''[[Star Wars: Episode I – The Phantom Menace (soundtrack)|The Phantom Menace]]''
+* ''[[Star Wars: Episode II – Attack of the Clones (soundtrack)|Attack of the Clones]]''
+* ''[[Star Wars: Episode III – Revenge of the Sith (soundtrack)|Revenge of the Sith]]''
+* ''[[Star Wars: The Clone Wars (film)#Soundtrack|The Clone Wars]]''
+* ''[[Star Wars: The Force Awakens (soundtrack)|The Force Awakens]]''
+* ''[[Rogue One (soundtrack)|Rogue One]]''
+* ''[[Star Wars: The Last Jedi (soundtrack)|The Last Jedi]]''
+* ''[[Solo: A Star Wars Story (soundtrack)|Solo]]''
+* ''[[Star Wars: The Rise of Skywalker (soundtrack)|The Rise of Skywalker]]''
+* ''[[Obi-Wan Kenobi (soundtrack)|Obi-Wan Kenobi]]''
+* ''[[Andor (soundtrack)|Andor]]''
+}}
+
+|group6 = [[Star Wars in other media|Other media]]
+|list6  = {{Navbox|subgroup
+  |groupwidth = 7.5em
+  |group1 = [[List of Star Wars theme parks attractions|Attractions]]
+  |list1  = 
+* ''[[Star Wars: A Galactic Spectacular|A Galactic Spectacular]]''
+* [[Jedi Training: Trials of the Temple]]
+* [[Star Tours]]
+** [[Star Tours – The Adventures Continue|The Adventures Continue]]
+* [[Star Wars: Path of the Jedi|Path of Jedi]]
+* [[Star Wars: Galaxy's Edge|Galaxy's Edge]]
+** [[Star Wars: Millennium Falcon – Smugglers Run|''Millennium Falcon'' – Smugglers Run]]
+** [[Star Wars: Rise of the Resistance|Rise of the Resistance]]
+* [[Star Wars: Galactic Starcruiser|Galactic Starcruiser]]
+* [[Star Wars Hyperspace Mountain|Hyperspace Mountain]]
+* [[Star Wars Launch Bay|Launch Bay]]
+* [[Star Wars Weekends|''Star Wars'' Weekends]]
+* [[Star Wars: Where Science Meets Imagination|Where Science Meets Imagination]]
+* [[Star Wars Celebration|''Star Wars'' Celebration]]
+* ''[[Star Wars: In Concert|In Concert]]''
+* [[Disney Wish|Hyperspace Lounge]]
+  
+  |group2 = [[:Category:Star Wars documentaries|Documentaries]]
+  |list2  = 
+* ''[[The Making of Star Wars]]''
+* ''[[SP FX: The Empire Strikes Back]]''
+* ''[[Classic Creatures: Return of the Jedi]]''
+* ''[[From Star Wars to Jedi: The Making of a Saga]]''
+* ''[[Empire of Dreams: The Story of the Star Wars Trilogy]]''
+* ''[[Science of Star Wars (miniseries)|Science of Star Wars]]''
+* ''[[Star Wars: The Legacy Revealed|The Legacy Revealed]]''
+* ''[[Star Wars Tech]]''
+
+  |group3 = [[Lego Star Wars|Lego]]
+  |list3  = 
+* ''[[Lego Star Wars: Droid Tales|Droid Tales]]''
+* ''[[Lego Star Wars: The Resistance Rises|The Resistance Rises]]''
+* ''[[Lego Star Wars: The Freemaker Adventures|The Freemaker Adventures]]''
+* ''[[Lego Star Wars: Rebuild the Galaxy|Rebuild the Galaxy]]''
+
+  |group4 = Merchandise
+  |list4  = 
+* Action figures
+** [[Kenner Star Wars action figures|Kenner]]
+*** [[List of Kenner Star Wars action figures|list]]
+** Hasbro
+*** [[Star Wars: The Vintage Collection|Vintage Collection]]
+*** [[Star Wars Transformers|Transformers]]
+* [[Star Wars Pez|Pez]]
+* [[Force Trainer]]
+* [[Shepperton Design Studios]]
+* [[Star Wars trading card|Trading card]]s
+* [[Vinylmation]]
+
+  |group5 = Other
+  |list5  = 
+* [[Star Wars video games|Video games]]
+** [[List of Star Wars video games|list]]
+* [[List of Star Wars books|Books]]
+** [[List of Star Wars reference books|reference books]]
+** ''[[Star Wars Insider]]''
+* [[Star Wars comics|Comics]]
+** [[List of Star Wars comic books|list]]
+** [[Star Wars (manga)|manga]]
+* ''[[Star Wars in other media|Legends]]''
+** [[List of Star Wars Legends characters|characters]]
+** [[Thrawn trilogy|''Thrawn'' trilogy]]
+** ''[[Star Wars: Shadows of the Empire|Shadows of the Empire]]''
+** ''[[Star Wars Galaxies|Galaxies]]''
+** ''[[Star Wars: Knights of the Old Republic|Knights of the Old Republic]]''
+** ''[[Star Wars: The Force Unleashed|The Force Unleashed]]''
+** ''[[Star Wars: The Old Republic|The Old Republic]]''
+* ''[[Star Wars: The High Republic|The High Republic]]''
+}}
+
+|group7 = Production
+|list7  = 
+* [[George Lucas]]
+* [[Lucasfilm]]
+* [[Lists of Star Wars actors|Cast]]
+** [[List of Star Wars film actors|film]]
+** [[List of Star Wars television series actors|television series]]
+* [[Changes in Star Wars re-releases|Changes in film re-releases]]
+** [[Han shot first]]
+* [[List of Star Wars filming locations|Filming locations]]
+* [[Star Wars opening crawl|Opening crawl]]
+* [[List of Star Wars artists|Art]]
+* [[Star Wars sources and analogues|Sources and analogues]]
+** [[Comparison of Star Trek and Star Wars|comparison to ''Star Trek'']]
+* [[List of accolades received by Star Wars films|Accolades]]
+** ''[[List of accolades received by Star Wars: The Force Awakens|The Force Awakens]]''
+* [[Special effects of The Empire Strikes Back|Special effects of ''The Empire Strikes Back'']]
+* ''[[Star Wars: Duel of the Fates|Duel of the Fates]]''
+* ''[[Light & Magic (TV series)|Light & Magic]]''
+
+|group8 = [[Cultural impact of Star Wars|Cultural impact]]
+|list8  = 
+* [[Cultural impact of Star Wars#Fandom, fan films and fan edits|''Star Wars'' fandom]]
+** [[501st Legion]]
+** [[Rebel Legion]]
+*Religion
+** [[Intergalactic Krewe of Chewbacchus|Chewbacchus]]
+** [[Jediism]]
+*** [[Jedi census phenomenon]]
+* [[Star Wars Day|''Star Wars'' Day]]
+*''[[Star Wars and Other Galactic Funk]]''
+*Fan websites
+** [[Wookieepedia]]
+** [[TheForce.Net]]
+* ''[[Spaceballs]]''
+* ''[[Star Wars: Force for Change|Force for Change]]''
+* [[Chewbacca defense]]
+* [[Yoda conditions]]
+* [[Death Star (business)]]
+* [[Strategic Defense Initiative]]
+* [[List of organisms named after the Star Wars series|List of organisms named after the ''Star Wars'' series]]
+* ''[[List of Robot Chicken episodes#Specials|Robot Chicken: Star Wars]]''
+* ''[[Laugh It Up, Fuzzball: The Family Guy Trilogy|The Family Guy Trilogy]]''
+* "[[The Saga Begins]]"
+* ''[[Space Janitors]]''
+{{Navbox|subgroup
+  |group1 = [[The Simpsons Disney+ shorts|''The Simpsons'' Disney+ shorts]]
+  |list1  =
+* ''[[The Force Awakens from Its Nap]]''
+* ''[[Rogue Not Quite One]]''
+* ''[[May the 12th Be with You]]''
+}}
+|below = 
+* {{Icon|Category}} [[:Category:Star Wars|'''Category''']]
+
+}}<noinclude>
+{{documentation}}
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Documentation(view source) (template editor protected)Template:Documentation subpage(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Icon(view source) (template editor protected)Template:Large(view source) (template editor protected)Template:Maroon(view source) (semi-protected)Template:Mbox(view source) (protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Pp-template(view source) (template editor protected)Template:Replace(view source) (protected)Template:Sandbox other(view source) (template editor protected)Template:Star Wars/doc(edit)Template:Template other(view source) (protected)Template:Warning(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Documentation(view source) (template editor protected)Module:Documentation/config(view source) (template editor protected)Module:Documentation/styles.css(view source) (template editor protected)Module:Effective protection expiry(view source) (protected)Module:Effective protection level(view source) (protected)Module:File link(view source) (template editor protected)Module:Icon(view source) (template editor protected)Module:Icon/data(view source) (template editor protected)Module:Message box(view source) (protected)Module:Message box/configuration(view source) (protected)Module:Message box/ombox.css(view source) (protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:Protection banner(view source) (template editor protected)Module:Protection banner/config(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Module:Yesno(view source) (protected)Return toTemplate:Star Wars.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars"

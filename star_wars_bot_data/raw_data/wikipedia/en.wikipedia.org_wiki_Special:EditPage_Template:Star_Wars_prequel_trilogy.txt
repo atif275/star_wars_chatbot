@@ -1,0 +1,102 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+| name      = Star Wars prequel trilogy
+| title     = ''[[Star Wars]]'' [[Star Wars prequel trilogy|prequel trilogy]]
+| state     = {{{state|autocollapse}}}
+| bodyclass = hlist
+
+| group1 = Films
+| list1  = {{navbox|subgroup
+      | group1 = Live-action
+      | list1  =
+* ''[[Star Wars: Episode I – The Phantom Menace|The Phantom Menace]]'' (1999)
+* ''[[Star Wars: Episode II – Attack of the Clones|Attack of the Clones]]'' (2002)
+* ''[[Star Wars: Episode III – Revenge of the Sith|Revenge of the Sith]]'' (2005)
+      | group2 = Animated
+      | list2  =
+* ''[[Star Wars: The Clone Wars (film)|The Clone Wars]]'' (2008)
+}}
+
+| group2 = Series
+| list2  =
+* ''[[Star Wars: Clone Wars (2003 TV series)|Clone Wars]]'' (2003–2005)
+* ''[[Star Wars: The Clone Wars (2008 TV series)|The Clone Wars]]'' (2008–2014, 2020)
+
+| group3 = [[List of Star Wars characters|Characters]]
+| list3  =
+* [[Darth Vader|Anakin Skywalker / Darth Vader]]
+* [[Boba Fett]]
+* [[C-3PO]]
+* [[Chewbacca]]
+* [[Count Dooku|Count Dooku / Darth Tyranus]]
+* [[Darth Maul]]
+* [[Palpatine|Emperor Palpatine / Darth Sidious]]
+* [[General Grievous]]
+* [[Jango Fett]]
+* [[Jar Jar Binks]]
+* [[Mace Windu]]
+* [[Obi-Wan Kenobi]]
+* [[Padmé Amidala|Queen Padmé Amidala]]
+* [[Qui-Gon Jinn]]
+* [[Quinlan Vos]]
+* [[R2-D2]]
+* [[Watto]]
+* [[Yoda]]
+
+| group4 = Novelizations
+| list4  =
+* ''[[Star Wars: Episode I – The Phantom Menace (novel)|The Phantom Menace]]''
+* ''[[Star Wars: Episode II – Attack of the Clones (novel)|Attack of the Clones]]''
+* ''[[Star Wars: Episode III – Revenge of the Sith (novel)|Revenge of the Sith]]''
+* ''[[Star Wars: The Clone Wars (novel)|The Clone Wars]]''
+
+| group5 = Soundtracks
+| list5  =
+* ''[[Star Wars: Episode I – The Phantom Menace (soundtrack)|The Phantom Menace]]''
+** "[[Duel of the Fates]]"
+* ''[[Star Wars: Episode II – Attack of the Clones (soundtrack)|Attack of the Clones]]''
+* ''[[Star Wars: Episode III – Revenge of the Sith (soundtrack)|Revenge of the Sith]]''
+
+| group6 = [[List of Star Wars video games|Video games]]
+| list6  = {{navbox|subgroup
+| group1 = ''Episode I''
+| list1  =
+* ''[[Star Wars: Episode I – The Phantom Menace (video game)|The Phantom Menace]]'' (1999)
+* ''[[Star Wars Episode I: Racer|Racer]]'' (1999)
+* ''[[Star Wars: Racer Arcade|Racer Arcade]]'' (2000)
+* ''[[Star Wars Episode I: Jedi Power Battles|Jedi Power Battles]]'' (2000)
+* ''[[Star Wars Episode I: Battle for Naboo|Battle for Naboo]]'' (2000)
+* ''[[Star Wars Episode I: Obi-Wan's Adventures|Obi-Wan's Adventures]]'' (2000)
+* ''[[Star Wars: Starfighter|Starfighter]]'' (2001)
+* ''[[Star Wars: Obi-Wan|Obi-Wan]]'' (2001)
+* ''[[Star Wars Racer Revenge|Racer Revenge]]'' (2002)
+| group2 = ''Episode II''
+| list2  =
+* ''[[Star Wars: The Clone Wars (video game)|The Clone Wars]]'' (2002)
+* ''[[Star Wars: Episode II – Attack of the Clones (video game)|Attack of the Clones]]'' (2002)
+* ''[[Star Wars: The New Droid Army|The New Droid Army]]'' (2002)
+| group3 = ''Episode III''
+| list3  =
+* ''[[Star Wars: Episode III – Revenge of the Sith (video game)|Revenge of the Sith]]'' (2005)
+| group4 = ''Clone Wars''
+| list4 =
+* ''[[Star Wars: The Clone Wars – Jedi Alliance|Jedi Alliance]]'' (2008)
+* ''[[Star Wars: The Clone Wars – Lightsaber Duels|Lightsaber Duels]]'' (2008)
+* ''[[Star Wars: The Clone Wars – Republic Heroes|Republic Heroes]]'' (2009)
+* ''[[Clone Wars Adventures]]'' (2010)
+* ''[[Lego Star Wars III: The Clone Wars]]'' (2011)
+| group5 = Other
+| list5 =
+* ''[[Star Wars: Pit Droids|Pit Droids]]'' (1999)
+* ''[[Lego Star Wars: The Video Game]]'' (2005)
+}}
+| group7 = Other
+| list7  = 
+* [[Clone Wars (Star Wars)|Clone Wars]]
+* [[Clone troopers]]
+* [[Star Wars Episode I (pinball)|''Episode I'' (pinball)]]
+
+}}<noinclude>
+{{collapsible option}}
+{{DISPLAYTITLE:Template:''Star Wars'' prequel trilogy}}
+[[Category:Star Wars navigational boxes|prequel trilogy]]
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Return toTemplate:Star Wars prequel trilogy.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_prequel_trilogy"

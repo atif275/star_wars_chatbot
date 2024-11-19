@@ -1,0 +1,286 @@
+This article is about the video game. For the series, see Star Wars: X-Wing (video game series).
+This article needs additional citations for verification. Please help improve this article by adding citations to reliable sources. Unsourced material may be challenged and removed.Find sources: "Star Wars: X-Wing" video game – news · newspapers · books · scholar · JSTOR (December 2023) (Learn how and when to remove this message)
+
+
+1993 video game
+1993 video gameStar Wars: X-WingX-Wing's box art depicts a dogfight between several X-wings and TIE fighters.Developer(s)Totally GamesPublisher(s)NA: LucasArts[3]EU: U.S. GoldDesigner(s)Lawrence HollandEdward KilhamComposer(s)Peter McConnellSeriesStar Wars: X-WingPlatform(s)MS-DOS, Macintosh, WindowsReleaseMarch 4, 1993[citation needed][a][1][2]Genre(s)Space simulationMode(s)Single-player
+Star Wars: X-Wing is a space simulation video game, the first of the X-Wing combat flight simulation games series. The player's character flies starfighters, including the X-wing, for the Rebel Alliance. The narrative precedes and parallels the events of Star Wars Episode IV: A New Hope.
+Designed by Lawrence Holland and Edward Kilham's Totally Games for LucasArts, X-Wing is one of the first games to use 3D polygon graphics for spaceships and the first non-adventure game to use the iMUSE music system. The game was updated and re-released several times, and was followed by three sequels. X-Wing became a best-seller with critical acclaim.
+
+
+Plot[edit]
+Players take the role of a Rebel pilot fighting the Galactic Empire before and during the climactic battle of Star Wars: A New Hope, the film series debut. The story consists of three tours of duty of 12 to 14 operations each; although the tours can be played out of order, operations within each tour are played linearly. Briefings, cutscenes, and in-flight messages advance the plot. A limited edition of the game was packaged with a 96-page novella, The Farlander Papers by Rusel DeMaria, that provides story information. The novella, later made part of Prima Publishing's strategy guide, presents a pilot name Keyan Farlander as the player's character for most of the operations.[4]
+Progress through the game depends on fulfilling each operation's primary objectives; if the player fails an operation, it can be reattempted. The initial game's storyline concludes with the player flying as Luke Skywalker in his attack against the Death Star. Two expansion packs extend the story beyond the events in A New Hope, up to the establishment of the Rebel base depicted at the beginning of The Empire Strikes Back.
+
+Gameplay[edit]
+A TIE fighter fires past the player's X-wing during the fourth operation of the first tour of duty. The TIE fighter model consists of 3D polygons; most previous simulators use bitmapped images instead. The bars over the "ELS" text (right-center) indicate the player's power allocations to engines, lasers, and shields.
+After choosing a pilot file to play with, the player is presented with a "concourse" aboard the Mon Calamari Star Cruiser Independence. From here, the player can choose between flying in a proving ground, historical simulator, or tour of duty. In the proving ground, the player maneuvers a starfighter through a series of gates within a time limit. The historical simulator depicts missions not tied to the main storyline. The game's plot is advanced through tour of duty operations. When the player completes a tour of duty operation, it becomes available for replay in the historical simulator. In addition to the flight options, players can access a technical room that shows images of the game's spacecraft, and a film room for reviewing recorded flight data.
+As a space flight simulator game, X-Wing puts the player at the controls of various starfighters in space combat against enemy spacecraft. Drawing some influence from Star Raiders (1979),[5] the game is played in first-person from inside the cockpit. The initial game offered pilotable A-wing, X-wing, and Y-wing craft; the B-Wing expansion adds the B-wing as a playable vehicle.
+All flight takes place in space; the player does not encounter gravity or atmospheric effects. The starfighters are equipped with recharging laser weapons and limited warheads. The player controls power allocation between lasers, deflector shields, and engines. Charging the lasers and shields slows the player's craft, giving effective power management an important role in gameplay.[6] The player can toggle the firing mode (separate or linked) of each weapon type, and balance the shields forward, aft, or evenly.
+Missions types include dogfights, escorting or disabling other vessels, convoy attacks, and strikes on capital ships. During missions, the player can send orders to friendly craft. In the original floppy disk version, the player can assign other saved pilot profiles to be his or her wingman; the higher the rank of the saved profile, the better the computer-controlled wingman would perform. This was removed from subsequent releases.
+The player earns points for each tour of duty mission by completing objectives and destroying enemy spacecraft. Medals and ranks are awarded for campaign progress; if the player dies in combat, his or her score and awards are lost, but campaign progress is preserved.
+
+Development[edit]
+Until 1992, Broderbund held the license for Star Wars computer games.[7] When the license reverted to LucasArts, designer Lawrence Holland decided to develop a Star Wars game to take advantage of his prior experience developing World War II air combat simulators.[7] X-Wing's game engine is one of the first to use higher-detailed 3D polygonal graphics, rather than bitmap sprites.[1]
+The game's MIDI musical score includes pieces from John Williams's Star Wars score in addition to original compositions. X-Wing is the first non-adventure game to use the iMUSE (Interactive MUsic Streaming Engine), although the system's level of interactivity is reduced from previous iterations. For X-Wing, iMUSE provides musical cues in response to in-game events, such as the arrival of friendly or hostile ships. Music designers Michael Land, Clint Bajakian, and Peter McConnell used familiar elements of Williams's music to create these cues. The musical cues were designed to blend seamlessly with the rest of the in-game music soundtrack.[8]
+
+Cast[edit]
+Clive Revill as Dodonna (voice)
+Erik Bauersfeld as Ackbar (voice)
+Nick Jameson as Moff Tarkin (voice)
+Clint Bajakian as Darth Vader (voice)
+C. Andrew Nelson as Luke Skywalker (voice)
+Release[edit]
+TIE bombers fly toward a Mon Calamari Star Cruiser in the 1998 release. This version updated the game engine to that of X-Wing vs. TIE Fighter, introducing 3D-accelerated graphics and higher-resolution cockpits. It replaced the dynamic MIDI soundtrack with looped audio of John Williams's orchestral Star Wars soundtrack.
+X-Wing was originally released on floppy disks in February 1993. Later that year, LucasArts released the Imperial Pursuit and B-Wing expansion packs on floppy disk.  A sixth tour of duty, set during the Rebel Alliance's time at Echo Base, was planned but never produced; the medals case of the game was also designed to hold a sixth campaign ribbon row and medal.  Some of the material for the sixth tour of duty was later incorporated into the X-Wing special edition and also the later game TIE Fighter.[9]
+LucasArts released the TIE Fighter space combat simulator in 1994. That year, it released the Collector's CD-ROM Edition of X-Wing. This edition runs on the TIE Fighter game engine, based on the X-Wing engine. The newer engine supports Gouraud shading and other rendering enhancements. The Collector's CD-ROM Edition includes the base game, both expansions, some adjustments to missions, redesigned cutscenes, bonus missions, and voiceovers for the mission briefings and in-game radio messages. Erik Bauersfeld reprised Admiral Ackbar from Return of the Jedi. Clive Revill, who voiced Emperor Palpatine in The Empire Strikes Back (pre-2004 version), portrayed Admiral Dodonna. The floppy disk version could be redeemed for a fee to LucasArts, and be upgraded to Gold Edition of the CD-ROM version, with a golden CD-ROM and a free gift.
+In 1998, LucasArts released the X-Wing Collector Series Edition. This product again changed the game engine, this time to the engine behind X-Wing vs. TIE Fighter. This update added 3D hardware acceleration and texture mapping to the game engine, and further changed some of the visuals before and during operation briefings. The game was designed to run under Windows 9x rather than DOS. Additionally, the MIDI-based iMUSE soundtrack was replaced with looping Red Book audio recordings of the Star Wars score.
+On October 28, 2014, X-Wing and TIE Fighter were released for download online for the first time. The original MS-DOS and Windows editions were updated for modern PCs.[10]
+
+Reception[edit]
+ReceptionReview scoresPublicationScoreAllGame[21]Computer Gaming World[11]Next Generation[12]MacUser(Collector's CD-ROM) [13]AwardsPublicationAwardNext Generation#23 Top 100 Games of All Time[14]Computer Gaming World1993 Simulation of the Year[15]Electronic EntertainmentBest Game of 1993[16]Origins AwardBest Fantasy or Science Fiction Computer Game of 1993[17]PC Gamer US#5 Top 40: The Best Games of All Time[18]PC Gamer UK#2 Top 50 PC Games of All Time[19]PC Gamer US1994 Best CD-ROM Enhancement[20]
+Star Wars: X-Wing became a commercial hit that surpassed the predictions of LucasArts. Its launch shipment of 100,000 units sold out during its debut weekend; nearly 500,000 units in total were ordered by retailers by December 1993.[22]
+X-Wing, which one author later stated "skillfully captured the feel" of the Star Wars films,[7] was a best-seller in 1993.[1] In its 1992 preview of the game, Computer Gaming World wrote that the developers "are taking aim at Chris Roberts and his megahit Wing Commander series".[23] The magazine said in its 1993 review that some of the missions were imbalanced, and criticized the need to identify and execute precise "solutions" to them. It praised the flight model as "excellently executed and a joy to play", however, and concluded "I enjoyed the experience tremendously" and looked forward to expansion disks and sequels.[24] A 1994 survey in the magazine later gave the game four stars out of five, stating that it was "A superb rendition of the Star Wars universe, albeit victory conditions in the scenarios are a bit too structured and rigid".[11] Compute! said X-Wing succeeds at being "the first authentic space-combat simulator", comparing it favorably to the contemporaneous Wing Commander, while calling the game's rigid structure with no margin for error, "controversial".[25] A reviewer for Next Generation said X-Wing "was a deserved, runaway hit", and scored the Macintosh conversion four out of five stars. He praised the updating of the graphics with texture mapping, light sourcing, and higher resolution, as well as the inclusion of the Imperial Pursuit and B-Wing expansion packs. He criticized that the game's infamously rigid difficulty had not been fixed in the Macintosh version, but found it an overall welcome port of an outstanding game.[12] In the following month's issue, Next Generation ranked X-Wing and Star Wars: TIE Fighter collectively as number 23 on their "Top 100 Games of All Time".[14]
+In 1994 Computer Gaming World stated that B-Wing was a better value than Imperial Pursuit but "To the avid X-Wing disciple both expansion disks should be considered must-buy products".[26]
+X-Wing was named the best "general simulation" of 1993 by Computer Games Strategy Plus.[27] It also received awards for "Simulation of the Year" from Computer Gaming World (with World Circuit),[15] "Best Simulation of 1993" from Computer Game Review, and "Best Game of 1993" from Electronic Entertainment.[16] In 1994 X-Wing won the Origins Award for "Best Fantasy or Science Fiction Computer Game of 1993",[17] and PC Gamer US named X-Wing the 5th best computer game ever. The editors wrote, "For high-tech dog-fighting action, nothing can touch X-Wing."[18] That year PC Gamer UK named it the second best computer game of all time, calling it "the only game of its type that we constantly find ourselves coming back to".[19] In 1995 PC Gamer US presented X-Wing Collector's CD-ROM with its 1994 "Best CD-ROM Enhancement" award. The editors wrote, "This is enhancement above and beyond the call of duty, and sets the new standard by which all future CD editions will be judged."[20] The Collector's CD-ROM was also named one of the top 50 CD-ROMs of 1996 by MacUser.[28]
+GameSpot called X-Wing "one of the best" Star Wars games and an example of how immersive a game can be; they specifically praised the game's graphics, attention to detail, audio, and story.[29] The Keyan Farlander character later appears in two New Jedi Order books, and Hasbro in 2008 created a Keyan Farlander action figure.[4] He is a B-Wing pilot in the Star Wars: X-Wing [30] and Star Wars: Armada[31] miniatures games produced by Fantasy Flight Games. Game Informer ranked the game 42nd on the top 100 games of all time praising the graphics and game speed[32]
+
+Notes[edit]
+
+
+^ March 4 is the retail date[citation needed] but LucasArts had fulfilled direct mail orders since late February.[citation needed]
+
+
+References[edit]
+
+
+^ a b c "LucasArts Entertainment Company: 20th Anniversary (Part Two: The Classics, 1990–1994)". LucasArts.com. June 23, 2006. Archived from the original on June 23, 2006. Retrieved April 23, 2013.
+
+^ "X-Wing". Toronto Star. p. 17. Retrieved December 10, 2023. Take control of the X-Wing Starfighter and experience the incredible realism of polygon graphics and bitmapped special effects...Out Now.
+
+^ "GOG.com".
+
+^ a b Hidalgo, Pablo (2012). The Essential Reader's Companion. Del Rey Books. p. 196. ISBN 978-0-345-51119-5. Retrieved April 23, 2013.
+
+^ Dillon, Roberto (2011). "Games That Pushed Boundaries I". The Golden Age of Video Games: The Birth of a Multi-billion Dollar Industry. Taylor and Francis Group, LLC. p. 60. ISBN 978-1-4398-7323-6. Retrieved April 23, 2013.
+
+^ "Retro Game Review: X-Wing". August 26, 2011. Retrieved April 24, 2013.
+
+^ a b c Bakie, Rober T. (2010). "A Brief History of Video Games". In Rabin, Steve (ed.). Introduction to Game Development: Second Edition (2nd ed.). Cengage Learning. p. 34. ISBN 978-1-58450-679-9. Retrieved April 23, 2013.
+
+^ Strank, Willem (2013). "The Legacy of iMuse: Interactive Video Game Music in the 1990s". In Moormann, Peter (ed.). Music and Game: Perspectives on a Popular Alliance. Berlin: Springer Fachmedien Wiesbaden. pp. 87–88. ISBN 978-3-531-17409-9. Retrieved April 23, 2013.
+
+^ "Tie Fighter Released", LucasArts, The Adventurer, Volume VII (Winter 1994)
+
+^ McWhertor, Michael (October 27, 2014). "Classic Star Wars X-Wing and TIE Fighter games are getting digital re-release". Polygon. Retrieved October 28, 2014.
+
+^ a b Brooks, M. Evan (May 1994). "Never Trust A Gazfluvian Flingschnogger!". Computer Gaming World. pp. 42–58.
+
+^ a b "X-Wing". Next Generation. No. 20. Imagine Media. August 1996. p. 101.
+
+^ LeVitus, Bob (August 1996). "The Game Room". MacUser. Archived from the original on February 21, 2001.
+
+^ a b "Top 100 Games of All Time". Next Generation. No. 21. Imagine Media. September 1996. p. 63.
+
+^ a b "Computer Gaming World's Game of the Year Awards". Computer Gaming World. October 1993. pp. 70–74. Retrieved March 25, 2016.
+
+^ a b "Fact Sheet". Totally Games. Retrieved April 23, 2013.
+
+^ a b "1993 - Academy of Adventure Gaming Arts and Design". originsgamefair.com. Archived from the original on May 7, 2008. Retrieved June 30, 2008.
+
+^ a b Staff (August 1994). "PC Gamer Top 40: The Best Games of All Time". PC Gamer US (3): 32–42.
+
+^ a b Staff (April 1994). "The PC Gamer Top 50 PC Games of All Time". PC Gamer UK. No. 5. pp. 43–56.
+
+^ a b Staff (March 1995). "The First Annual PC Gamer Awards". PC Gamer. 2 (3): 44, 45, 47, 48, 51.
+
+^ "Star Wars: X-Wing Review". Archived from the original on November 15, 2014.
+
+^ Cooper, James Paul (April 1994). "From A Train to Zork: The Business of Game Distribution" (PDF). Game Developer (1): 34.
+
+^ Emrich, Alan (October 1992). "Flying the Rebel Alphabet in an X-Wing". Computer Gaming World. p. 80. Retrieved July 4, 2014.
+
+^ Lombardi, Chris A. (June 1993). "The Universe of LucasArts' X-Wing". Computer Gaming World. p. 76. Retrieved July 7, 2014.
+
+^ May, Scott A. (August 1993). "X-Wing". Compute!. 15 (8): 80. ISSN 0194-357X.
+
+^ James, Jeff (February 1994). "The Expanding Universe Of X-Wing". Computer Gaming World. p. 52.
+
+^ Bauman, Steve (November 2000). "A Decade of Gaming; Award Winners of 1993". Computer Games Magazine (120): 58.
+
+^ The Editors of MacUser (December 1996). "MacUser's 1996 Top 50 CD-ROMs". Games. Archived from the original on June 5, 2000.
+
+^ "GameSpot's History of Star Wars Games". CBS Interactive. Retrieved April 23, 2013.
+
+^ B-Wing Expanded: A Preview of the Rebel Aces Expansion Pack for X-Wing by Fantasy Flight Games
+
+^ "Lead the Fighter Attack".
+
+^ Cork, Jeff. "Game Informer's Top 100 Games Of All Time (Circa Issue 100)". Game Informer. Archived from the original on July 13, 2012. Retrieved November 30, 2020.
+
+
+External links[edit]
+Star Wars: X-Wing on Wookieepedia, a Star Wars wiki
+Star Wars: X-Wing at MobyGames
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_X-Wing_(video_game)&oldid=1251014776"

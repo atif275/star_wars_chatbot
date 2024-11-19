@@ -1,0 +1,1248 @@
+Video games based on the Star Wars franchise
+For the list of games based on Star Wars, see List of Star Wars video games.
+Video game seriesStar WarsGenre(s)Predominantly actionaction-adventureDeveloper(s)
+1981–1985:
+Parker BrothersAtari, Inc.Imagic
+
+
+1987–1995:
+Vektor GrafixNamcoLucasArtsBeam SoftwareNMS SoftwareTiertexSoftware ToolworksRealtime AssociatesTotally Games
+
+
+1996–1998:
+LucasArtsFactor 5
+
+
+2000–2005:
+LucasArtsFactor 5HotGenBioWareCoolhand Int.Ronin EntertainmentRaven SoftwareVicarious VisionsPandemic StudiosSony Online Ent.Electronic ArtsRainbow StudiosEnsemble StudiosObsidian Ent.The CollectiveUbisoft MontrealMagellan InteractiveTraveller's TalesGriptonite GamesAmaze Ent.
+
+
+2006–2019:
+Sony Online Ent.Electronic ArtsPetroglyph GamesLucasArtsKrome Studiosn-SpaceUniversomoAspyr MediaRed Fly StudioRebellion Dev.BioWareTT FusionTraveller's TalesRovio EntertainmentExient Ent.KabamEA DICERespawn Entertainment
+Publisher(s)
+1981–1985:
+Parker BrothersSinclair ResearchAtari Inc.
+
+
+1987–1995:
+DomarkNamcoVictor / JVCCapcomNintendoU.S. GoldUbisoftKixxTec ToySculptured SoftwareTHQBlack Pearl
+
+
+1996–1998:
+LucasArtsNintendo
+
+
+2000–2005:
+LucasArtsNintendoTHQActivisionActivision BlizzardUbisoftElectronic ArtsTHQ WirelessAspyrEidos InteractiveFeral Interactive
+
+
+2006–2019:
+Feral InteractiveTHQ WirelessActivisionElectronic ArtsRovio EntertainmentDisney Int. StudiosWB Int. Ent.
+
+
+2020–present:
+Electronic ArtsMotive StudiosWB Int. Ent.Traveller's Tales
+Platform(s)Apple IIAtari 2600FamicomNESSuper NESNintendo 64Master SystemDreamcastGame GearGameCubeMS-DOSWindowsMac OSmacOSPlayStation 1PlayStation 2PlayStation 3PlayStation 4PlayStation 5PlayStation PortableXboxXbox 360Xbox OneXbox Series X/SWiiWii UGame BoyGame Boy ColorGame Boy AdvanceNintendo DSiOSAndroidNintendo SwitchFirst releaseStar Wars: The Empire Strikes Back1982 (1982)Latest releaseStar Wars Jedi: Survivor2023 (2023)Parent seriesStar Wars
+Over one hundred video games based on the Star Wars franchise have been released,[1] dating back to some of the earliest home consoles. Some are based directly on films while others rely heavily on the Star Wars Expanded Universe.
+Star Wars games have gone through three significant development eras: early licensed games (1979–1993), games developed after the creation of LucasArts (1993–2013), and games created after the closure of LucasArts (2014–present), which are currently licensed to Electronic Arts, and include an EA Star Wars logo.
+The first Star Wars games were developed by a variety of companies after Star Wars creator George Lucas licensed the rights to Star Wars video games; several of these games were released under the “Lucasfilm Games” banner. Early licensed games, released during the 8-bit and 16-bit eras of gaming, barely featured any kind of narrative, and many were action titles that either retold the stories of the original trilogy (1977–1983) or focused on a single scene of a film.
+Later on, Lucas took interest in the increasing success of the video game market, and decided to create his own video game development company, LucasArts, so he could have more creative control over the games and their narratives. During this era, graphics evolved enough for games to be able to tell complex narratives, leading to games that featured more advanced retellings of the stories of the films, with voice-overs and CGI cut scenes, as well as original titles with new narratives that were set in the same continuity as the films. After The Walt Disney Company's purchase of Lucasfilm in 2012 and the closure of LucasArts the following year, the games developed during the first two eras were discarded from the canon in 2014 and reassigned to the non-canonical Star Wars Legends label.
+Following LucasArts' closure, the rights to produce Star Wars video games were reassigned solely to Electronic Arts. Games published during this era are considered canonical to the franchise, and have featured more influence from the Lucasfilm Story Group, responsible for managing aspects of Star Wars canon. The EA Star Wars license had been set to expire in 2023, but in 2021, Lucasarts announced new partnerships for others to produce Star Wars and other Lucasfilm games alongside Electronic Arts.
+Although many hobbyists and independent game developers have created freeware games based on the Star Wars movie series and brand, this page lists only the games that have been developed or published by LucasArts, or officially licensed by Lucasfilm.
+As of 2020, there have been over 90 million copies of Star Wars games sold.[2]
+
+
+Early licensed games (1979–1993)[edit]
+Main article: List of Star Wars video games
+In 1978, Apple Computer produced an unlicensed Star Wars game on cassette tape for its Apple II. As a "space pilot trainee", the player destroys TIE fighters using a first-person heads-up display.[3][4] The first video game cartridge bearing the name Star Wars appeared that year on the RCA Studio II clones Sheen M1200 and Mustang Telespiel Computer.[5]
+
+The Star Wars Electronic Battle Command electronic game
+The first official licensed Star Wars electronic game was Kenner's 1979 table-top Star Wars Electronic Battle Command.[6] The game had three levels of play (basic, intermediate, and advanced). Players took turns examining star systems with the aim of avoiding black holes, locating enemies, and searching for MAGNA, "the FORCE-giving star". The game was billed as "the most exciting computer game you will ever play".[7]
+
+The original trilogy[edit]
+Licensed releases for the Atari 2600 began with The Empire Strikes Back (1982) in which the player piloted a snowspeeder during the Battle of Hoth, destroying AT-AT walkers. Several other games appeared, such as Return of the Jedi: Death Star Battle (1983), where the player controlled the Millennium Falcon in a mission to destroy the second Death Star, and Jedi Arena (1983), the first game to attempt to simulate a lightsaber battle (in this case, clearly inspired by the Star Wars scene, where Luke Skywalker trains with a seeker). In 1983, the Star Wars arcade game was released by Atari based on the 1977 film. In this game (featuring color vector graphics and the first ever digitized speech from a film) the player enters the seat of Luke's Red Five X-Wing fighter, battles waves of TIE fighters led by Darth Vader, weaves through towers across the surface of the Death Star, and plummets through the battle station's trench in an attempt to destroy it. The sequel for the game, The Empire Strikes Back, used the same technology to re-create scenes from the second film, including battles with AT-AT walkers and an asteroid field.
+In 1987, UK software publisher Domark released several 8-bit versions of the Star Wars vector arcade game, followed by similar conversions in 1988 of The Empire Strikes Back machine. In 1987, Namco developed a Star Wars game for the Nintendo Family Computer (Famicom) for the Japanese market exclusively, based on the 1977 film, but with several liberties taken with its storyline.
+In 1991, the platform game Star Wars was released for the Nintendo Entertainment System, Master System, Game Boy and Game Gear, and one year later, Star Wars: The Empire Strikes Back covered the plotline of the fifth episode of the saga. Also in 1992, Super Star Wars was released for the SNES, followed by the remaining games in the trilogy: Super Star Wars: The Empire Strikes Back (1993) and Super Star Wars: Return of the Jedi (1994), the latter also receiving conversions for the Game Boy and Game Gear in 1995.
+The following is a list of Star Wars games that are based on the feature films, developed during this development era:
+
+Episode IV: A New Hope[edit]
+Star Wars (1983–88) - Arcade
+Re-released for: Atari 2600, Atari 5200, Commodore 64, Atari 8-bit computers, ColecoVision, BBC Micro, ZX Spectrum,[Acorn Electron, Amstrad CPC, Atari ST, Apple II, MS-DOS, Mac,[Amiga.
+Death Star Interceptor (1984/85, System 3 Software Ltd) (unlicensed) - Commodore 64, ZX Spectrum[8]
+Star Wars (1987) - Famicom
+Star Wars: Attack on the Death Star (1991) - PC-98, X68000
+Star Wars (1991–93) - NES, Game Boy, Master System,[Game Gear
+Super Star Wars (1992, the first game in the Super Star Wars trilogy) -Super NES
+Re-released for: Wii Virtual Console, PS5, Vita]
+Star Wars Arcade (1993) - Arcade
+Re-released for: 32X
+Episode V: The Empire Strikes Back[edit]
+Star Wars: The Empire Strikes Back (1982) - Atari 2600, Intellivision
+Star Wars: The Empire Strikes Back (1985/88) - Arcade
+Re-released for: BBC Micro, Commodore 64, ZX Spectrum, Amstrad CPC, Amiga, Atari.
+Star Wars: The Empire Strikes Back (1992) - NES, Game Boy
+Super Star Wars: The Empire Strikes Back (1993, the second game in the Super Star Wars trilogy) - SNES
+Re-released for: Wii Virtual Console
+Episode VI: Return of the Jedi[edit]
+Star Wars: Return of the Jedi – Death Star Battle (1983/84) - Atari 2600, Atari 8-bit family, Atari 5200, ZX Spectrum
+Star Wars: Return of the Jedi (1984/88) - Arcade, BBC Micro, Commodore 64, ZX Spectrum, Amstrad CPC, Amiga, Atari ST, GameCube
+Super Star Wars: Return of the Jedi (1994, the third game in the Super Star Wars trilogy) - SNES, Game Boy, Game Gear
+Re-released for: Wii Virtual Console
+Canceled: Star Wars: Return of the Jedi – Ewok Adventure - Atari 2600 (unreleased)
+Stand-alone titles[edit]
+1980s[edit]
+Star Wars: Jedi Arena (1983) - Atari 2600
+Re-released for: Mobile (2005)[9]
+Star Wars: Droids (1988) - Amstrad CPC, ZX Spectrum – based on the Star Wars: Droids series
+LucasArts and modern self-published games (1993–2013)[edit]
+Main article: LucasArts
+In the early 1980s George Lucas decided to invest in videogames. So through Lucasfilm, Lucas started his own video game company, which he named LucasArts. However, since Lucas had already licensed the rights to develop Star Wars games, the company instead developed original adventure games and World War II flight combat games. LucasArts regained the rights to develop Star Wars games in 1993, at that point the videogame company put their previous experience in flight simulators to use, and released a Star Wars: X-Wing, the first self-published Star Wars video game and the first space flight simulation based on the franchise.[10]
+
+The Phantom Menace[edit]
+Star Wars: Episode I – The Phantom Menace (1999) - Windows, PlayStation
+Star Wars: Episode I (1999) - Pinball
+Star Wars Episode I: Racer (1999) – Windows, Mac, Dreamcast, Nintendo 64, Game Boy Color
+Re-released for: Nintendo Switch (2020), PlayStation 4 (2020), and Xbox One (2020)
+Star Wars: Racer Arcade (2000) – Arcade
+Star Wars Episode I: Jedi Power Battles (2000/01) - PlayStation, Dreamcast, Game Boy Advance
+Star Wars Episode I: Battle for Naboo (2000/01) - Nintendo 64, Windows
+Star Wars Episode I: Obi-Wan's Adventures (2000) - Game Boy Color
+Star Wars: Starfighter (2001) – Windows, PlayStation 2, Xbox, Arcade
+Star Wars: Starfighter Special Edition (2001) Xbox
+Star Wars: Starfighter (2003) Arcade[11]
+Star Wars: Obi-Wan (2001) - Xbox
+After the release of Episode I in theaters in 1999, games from the prequel trilogy were released for most major platforms. The first releases were video game adaptation (action-adventure) and Star Wars Episode I: Racer, based on the podracing sequence in movie. Others, including Battle for Naboo and Jedi Power Battles, were released, but with little success. The first strategic game in the Star Wars expanded universe was titled Star Wars: Rebellion and broke new ground in that it incorporated ships and planets not found in the original canon, such as the Rebel Assault Frigate and the Bulwark Cruiser. But for all its ground-breaking new looks, it was not as successful as would have been hoped. The second strategic title, Star Wars: Force Commander was also released, but failed to keep up with other RTS games, since it was more focused on battling (with no resource gathering) and used a primitive 3D engine. About a decade later, resource gathering lost popularity in favor of faster-paced combat-centric RTS games.
+
+Attack of the Clones[edit]
+Star Wars: Jedi Starfighter (2002) PlayStation 2, Xbox
+Star Wars: The Clone Wars (2002) (Action) PlayStation 2, GameCube, Xbox
+Star Wars: Episode II – Attack of the Clones (2002) - Game Boy Advance
+Star Wars: The New Droid Army (2002) - Game Boy Advance
+In 2002, Attack of the Clones premiered in theaters, and another wave of Star Wars based games, including The Clone Wars, Star Wars Racer Revenge, and Bounty Hunter were released, this time focusing on events and characters from Attack of the Clones such as bounty hunter Jango Fett and the Clone Wars.
+Star Wars: Jedi Starfighter was released, allowing the player to be a Jedi Master flying a Jedi starfighter. A third RTS game with a much more conventional approach to the genre's norms and using the Age of Kings engine, Star Wars: Galactic Battlegrounds, offered a better alternative to those seeking strategy in the Star Wars universe.
+
+Revenge of the Sith[edit]
+Star Wars: Episode III – Revenge of the Sith (2005) - PlayStation 2, Xbox
+Handheld and mobile: Nintendo DS, Game Boy Advance, Mobile[12]
+Adjoining the release of Revenge of the Sith, a video game adaptation (action) was also released close to the premiere, with various degrees of success. Star Wars: Republic Commando was also released in 2005.
+
+Star Wars: The Clone Wars animated series[edit]
+Star Wars: The Clone Wars – Lightsaber Duels (2008) - Wii
+Star Wars: The Clone Wars – Jedi Alliance (2008) - Nintendo DS
+Star Wars: The Clone Wars – Republic Heroes (2009) - Windows, PlayStation 2, Nintendo DS, PlayStation Portable, Xbox 360, PlayStation 3, Wii
+Clone Wars Adventures (2010) - Windows, Mac (Shutdown)
+Legends franchises[edit]
+Formerly known as Star Wars Expanded Universe, this continuity was renamed into Legends in 2014 and all media based on them, including video games, ceased to be canon. The X-Wing series marked the start of the Star Wars games moving away from remaking the official films and began to focus more on the Expanded Universe. Other titles were published or licensed by LucasArts, such as The Software Toolworks's Star Wars Chess who also used the first "multimedia explosion" to release Rebel Assault (1993), which used FMV and photos extensively.
+The 1996 Nintendo 64 title Star Wars: Shadows of the Empire was part of a LucasArts attempt to create a story between The Empire Strikes Back and Return of Jedi, putting the player in control of mercenary Dash Rendar. Shadows of the Empire featured fan-favorite parts from the Super Star Wars line, such as another reenactment of the Battle of Hoth, piloting a snowspeeder and tying a cable around AT-ATs legs. After the original trilogy was re-released as the "Special Editions" in 1997, LucasArts published other titles, including Star Wars: Yoda Stories and Star Wars Monopoly, as well as a Star Wars-themed fighting game, Star Wars: Masters of Teräs Käsi.
+
+X-Wing[edit]
+Main article: Star Wars: X-Wing (video game series)
+Space simulation
+Star Wars: X-Wing (1993) - DOS, Macintosh
+Expansion(s): Imperial Pursuit (1993) and B-Wing (1993)
+Compilation: X-Wing (Collector's CD-ROM) (1994)
+Star Wars: TIE Fighter (1994) - DOS, Macintosh
+Expansion(s): Defender of the Empire (1994)
+Compilation: TIE Fighter (Collector's CD-ROM) (1995)
+Star Wars: X-Wing vs. TIE Fighter (1997) - Windows
+Expansions: Balance of Power Campaigns (1997), and Flight School (1998)
+Star Wars: X-Wing Alliance (1999) - Windows
+Star Wars: X-Wing was one of the best-selling games of 1993, and established the beginning of the X-Wing computer game series, which garnered numerous awards and recognition. Star Wars: X-Wing was followed by several sequels and expansions, such as Star Wars: TIE Fighter, Star Wars: X-Wing vs. TIE Fighter, and Star Wars: X-Wing Alliance.[10]
+
+Rebel Assault[edit]
+Rail shooter
+Star Wars: Rebel Assault (1993) DOS, Mac, Sega CD, 3DO
+Star Wars: Rebel Assault II: The Hidden Empire (1995) DOS, PlayStation, Mac
+Jedi Knight[edit]
+Main article: Star Wars: Jedi Knight (series)
+First-person shooter
+Star Wars: Dark Forces (1995) DOS, Mac, PlayStation
+Star Wars Jedi Knight: Dark Forces II (1997) Windows
+Expansion(s): Star Wars Jedi Knight: Mysteries of the Sith (1998) Windows
+Star Wars Jedi Knight II: Jedi Outcast (2002) Windows, Mac, Xbox, GameCube
+Star Wars Jedi Knight: Jedi Academy (2003) Windows, Mac, Xbox
+The first step towards modern games was done with 1995's Dark Forces, the first Star Wars first-person shooter video game.[13] A hybrid adventure game incorporating puzzles and strategy,[14] it featured new gameplay features and graphical elements not then common in other games, made possible by LucasArts' custom-designed game engine, called the Jedi.[13][14][15][16][17][18] The game was well received and well reviewed,[19][20][21] the game put the player in the role of Kyle Katarn, who would later appear in multiple games, novels, and comics.[22] After the Special Edition original trilogy re-release in 1997, LucasArts published Star Wars Jedi Knight: Dark Forces II, then Star Wars Jedi Knight: Mysteries of the Sith released in 1999. In 2002, its sequel Jedi Outcast was released and gave players the first chance to experience advanced lightsaber duels, and it also detached itself from the usual idea of movie tie-ins. One year later, the last game in the Jedi Knight series, Jedi Academy was released. Katarn is a former Imperial stormtrooper who joins the Rebellion and ultimately becomes a Jedi,[13][23][24] a plot arc similar to that of Finn in the 2015 film The Force Awakens.[25]
+
+Rogue Squadron[edit]
+Main article: Star Wars: Rogue Squadron (series)
+Action/Space simulation
+Star Wars: Rogue Squadron (1998) Windows, Nintendo 64
+Star Wars Rogue Squadron II: Rogue Leader (2001) GameCube
+Star Wars Rogue Squadron III: Rebel Strike (2003) GameCube
+Note: The co-op campaign of Star Wars Rogue Squadron III: Rebel Strike, is composed of all the missions of the single player campaign of the previous game, Rogue Leader (except for two missions which are not included), and such missions can only be played in multiplayer, and can not be played in single-player.[26] Additionally as a bonus, the game includes the Arcade games of Star Wars, The Empire Strikes Back, and Return of the Jedi.[27]
+Star Wars Racer[edit]
+Racing video game
+Star Wars Episode I: Racer (1999) Windows, Mac, Dreamcast, Nintendo 64
+Handheld: Game Boy Color
+Star Wars: Racer Arcade (2000) Arcade
+Star Wars Racer Revenge (2002) PlayStation 2
+Re-released for: PlayStation Store (2015), PlayStation 4 (2019)
+Racer-related title:
+Star Wars: Super Bombad Racing (2001) PlayStation 2
+Galactic Battlegrounds[edit]
+Real-time strategy
+Star Wars: Galactic Battlegrounds (2001) Windows, Mac
+Expansion(s): Star Wars: Galactic Battlegrounds: Clone Campaigns (2002) Windows, Mac
+Starfighter[edit]
+Action/Space simulation
+Star Wars: Starfighter (2001) Windows, PlayStation 2
+Star Wars: Starfighter Special Edition (2001) Xbox
+Star Wars: Starfighter (2003) Arcade[28]
+Star Wars: Jedi Starfighter (2002) Xbox, PlayStation 2
+Knights of the Old Republic[edit]
+Main article: Star Wars: Knights of the Old Republic (series)
+Role-playing game/Massively multiplayer online role-playing game
+Star Wars: Knights of the Old Republic (2003) Windows, Xbox, Mac, iOS, Android
+Star Wars: Knights of the Old Republic II: The Sith Lords (2004) Windows, Xbox, Mac
+Star Wars: The Old Republic (2011) (MMORPG) Windows
+Expansion(s): Rise of the Hutt Cartel (2013), Galactic Starfighter (2014), Galactic Strongholds (2014), Shadow of Revan (2014), Knights of the Fallen Empire (2015), Knights of the Eternal Throne (2016), Onslaught (2019) and Legacy of the Sith (2021)
+Star Wars: Knights of the Old Republic Remake (TBA) PlayStation 5, Windows
+Canceled: Star Wars: Knights of the Old Republic III Windows, Xbox
+Mobile: Star Wars Knights of the Old Republic (2013) iOS, Android
+In 2003, Knights of the Old Republic, a BioWare RPG that debuted on the Microsoft Xbox and PC. Knights (also known as KotOR among fans) was critically acclaimed, even winning "Game of the Year" at the Game Developers Choice Awards, (along with many other critics) in 2003. Knights of the Old Republic II: The Sith Lords was developed by Obsidian Entertainment and released in 2004. The Sith Lords was praised for its cerebral writing and moral ambiguity, similar to The Empire Strikes Back, but criticized for being derivative of the first game and being released in an incomplete state. Another MMORPG titled Star Wars: The Old Republic was developed by BioWare, which released globally on December 20, 2011. Pre-orders went up for sale in July 2011 and open beta weekends were confirmed for September 2011.
+
+Star Wars: Battlefront (Pandemic Studios)[edit]
+Main article: Star Wars: Battlefront
+Star Wars: Battlefront (2004) PlayStation 2, Windows, Xbox, Mac
+Star Wars: Battlefront II (2005) PlayStation 2, Windows, Xbox, PlayStation Portable
+Canceled: Star Wars: Battlefront III (2008) (PC, PS3, Xbox 360)[29]
+Handheld:
+Star Wars Battlefront: Renegade Squadron (2007) PlayStation Portable
+Star Wars Battlefront: Elite Squadron (2009) PlayStation Portable, Nintendo DS
+Mobile:
+Star Wars: Battlefront Mobile (2005)[30]
+Star Wars Battlefront: Mobile Squadrons (2009)[31]
+Pandemic Studios' Battlefront consisted of two games, Star Wars: Battlefront (2004) and Star Wars: Battlefront II in 2005, both games sharing three common platforms: the Xbox, PlayStation 2 and PC.
+A third Star Wars: Battlefront title was planned for 2006 but was cancelled. Two spin-offs were released, Star Wars Battlefront: Renegade Squadron, released in 2007 for the PlayStation Portable and Star Wars Battlefront: Elite Squadron on November 3, 2009 for the Nintendo DS and the PlayStation Portable. Elite Squadron is the first Battlefront game to offer a transition from space to ground battles at the players choice. After Disney's acquisition of Lucasfilm and the restructuring of the Star Wars canon, the Battlefront series was rebooted by EA DICE.
+
+Empire at War[edit]
+Real-time strategy
+Star Wars: Empire at War (2006) Windows, Mac OS X
+Expansion(s): Star Wars: Empire at War: Forces of Corruption (2006) Windows
+Compilation: Star Wars: Empire at War: Gold Pack (game and expansion package) (2007) Windows
+
+The Force Unleashed[edit]
+Action-adventure
+Star Wars: The Force Unleashed (2008) Windows, Mac OS, Xbox 360, PlayStation 3, PlayStation 2, Wii
+Complete edition re-release with all DLCs:Star Wars: The Force Unleashed - Ultimate Sith Edition (2009) Windows, Mac OS, Xbox 360, PlayStation 3
+Handheld: PlayStation Portable, Nintendo DS, iOS (Star Wars: The Force Unleashed Mobile)
+Star Wars: The Force Unleashed II (2010) Windows, Xbox 360, PlayStation 3, Wii
+Handheld: Nintendo DS, iOS
+Star Wars: The Force Unleashed, released for the PlayStation 3, Xbox 360 and Wii, uses a new, detailed graphics engine. The Wii version utilizes the motion sensing and accelerometer capabilities of the Wii Remote (simulating the ability to swing a lightsaber) and its Nunchuk attachment (used to perform Force powers). Its sequel, Star Wars: The Force Unleashed II, was released in the United States on October 26, 2010.
+
+Stand-alone games[edit]
+1990s[edit]
+Star Wars: Shadows of the Empire (1996) (3rd person shooter) Nintendo 64, Windows
+Star Wars: Masters of Teräs Käsi (1997) (Fighting) PlayStation
+Star Wars: Yoda Stories (1997) (Adventure) Windows
+Handheld: (1997) Game Boy Color
+Star Wars: Rebellion (Star Wars: Supremacy - UK) (1998) (Real-time strategy) Windows
+Star Wars Trilogy Arcade (1998) (Rail shooter) Arcade
+Star Wars Millennium Falcon CD-ROM Playset (1998) (Rail shooter-adventure) Windows
+2000s[edit]
+Star Wars: Force Commander (2000) (Real-time strategy) Windows
+Star Wars: Demolition (2000) (Vehicular combat) PlayStation, Dreamcast
+Star Wars: Bounty Hunter (2002) (Third person action) GameCube, PlayStation 2, Xbox
+Star Wars: Republic Commando (2005) (First person shooter) Xbox, Windows
+Mobile: Star Wars: Republic Commando: Order 66 (2005)[32]
+Compilation: Star Wars: The Best of PC (2006) (Compilation) Windows
+2010s[edit]
+Star Wars Battle Pod (2014) (Rail shooter) Arcade
+Stand-alone handheld and mobile games[edit]
+The following is a list of Star Wars titles that are handheld and mobile games. Additional handheld and mobile games are listed above. Unless otherwise mentioned, these games are also released for mobile phones.
+
+Star Wars: Flight of the Falcon (2003) (Action/Space simulation) Game Boy Advance
+Star Wars Trilogy: Apprentice of the Force (2004) Game Boy Advance
+Star Wars: Battle For The Republic (2005)[33]
+Star Wars: Grievous Getaway (2005)[34]
+Star Wars Imperial Ace 3D
+Star Wars: The Battle Above Coruscant (2005)[33]
+Star Wars: Lightsaber Combat (2005)[35]
+Star Wars Trivia (2005)[36]
+Star Wars: Ask Yoda (2005)[37]
+Star Wars: Puzzle Blaster (2005)[38]
+Star Wars: Lethal Alliance (2006) (Action-adventure) PlayStation Portable, Nintendo DS – set between episodes III & IV
+Star Wars Cantina (2010)[39]
+Star Wars: Trench Run (2009) - iOS, Unity
+Star Wars Battle of Hoth (2010)[40]
+Star Wars Arcade: Falcon Gunner (2010)[41]
+Star Wars: Imperial Academy (2010)[42]
+Star Wars: Force Collection (2013)[43]
+Star Wars: Tiny Death Star (2013)
+Miscellaneous games[edit]
+The following games are more of Star Wars themed, rather than actually influencing the franchise's fictional plot, they are classified together because of sharing the same genre, rather than officially being part of the same series. Excluded are the games listed above.
+
+Jakks Pacific Plug It In & Play TV Games[edit]
+Star Wars: Lightsaber Battle Game (2005) Handheld TV game
+Star Wars: Revenge of the Sith (2005) - Jakks Pacific TV Game
+Star Wars GameKey (expansion) (2006)
+Star Wars: Original Trilogy (2007) Jakks Pacific TV Game
+Star Wars: Republic Squadron (2009) Jakks Pacific TV Game
+Kinect Motion Sensor[edit]
+Kinect Star Wars (2012) (Kinect) Xbox 360
+Educational[edit]
+Developed by Lucas Learning:
+
+Star Wars: Yoda's Challenge
+Star Wars: The Gungan Frontier
+Star Wars: Droid Works (1999) Windows, Mac
+Star Wars: Pit Droids Windows, iOS
+Star Wars Math: Jabba's Game Galaxy (Developed by Argonaut Games)
+Star Wars: JarJar's Journey Adventure Book
+Star Wars: Anakin's Speedway
+Star Wars: Early Learning Activity Center
+Other educational:
+
+Star Wars: Behind the Magic (1998) (Multimedia encyclopedia) Windows, Macintosh
+Star Wars: Jedi Math (2008) (Educational) Leapster
+Star Wars: Jedi Reading (2008) (Educational) Leapster
+Star Wars: The Clone Wars (2008) (Platform/Educational) Didj
+Star Wars: Jedi Trials (2009) Didj
+Star Wars Galaxies (MMO/RPG)[edit]
+Massively multiplayer online role-playing game
+Star Wars Galaxies: An Empire Divided (2003) Windows
+Expansion(s): Star Wars Galaxies: Jump to Lightspeed (2004), Star Wars Galaxies: Episode III Rage of the Wookiees (2005), Star Wars Galaxies: Trials of Obi-Wan (2005),
+Spin-off : trading card game : Star Wars Galaxies: Trading Card Games - Champions of the Force (2008, PC),
+Compilations: Star Wars Galaxies: Starter Kit (2005), Star Wars Galaxies: The Total Experience (2005), and Star Wars Galaxies: The Complete Online Adventures (2006)
+The first MMORPG, titled Star Wars Galaxies: An Empire Divided, was also released in 2003 and was subsequently followed in 2004 by its first expansion Jump to Lightspeed. Two more games, Star Wars Galaxies: Episode III Rage of the Wookiees (its second expansion, which ties in with the concurrently-released Revenge of the Sith), and after the films, more Star Wars titles continued to be developed and released. Empire at War (an RTS), was released in early 2006. While released and being active for years, Star Wars Galaxies' servers shut down on December 15, 2011. Notwithstanding the game's closure, there are several private emulator projects in various stages of development that intend to allow users to experience Star Wars Galaxies in different incarnations of the game's existence. However, since the game can no longer be played the way it was originally meant, the game is considered to be cancelled.[44]
+
+Closure of LucasArts and cancelled stand-alone-games[edit]
+At E3 2012, EA with LucasArts announced Star Wars 1313, which focuses more on the life of a bounty hunter as he descends to the level 1313 on Coruscant to unravel a criminal plot. The game focuses more on gunplay and bounty hunter gameplay rather than the Force users and lightsabers combat. It was set to release in Fall 2013 for Xbox 360, PlayStation 3 and Windows. 1313 has subsequently been cancelled by LucasArts following its purchase by Disney. The following are the stand-alone Star Wars videogames that were canceled, the canceled titles that were part of a series are listed along its respective series.
+
+Star Wars 1313 (2013) (Action-adventure)
+Star Wars Outpost (2013)[45]
+Star Wars: First Assault (2013) (First-person shooter)
+Star Wars: Attack Squadrons (2014)
+Star Wars: Battle of the Sith Lords (Action-adventure)
+Star Wars: Rivals (2018) (Third-person shooter)[46]
+With the 2012 acquisition of Lucasfilm by The Walt Disney Company, it was announced that LucasArts' development arm would stop making video games indefinitely. In addition to this, various online browser games have shut down their servers, and can no longer be played.
+
+Electronic Arts gains the Star Wars license, and the restructuring of the Star Wars canon (2013–2024)[edit]
+After LucasArts was shut down, on May 6, 2013, Disney and Lucasfilm revealed a partnership with Electronic Arts (EA) that granted EA exclusive rights to produce Star Wars games for consoles and PC for a decade, with Disney retaining the freedom to handle the games for mobile platforms, such as smartphones, tablets, and browsers. On October 14, 2014, EA released its first Star Wars video game under the Disney brand, and their deal expired on October 14, 2024, where Electronic Arts had left the franchise on the designated date.
+On April 24, 2014, most of the previous licensed Star Wars video games, novels, and comics produced since the originating 1977 film Star Wars were rebranded as Star Wars Legends and declared non-canon to the franchise.[47][48][49]
+Among the EA subsidiaries responsible for creating the Star Wars games within the deal, were the developers DICE, BioWare, Visceral Games, and Respawn Entertainment. After the canon restructuring, EA announced their new games would fall under the restructured canon. As of the release of Star Wars Jedi: Survivor, all EA-produced Star Wars games are considered canonical, although only the ones with an actual "story mode" narrative.
+Following the massive player reception of Star Wars Battlefront II and the success of Star Wars: Jedi Fallen Order, EA CEO Andrew Wilson said that they are doubling down on the Star Wars games, meaning that a possible revival for the Battlefront series or more video games that have yet to be reported in development.[50]
+In January 2021, it announced that Electronic Arts will no longer hold the exclusive rights to make Star Wars games. Though the license will be shipped off to other developers and publishers, Electronic Arts has some games in development for the near future.
+The lower-than-expected sales and mixed fan reception towards Electronic Arts' handling of the Battlefront sub-franchise had led to rumors of Lucasfilm considering changing the terms of the license, which expired on October 14, 2024, where Disney had confirmed that it would not renew their contract with EA. Lucasfilm was rumored to be courting either Ubisoft or Activision to either replace EA or share rights to develop Star Wars games with them.[51]
+
+Reboots[edit]
+Battlefront (EA DICE)[edit]
+Main article: Star Wars: Battlefront
+Star Wars Battlefront (2015) - PlayStation 4, Windows, Xbox One
+Singleplayer and Multiplayer
+Star Wars Battlefront II (2017) - PlayStation 4, Windows, Xbox One
+Singleplayer and Multiplayer.
+After the restructuring of the Star Wars canon, the Battlefront series formerly developed by Pandemic was rebooted by EA DICE. The first game was released in 2015, rushed into the market to tie in with the release of The Force Awakens. As a result of the shorter development time, developer EA DICE decided to take a significant departure from all previous installments of the franchise and focus the game entirely on online multiplayer, completely axing the inclusion of a single player campaign or any sort of narrative; the move was heavily criticized by fans, including Finn actor John Boyega.[52] Only original trilogy characters (Luke Skywalker, Princess Leia, Han Solo, Boba Fett, Darth Vader and Emperor Palpatine) and planets (Tatooine, Hoth and Endor) were playable on launch. Downloadable content later added the planets Jakku (from The Force Awakens), Bespin (from The Empire Strikes Back), Scarif (from Rogue One), in addition to the Death Star battle station (from A New Hope), and heroes Nien Numb, Greedo (Outer Rim), Lando Calrissian, Dengar (Bespin), Chewbacca, Bossk (Death Star), and Jyn Erso and Director Krennic (Rogue One: Scarif). The first Battlefront also received a PlayStation VR add-on mission, the Rogue One X-Wing VR Mission.
+The second Battlefront is the first in the series to be considered part of the Star Wars canon. It addresses a major criticism of the previous game by including a singleplayer campaign with a story mode set between the ending of Return of the Jedi and the beginning of The Force Awakens, in which the player controls an Imperial special forces commander named Iden Versio; additionally, characters from the films, including Luke Skywalker, Leia Organa, Han Solo, Lando Calrissian and Kylo Ren are playable. The multiplayer mode features characters from the original, prequel, and sequel trilogies, as well as anthology films. Future content was originally going to be distributed in a "season" system, though this was changed to monthly updates.[53]
+
+Star Wars Jedi series[edit]
+Star Wars Jedi: Fallen Order (2019)[edit]
+Main article: Star Wars Jedi: Fallen Order
+Star Wars Jedi: Fallen Order is a singleplayer game developed by Respawn Entertainment. It was released on November 15, 2019, for Microsoft Windows, PlayStation 4 and Xbox One.[54][55] The story revolves around a survivor of Order 66, Cal Kestis, who is on the run from the Empire and its Inquisitors. Jedi: Fallen Order takes place between Revenge of the Sith and A New Hope.
+
+Star Wars Jedi: Survivor (2023)[edit]
+Main article: Star Wars Jedi: Survivor
+Star Wars Jedi: Survivor is a singleplayer game developed by Respawn Entertainment. It was released on April 28, 2023, for Microsoft Windows, PlayStation 5 and Xbox Series X and Series S, with plans of the game being ported to the Xbox One and PlayStation 4 still in the works.[56] The story picks up 5 years after Star Wars Jedi: Fallen Order, as Cal Kestis and his Mantis crew continue to fight against the growing darkness in the galaxy.
+
+Untitled third Star Wars Jedi game (TBA)[edit]
+In September 2023, Monaghan confirmed that a third game in the series was in development.[57]
+
+Star Wars: Squadrons (2020)[edit]
+Main article: Star Wars: Squadrons
+Star Wars: Squadrons is an action video game developed by Motive Studios. It was revealed on June 15, 2020,[58][59][60] and was released on October 2, 2020, for Microsoft Windows, PlayStation 4 and Xbox One, with a singleplayer campaign and multiplayer modes,[61] alongside cross-platform play between all three platforms and virtual reality support for the PS4 and PC versions.[62]
+
+Cancelled games[edit]
+"Project Ragtag"[edit]
+Main article: Project Ragtag
+Prior to its closure in 2017, Visceral Games was working on an untitled game set in the time between Return of the Jedi and The Force Awakens. Amy Hennig, former Naughty Dog writer and director who oversaw the Uncharted series, joined Visceral as creative lead on the project codenamed Ragtag.[63] On October 17, 2017, EA announced the closure of Visceral Games.[64] EA reassigned the game to its EA Worldwide Studios, led by EA Vancouver, and said they will revamp the gameplay, which had been described as a linear, story-heavy title, into "a broader experience that allows for more variety and player agency".[65] On 15 January 2019, Kotaku's Jason Schreier reported that the game codenamed "Project Ragtag" had been canceled according to three people familiar with goings-on at EA.[66] Rogue One writer Gary Whitta openly criticized Electronic Arts for the cancelation, adding that he hoped Disney would hand the Star Wars licence to other companies.[67]
+
+Mobile games[edit]
+Star Wars: Assault Team (2014)[68]
+Star Wars: Commander - Android, iOS, Windows Phone (2014)[69]
+Star Wars: Galactic Defense - Android, iOS (2014). Spans both the prequel and original trilogies.
+Star Wars: Galaxy of Heroes - Android, iOS (2015). As of November 2019, the game covers the prequel, original and sequel eras, and the Expanded Universe; most of the EU content originates from the Knights of the Old Republic series of games.
+Star Wars: Uprising - Android, iOS (2015, discontinued November 17, 2016)
+Star Wars: Heroes Path - iOS (2015)
+Star Wars Rebels: Recon Missions - Android, iOS, Windows Phone (2015)
+Journeys series:
+Journeys: The Phantom Menace - iOS (2014)
+Journeys: Beginnings - iOS (2014)
+Star Wars: Force Arena (2017) - Force Arena was a player versus player real-time strategy mobile game for iOS and Android. It was developed and published by Netmarble Games in association with Lucasfilm. Force Arena is set in the Rebellion era of the Star Wars storyline. Players control customized squads of characters and vehicles in a multiplayer online battle arena (MOBA) environment. The roster of over 80 available characters included Luke Skywalker, Princess Leia, Han Solo, Darth Vader, Palpatine, Grand Admiral Thrawn, Grand Moff Tarkin, Doctor Aphra, Ezra Bridger, and Jyn Erso.[70][71][72][73] The game was shut down in March 2019, following an announcement on December 19, 2018.
+Non-exclusivity of Star Wars titles (2021–present)[edit]
+In January 2021, Lucasfilm revived the Lucasfilm Games label as the licensing brand for all IP from the Lucasfilm production. This included a new Indiana Jones game to be produced by MachineGames, as well as a new open world Star Wars game to be produced by Ubisoft and Massive Entertainment, the first major non-EA Star Wars game. Lucasfilm did not speak to the state of EA's prior exclusive license to develop Star Wars games but affirmed EA would still be making such games, but stated that they "feel like there's room for others".[74]
+In February 2021, a free-to-play competitive arena combat game developed by Zynga called Star Wars: Hunters was announced. The game will be released for the Nintendo Switch and on the Apple and Google Play appstores.[75]
+On September 9, 2021 as part of the PlayStation Showcase, a remake of Knights Of The Old Republic is announced as a timed console exclusive for PlayStation 5 in development at Aspyr. Several voice actors and developers who have worked on the original are returning including Jennifer Hale as Bastila Shan.[citation needed]
+On December 9, 2021, during the Game Awards event, a new Star Wars game called Star Wars Eclipse was announced, set in the High Republic Era, and is being developed by Quantic Dream.[76]
+On January 25, 2022, EA announced that Respawn had three Star Wars titles in development: A sequel to Star Wars Jedi: Fallen Order, a first-person shooter, and a strategy game with new studio Bit Reactor.[77] The first-person shooter game was subsequently cancelled.[78]
+
+Star Wars crossover-based video game franchises developed by other companies[edit]
+In some cases Lucasfilm has allowed other videogames franchises to do their own Star Wars games, resulting in crossover hybrid franchises, that are developed by other studios.
+
+Table games[edit]
+Star Wars Chess (1993) (Chess engine) DOS, Sega CD, Windows
+Monopoly Star Wars (1996) Windows
+Pinball and virtual pinball[edit]
+Physical pinball[edit]
+The Empire Strikes Back by Hankin (1980)
+Star WarsManufacturerData EastRelease dateDecember 1992SystemDataEast/Sega Version 3DesignJohn BorgProgrammingNeil Falconer, Lonnie D. RoppArtworkMarkus RothkranzMusicBrian L. SchmidtSoundBrian L. SchmidtProduction run10,400 units
+Star Wars by Data East (1992) - Star Wars is a 1992 pinball machine released by Data East. It is based on the Star Wars original trilogy of films.[79][80][81] A semi-official update, tweaking and refining the gameplay rules was released 20 years later.[82]
+Star Wars Original Trilogy by Sega Pinball (1997)
+Star Wars Episode I by Williams (1999)
+Star Wars by Stern Pinball (2017)
+Star Wars The Pin by Stern Pinball (2019)
+Star Wars: The Mandalorian by Stern Pinball (2021)
+Virtual pinball[edit]
+Zen Studios developed nineteen virtual pinball tables based on the Star Wars franchise, with none of them being imitations of previously released Star Wars physical pinball tables. All of them are released as downloadable content add-ons for the sequels to Pinball FX and Zen Pinball. A compilation of all 19 tables, titled Star Wars Pinball, is also available on iOS, Android and Nintendo Switch. The mobile versions of Star Wars Pinball, are paid apps whose price unlocks one particular table and all other tables are unlocked via in-app purchases, while the Switch version, released in 2019 as both a retail and digital title, includes immediate access to all tables, plus additional features. An Amazon Luna port of Star Wars Pinball has also been announced as a launch title.
+Star Wars Pinball (2013) Windows, Mac, Wii U, Xbox 360, 3DS, PSVita, PlayStation 3, PlayStation 4, Kindle Fire, Android, iOS
+
+Star Wars Episode V: The Empire Strikes Back (2013)[83]
+Star Wars: The Clone Wars (2013)[83]
+Star Wars Pinball: Boba Fett
+Star Wars Pinball: Balance of the Force (2013) Xbox 360, PSVita, PlayStation 3, PlayStation 4, Android, iOS
+
+Star Wars Episode VI: Return of the Jedi (2013)[83]
+Star Wars Pinball: Darth Vader
+Star Wars Pinball: Starfighter Assault
+Star Wars Pinball: Heroes Within (2014) Xbox 360, PSVita, PS3, PS4, Android, iOS
+
+Star Wars Pinball: Masters of the Force
+Star Wars Episode IV: A New Hope (2013)[84]
+Star Wars Pinball: Droids
+Star Wars Pinball: Han Solo
+Star Wars Pinball: Star Wars Rebels (2015)
+Star Wars Pinball: The Force Awakens (2016)
+
+Star Wars Pinball: Star Wars: Resistance
+Star Wars Pinball: Might of the First Order
+Star Wars Pinball: Rogue One (2017)
+Star Wars Pinball: The Last Jedi (2018)
+
+Star Wars Pinball: Ahch-To Island
+Star Wars Pinball: The Last Jedi - Survive
+Star Wars Pinball: Solo Pack (2018)
+
+Star Wars Pinball: Solo
+Star Wars Pinball: Calrissian Chronicles
+Star Wars Pinball: Battle of Mimban
+A twentieth pinball table, based on the first season of The Mandalorian, was announced to be in development in late October 2020 and due for a spring 2021 release, along with a 21st table based on toy Star Wars action figures, titled Star Wars: Classic Collection. Plans to include the two tables in Pinball FX 3 were scrapped in favor of adding them to a new Star Wars Pinball VR game released on April 29, 2021, running on Unreal Engine 5 after Zen Studios announced a partnership with Epic Games to use such engine for new pinball titles, including their upcoming Pinball FX reboot later in that year.
+
+Lego Star Wars[edit]
+Main article: Lego Star Wars (video game series)
+Genre: Action-adventure
+Lego has licensed videogames based on their Lego Star Wars toys, as part of their Lego video games franchise. Due to the technical limitations of handhelds, the handheld versions always result in an entirely different game telling the same story as the console version. However, the PlayStation handheld versions tend to imitate more closely the console versions albeit with some reduced areas and features.
+
+Lego Star Wars: The Video Game (2005): Windows, PlayStation 2, Xbox, GameCube, Mac
+Handheld(s): Nintendo DS, Game Boy Advance
+Lego Star Wars II: The Original Trilogy (2006): Windows, PlayStation 2, Xbox, Xbox 360, GameCube, Mac
+Handheld(s): Nintendo DS, Game Boy Advance, PlayStation Portable
+Lego Star Wars III: The Clone Wars (2011): Windows, PlayStation 3, Xbox 360, Wii, Mac
+Handheld(s): Nintendo DS, Nintendo 3DS, PlayStation Portable
+Lego Star Wars: The Force Awakens (2016): Windows, PlayStation 4, PlayStation 3, Xbox One, Xbox 360, Wii U, Mac
+Handheld(s): Nintendo 3DS, PlayStation Vita
+Lego Star Wars: The Skywalker Saga (2022): Windows, PlayStation 4, PlayStation 5, Xbox One, Xbox Series S/X, Nintendo Switch
+Compilation(s): Lego Star Wars: The Complete Saga (2007), consisting of Lego Star Wars: The Video Game, and Lego Star Wars II: The Original Trilogy. Windows, PlayStation 3, Xbox 360, Wii, Mac
+
+Handheld(s): Nintendo DS
+Mobile: iOS, Android.
+Other Lego mobile and web browser games[edit]
+Lego Star Wars: The Quest for R2-D2 (2009): Unity[85][86]
+Lego Star Wars: Ace Assault (2011)
+Lego Star Wars: Ace Assault 2 (2012)
+Lego Star Wars: Battle Orders (2012): Unity
+Lego Star Wars: The Yoda Chronicles (2013): Android, iOS
+Lego Star Wars: The New Yoda Chronicles (2014): Android, iOS
+Lego Star Wars: Microfighters (2014): Android, iOS
+Lego Star Wars Battles (2021): Apple Arcade
+Lego Star Wars: Castaways (2021): Apple Arcade
+Angry Birds Star Wars[edit]
+Rovio Entertainment made two Star Wars games.
+
+Angry Birds Star Wars (2012)
+Angry Birds Star Wars II (2013)
+Disney Infinity[edit]
+Genre: Toys to life, Action-adventure, Sandbox
+The third installment of the Disney Infinity series included Star Wars characters for the first time as playable characters, alongside characters from other franchises owned by Disney, including characters from the Marvel and Pixar films.
+
+Disney Infinity 3.0 (2015): Microsoft Windows, PlayStation 3, PlayStation 4, Xbox 360, Xbox One, Wii U, iOS, Android
+Cultural impact[edit]
+Main article: Cultural impact of Star Wars
+Guest appearances of Star Wars characters in other video game franchises[edit]
+This category refers to video games from other franchises where the inclusion of Star Wars characters is very minor and restricted only to small easter eggs or an unlockable character cameo.
+
+Multiple guest-appearances in a series[edit]
+Tony Hawk's Pro Skater series:
+Tony Hawk's Pro Skater 3 (2001), Activision – Skateboarding game featuring unlockable Darth Maul. (Nintendo GameCube, Xbox, PlayStation 2, PC)[87]
+Tony Hawk's Pro Skater 4 (2002), Activision – Skateboarding game featuring unlockable Jango Fett. (Nintendo GameCube, Xbox, PlayStation 2, PC)
+Indiana Jones series:
+Indiana Jones and the Staff of Kings (2009), LucasArts – Action-adventure game featuring unlockable Han Solo. Wii, PlayStation 2, Nintendo DS, PlayStation Portable
+Lego Indiana Jones series:
+Lego Indiana Jones: The Original Adventures (2008), LucasArts – Action-adventure game featuring unlockable Han Solo and cameos from other Star Wars characters. (Wii, Nintendo DS, Xbox 360, PlayStation 3, PlayStation 2, PlayStation Portable, Windows)
+Lego Indiana Jones 2: The Adventure Continues (2009), LucasArts - Action-adventure game featuring cameos from Star Wars characters. (Wii, Nintendo DS, Xbox 360, PlayStation 3, PlayStation Portable, Windows)
+Minecraft (2009) - Various Star Wars DLC packs with Star Wars character skins released.[88][89][90][91] (PlayStation 4, Xbox One, Windows, Switch)
+Fortnite (2017) - A cosmetic Stormtrooper outfit was added to Fortnite in 2019.[92] Din Djarin and Grogu from The Mandalorian also appeared as purchasable cosmetics in the 2020 chapter two, season five event, Zero Point. Djarin's Amban sniper rifle and his jetpack were included in the event as usable items.[93]
+The Sims 4: Journey to Batuu (2020) - The ninth game pack for the life simulation video game The Sims 4, which is focused on adventures on the distant planet of Batuu. It was released on PC, Mac, Xbox One and PlayStation 4 on September 8, 2020.[94]
+Single appearances[edit]
+Night Shift (1990), Lucasfilm Games – Platform game featuring action figures of various Star Wars characters. Amiga, Atari ST, Commodore 64, Mac, PC, Amstrad CPC, ZX Spectrum
+Secret Weapons Over Normandy (2003), LucasArts – Flight simulation game featuring unlockable X-Wing and TIE Fighter. Xbox, PlayStation 2, PC
+Mercenaries: Playground of Destruction (2005), LucasArts – Features unlockable character Han Solo. Xbox, PlayStation 2[87]
+Soulcalibur IV (2008), Namco Bandai Games – Fighting game. At release featuring Darth Vader in the PlayStation 3 version, with Yoda in the Xbox 360 version, and Darth Vader's apprentice Galen Starkiller Marek in both versions. Months after the release, Darth Vader and Yoda were made available for purchase as downloadable content, each at the version they were absent at release. Each of the Star Wars characters had his own ending on the "Story Mode".[95][96][97] However, in late 2016, all of the DLC in Soulcalibur IV was removed from the PlayStation and Microsoft stores for unknown reasons. It was later revealed to be due to unexpected licensing legal problems caused by Disney's purchase of Star Wars. [citation needed]
+Fan-made Star Wars games[edit]
+Star Wars MUSH was an unlicensed text-based role-playing game active in the early 1990s.[98]
+Galaxy in Turmoil[edit]
+On January 25, 2016, Frontwire Studios began an attempt to produce an unofficial Battlefront installment called Galaxy in Turmoil. The fan made game was in production using Unreal Engine 4 and was based on the cancelled Star Wars: Battlefront III by Free Radical Design.[99][100] Although early versions of the game contained assets from Free Radical Design, they soon became "place holders" as the full game planned to be released using assets and music made from the ground up. On June 4, 2016, Galaxy in Turmoil gained a distribution deal through Valve and was planned to be released for free on Steam which generated a fair amount of attention.[101]
+On June 22, 2016 Lucasfilm requested the production of Galaxy in Turmoil be halted.[102] On July 31, 2016, Frontwire Studios announced the cancellation of the game was due to the "possibility of Galaxy in Turmoil taking away attention from Electronic Arts' Battlefront franchise".[102] Proposals of Galaxy in Turmoil falling under the paywall of Electronic Arts, and ideas of Lucasfilm giving Frontwire Studios a Star Wars IP licence were both rejected due to an agreement between Electronic Arts and Lucasfilm.[102] Although Frontwire Studios may have fallen within Fair Use laws, legal conflict was avoided and the fan made Star Wars inspired project was canceled. There is a playable alpha that contains assets from Free Radical Design that was released to the public then removed early on within Galaxy in Turmoil's lifetime. Galaxy in Turmoil is now planned to be released as a brand new "cyber-punk" themed[103] IP without any Star Wars references, but still with Battlefront III-inspired mechanics including space-to-ground battles.[102]
+
+Further reading[edit]
+Barr, Matthew (16 December 2020). "The Force Is Strong with This One (but Not That One): What Makes a Successful Star Wars Video Game Adaptation?". Arts. 9 (4): 131. doi:10.3390/arts9040131.
+Williams, Kyle; Radtke, C. "Star Wars: A Video Game Saga". UGO. Archived from the original on April 22, 2007.
+References[edit]
+
+
+^ "Star Wars Infographic: 40 Years in Gaming". www.igdb.com. Archived from the original on 15 December 2017. Retrieved 12 December 2017.
+
+^ Radić, Vedran (2020-12-05). "10 Best Selling Star Wars Games Ranked (& How Much They Sold)". Game Rant. Retrieved 2024-06-19.
+
+^ Paltridge, Peter. "Apple Cassette Games". Applepalooza. Platypus Comix. Archived from the original on 22 February 2014. Retrieved 16 February 2014.
+
+^ "Ranking the Top 30 Star Wars Games". Game Informer. Archived from the original on 2019-07-05. Retrieved 2019-07-05.
+
+^ "RCA Studio II game manuals - Classic Gaming General - AtariAge Forums". Atariage.com. 16 February 2012. Archived from the original on 2016-12-20. Retrieved 2016-12-19.
+
+^ "Kenner Star Wars Battle Command". Handheldmuseum.com. Archived from the original on January 23, 2018. Retrieved March 15, 2017.
+
+^ Coopee, Todd. "Star Wars Electronic Battle Command Game". ToyTales.ca. Archived from the original on August 13, 2017. Retrieved March 15, 2017.
+
+^ "TV Gamer (1984-12)(Boytonbrook)(GB)". December 1984. Retrieved September 15, 2022.
+
+^ "Star Wars: Jedi Arena for Cell Phones - Star Wars: Jedi Arena Mobile - Star Wars: Jedi Arena Cell Phone Game". Gamespot.com. 2005-04-02. Archived from the original on 2009-06-09. Retrieved 2010-03-15.
+
+^ a b "LucasArts Entertainment Company: 20th Anniversary (Part Two: The Classics, 1990–1994)". LucasArts. June 23, 2006. Archived from the original on June 23, 2006. Retrieved March 15, 2017.
+
+^ "The Arcade Flyer Archive – Video Game Flyers: Star Wars Starfighter, Tsunami Visual Technologies, Inc". Arcadeflyers.com. May 1, 2006. Archived from the original on January 13, 2010. Retrieved March 15, 2010.
+
+^ "Star Wars Episode III: Revenge of the Sith for Cell Phones - Star Wars Episode III: Revenge of the Sith Mobile - Star Wars Episode III: Revenge of the Sith Cell Phone Game". Gamespot.com. Archived from the original on 2009-07-03. Retrieved 2010-03-15.
+
+^ a b c "A Brief History of Star War Games, Part 1 (Slide 29–32)". Tom's Hardware. May 20, 2007. Archived from the original on October 2, 2014. Retrieved March 3, 2017.
+
+^ a b Mizell, Leslie (October 1994). "Star Wars: Dark Forces preview". PC Gamer. Future Publishing: 34–37.
+
+^ Staten, James (December 4, 1995). "Dark Forces". MacWEEK. Archived from the original on July 19, 2009. Retrieved August 15, 2013. – via AccessMyLibrary (subscription required) 
+
+^ Turner, Benjamin; Bowen, Kevin (December 11, 2003). "Bringin' in the DOOM Clones". GameSpy. Archived from the original on January 27, 2012. Retrieved August 15, 2013.
+
+^ Baldazo, Rex (December 1995). "Today's hot first-person 3-D shoot-'em-ups". Byte. Archived from the original on November 23, 2008. Retrieved August 15, 2013.
+
+^ "Video game of the week: Star Wars: Dark Forces". Knight Ridder. March 21, 1995. Archived from the original on July 19, 2009. Retrieved August 15, 2013. – via AccessMyLibrary (subscription required) 
+
+^ Kent, Steven L. (March 19, 1995). "Tech Reviews CD-Rom – Dark Forces". The Seattle Times. Archived from the original on July 19, 2009. Retrieved December 15, 2008.
+
+^ "Star Wars Dark Forces – PC". GameRankings. Archived from the original on November 14, 2020. Retrieved December 30, 2008.
+
+^ Dulin, Ron (May 1, 1996). "Star Wars Dark Forces Review". GameSpot. Archived from the original on October 18, 2012. Retrieved October 20, 2013.
+
+^ Schedeen, Jesse (August 12, 2008). "Top 25 Star Wars Heroes: Day 2". IGN. Archived from the original on March 13, 2012. Retrieved March 3, 2017.
+
+^ "Star Wars: Dark Forces". MobyGames. Archived from the original on December 25, 2016. Retrieved March 3, 2017.
+
+^ "Katarn, Kyle". StarWars.com. Archived from the original on September 12, 2011. Retrieved March 3, 2017.
+
+^ McMillan, Graeme (December 23, 2015). "How the Abandoned Star Wars Expanded Universe Inspired Force Awakens". The Hollywood Reporter. Archived from the original on February 13, 2016. Retrieved January 1, 2016.
+
+^ "Star Wars Rogue Squadron III: Rebel Strike Review". Gamespot. Archived from the original on 2018-02-02. Retrieved 2018-02-02.
+
+^ "Star Wars: Rogue Squadron III - Rebel Strike (Game)". Archived from the original on 2018-02-02. Retrieved 2018-02-02.
+
+^ "The Arcade Flyer Archive - Video Game Flyers: Star Wars Starfighter, Tsunami Visual Technologies, Inc". Arcadeflyers.com. 2006-05-01. Archived from the original on 2010-01-13. Retrieved 2010-03-15.
+
+^ Makuch, Eddie (January 21, 2016). "Watch Star Wars Battlefront 3 Footage From Apparent Prototype Version - GameSpot". Gamespot. CBS. Archived from the original on January 3, 2018. Retrieved February 2, 2018.
+
+^ "Star Wars: Battlefront for Mobile Phones - Star Wars: Battlefront Mobile - Star Wars: Battlefront Cell Phone Game". Gamespot.com. Archived from the original on 2009-08-06. Retrieved 2010-03-15.
+
+^ "Star Wars Battlefront: Mobile Squadrons coming to mobile | Star Wars Battlefront: Mobile Squadrons news". Pocket Gamer. 8 January 2009. Archived from the original on 2016-04-10. Retrieved 2010-03-15.
+
+^ "Star Wars: Republic Commando: Order 66 for Cell Phones - Star Wars: Republic Commando: Order 66 Mobile - Star Wars: Republic Commando: Order 66 Cell Phone Game". Gamespot.com. Archived from the original on 2010-07-16. Retrieved 2010-03-15.
+
+^ a b "Star Wars: Battle Above Coruscant for Cell Phones - Star Wars: Battle Above Coruscant Mobile - Star Wars: Battle Above Coruscant Cell Phone Game". Gamespot.com. Archived from the original on 2010-02-11. Retrieved 2010-03-15.
+
+^ "Star Wars: Grievous Getaway for Cell Phones - Star Wars: Grievous Getaway Mobile - Star Wars: Grievous Getaway Cell Phone Game". Gamespot.com. 2005-04-02. Archived from the original on 2009-06-14. Retrieved 2010-03-15.
+
+^ "Star Wars Lightsaber Combat for Cell Phones - Star Wars Lightsaber Combat Mobile - Star Wars Lightsaber Combat Cell Phone Game". Gamespot.com. Archived from the original on 2009-11-29. Retrieved 2010-03-15.
+
+^ "Star Wars Trivia for Cell Phones - Star Wars Trivia Mobile - Star Wars Trivia Cell Phone Game". Gamespot.com. Archived from the original on 2009-04-13. Retrieved 2010-03-15.
+
+^ "Star Wars: Ask Yoda for Cell Phones - Star Wars: Ask Yoda Mobile - Star Wars: Ask Yoda Cell Phone Game". Gamespot.com. Archived from the original on 2009-06-24. Retrieved 2010-03-15.
+
+^ "Star Wars: Puzzle Blaster for Cell Phones - Star Wars: Puzzle Blaster Mobile - Star Wars: Puzzle Blaster Cell Phone Game". Gamespot.com. Retrieved 2010-03-15.
+
+^ "Star Wars Cantina for iPhone, iPad". Macworld. Archived from the original on August 19, 2016. Retrieved March 25, 2016.
+
+^ "Star Wars: Battle for Hoth Review". Archived from the original on 2014-11-09. Retrieved 2018-03-20.
+
+^ "Star Wars: Falcon Gunner iPhone Review". IGN. 18 November 2010. Archived from the original on 24 March 2016. Retrieved March 25, 2016.
+
+^ "Star Wars: Imperial Academy". IGN. 7 December 2010. Archived from the original on 11 August 2019. Retrieved 11 August 2019.
+
+^ "STAR WARS™: FORCE COLLECTION NOW AVAILABLE FOR IOS AND ANDROID". Archived from the original on 2014-01-06. Retrieved 2014-01-06.
+
+^ "Star Wars Galaxies MMORPG to close this year'". The Daily Telegraph. London. 2011-06-27. Archived from the original on 2022-01-12.
+
+^ Schreier, Jason (26 January 2016). "Star Wars Outpost, A Cancelled LucasArts Game, Looked Way Better Than FarmVille". Kotaku. Archived from the original on 9 April 2017. Retrieved 5 March 2017.
+
+^ Arora, Akhil (13 September 2018). "Star Wars: Rivals Cancelled Before Official Release". Gadgets360. Archived from the original on 12 October 2018. Retrieved 12 October 2018.
+
+^ "Disney and Random House announce relaunch of Star Wars Adult Fiction line". StarWars.com. April 25, 2014. Archived from the original on May 14, 2016. Retrieved May 26, 2016.
+
+^ McMilian, Graeme (April 25, 2014). "Lucasfilm Unveils New Plans for Star Wars Expanded Universe". The Hollywood Reporter. Archived from the original on August 30, 2016. Retrieved May 26, 2016.
+
+^ "The Legendary Star Wars Expanded Universe Turns a New Page". StarWars.com. April 25, 2014. Archived from the original on September 10, 2016. Retrieved May 26, 2016.
+
+^ "EA CEO Andrew Wilson Says That They're "Doubling Down" on Star Wars Games". DualSHOCKERS. June 23, 2020. Archived from the original on June 24, 2020. Retrieved June 24, 2020.
+
+^ "Wild Rumor: Disney Looking to Other Developers for Star Wars Games". Screen Rant. February 13, 2018. Archived from the original on February 17, 2018. Retrieved February 17, 2018.
+
+^ McWhertor, Michael (3 March 2016). "Even John Boyega wants a single-player campaign for Star Wars Battlefront". Polygon. Archived from the original on 28 June 2017. Retrieved 13 June 2017.
+
+^ Bishop, Bryan (11 June 2017). "Star Wars: Battlefront II is built to please frustrated fans — but may cause its own problems". The Verge. Archived from the original on 14 June 2017. Retrieved 13 June 2017.
+
+^ "Star Wars - Respawn Entertainment". Archived from the original on 2017-03-18. Retrieved 2017-03-17.
+
+^ "Respawn Won't Be Talking About New Star Wars Game 'For a While'". 16 March 2017. Archived from the original on 17 March 2017. Retrieved 17 March 2017.
+
+^ Peters, Jay (August 1, 2023). "Star Wars Jedi: Survivor is coming to PS4 and Xbox One". The Verge. Retrieved August 26, 2023.
+
+^ "Star Wars: Jedi 3 is on the way, according to Cal Kestis actor Cameron Monaghan". Eurogamer.net. 2023-09-24. Retrieved 2023-09-24.
+
+^ Barbosa, Alessandro (June 12, 2020). "Star Wars: Squadrons Confirmed After Leaking On Xbox Site". GameSpot. Archived from the original on June 12, 2020. Retrieved June 13, 2020.
+
+^ Kim, Matt (June 12, 2020). "Star Wars: Squadrons Leaks on Xbox Store Website [First Trailer Next Week]". IGN. Archived from the original on June 12, 2020. Retrieved June 13, 2020.
+
+^ Chalk, Andy (June 12, 2020). "EA confirms Star Wars: Squadrons is real, official reveal coming next week". PC Gamer. Archived from the original on June 13, 2020. Retrieved June 13, 2020.
+
+^ Skerebels, Joe (June 15, 2020). "Star Wars: Squadrons Officially Revealed, Out in October". IGN. Archived from the original on November 7, 2020. Retrieved June 15, 2020.
+
+^ Reiner, Andrew (June 14, 2020). "Take Your First Look At Star Wars: Squadrons". Game Informer. Archived from the original on June 15, 2020. Retrieved June 15, 2020.
+
+^ Schreier, Jason (October 27, 2017). "The Collapse Of Visceral's Ambitious Star Wars Game". Kotaku. Archived from the original on October 27, 2017. Retrieved August 11, 2018.
+
+^ Purchase, Robert (June 12, 2016). "In-game footage of Visceral and Amy Hennig's Star Wars shown". Eurogamer. Archived from the original on October 18, 2017. Retrieved October 17, 2017.
+
+^ Wales, Matt (October 17, 2017). "EA has shut down Visceral Games". Eurogamer. Archived from the original on December 30, 2017. Retrieved October 17, 2017.
+
+^ Schreier, Jason (January 15, 2019). "EA Cancels Open-World Star Wars Game". Kotaku. Archived from the original on May 17, 2021. Retrieved January 15, 2019.
+
+^ "Rogue One Writer Wants Disney to Pull Star Wars License Away From EA". Screen Rant. January 19, 2019. Archived from the original on January 20, 2019. Retrieved January 20, 2019.
+
+^ "Star Wars: Assault Team". IGN. Archived from the original on 15 May 2014. Retrieved 14 May 2014.
+
+^ "Star Wars: Commander". Starwars.com. Archived from the original on 25 August 2014. Retrieved 19 August 2014.
+
+^ Minotti, Mike (November 17, 2016). "Star Wars: Force Arena for mobile sure looks like a MOBA". VentureBeat. Archived from the original on November 17, 2021. Retrieved July 26, 2017.
+
+^ Brooks, Dan (January 12, 2017). "Dream Teams: How Star Wars: Force Arena Puts You in Control of the Galaxy's Greatest". StarWars.com. Archived from the original on July 7, 2017. Retrieved July 26, 2017.
+
+^ Shaul, Brandy (January 12, 2017). "Netmarble Launches Star Wars: Force Arena on iOS, Android". AdWeek. Archived from the original on August 27, 2017. Retrieved July 26, 2017.
+
+^ "Star Wars: Force Arena". Netmarble Games. Archived from the original on August 3, 2017. Retrieved July 26, 2017 – via StarWarsForceArena.com.
+
+^ Ravencraft, Eric (January 13, 2021). "Lucasfilm Games' New Partnerships Mean the Galaxy's the Limit". Wired. Archived from the original on February 18, 2021. Retrieved January 13, 2021.
+
+^ "Join the Fight in Star Wars: Hunters, a New Game from Lucasfilm and Zynga". StarWars.com. Archived from the original on 2021-02-18. Retrieved 2021-02-18.
+
+^ Gartenberg, Chaim (2021-12-10). "Star Wars: Eclipse is a new action-adventure game set in the High Republic era from Quantic Dream". The Verge. Retrieved 2024-06-19.
+
+^ Arts, Electronic (2022-01-25). "Electronic Arts & Lucasfilm Games announce new Star Wars titles from Respawn Entertainment". Electronic Arts Inc. Archived from the original on 2022-01-25. Retrieved 2022-01-25.
+
+^ updated, Heather WaldContributions from Jasmine Gould-Wilson last (2022-10-17). "Upcoming Star Wars games: Every new Star Wars game announced so far". gamesradar. Retrieved 2024-03-03.
+
+^ Electronic Games 1993-01, p.16
+
+^ "Amiga Joker (1993-02)(Joker Verlag)(DE)". February 18, 1993 – via Internet Archive.
+
+^ "CVG UK 133" (PDF). retrocdn.net. Archived from the original (PDF) on 16 February 2019. Retrieved 15 January 2022.
+
+^ "PinballCode.com - Downloads". www.pinballcode.com. Archived from the original on 2019-10-30. Retrieved 2020-06-16.
+
+^ a b c "Zen Studios - Star Wars Pinball". Archived from the original on 2018-03-24. Retrieved 2018-03-24.
+
+^ "Star Wars Pinball 4". 2016-01-28. Archived from the original on 2018-01-16. Retrieved 2018-03-24.
+
+^ "LEGO.com Star Wars The Quest for R2-D2". Starwars.lego.com. Archived from the original on 2010-03-15. Retrieved 2010-03-15.
+
+^ "LEGO.com Star Wars The Quest for R2-D2". Starwars.lego.com. Archived from the original on March 15, 2010. Retrieved March 15, 2010.
+
+^ a b Retro Gamer 149, 27 Nov 15 - p.29
+
+^ "Solo Star Wars Story Skin Pack". Minecraft.net. August 28, 2018. Archived from the original on November 14, 2020. Retrieved November 17, 2020.
+
+^ "Star Wars Skins Bring The Force To Minecraft". StarWars.com. November 25, 2014. Archived from the original on November 12, 2020. Retrieved November 17, 2020.
+
+^ Spangler, Todd (November 16, 2020). "Star Wars Comes to Minecraft in Download Pack That Includes Baby Yoda From 'The Mandalorian'". Variety. Archived from the original on November 16, 2020. Retrieved November 17, 2020.
+
+^ Dankis, Sofia (November 16, 2020). "Star Wars Lands In Minecraft". Minecraft.net. Archived from the original on November 17, 2020. Retrieved November 17, 2020.
+
+^ Skrebels, Joe (November 15, 2019). "Fortnite x Star Wars: Stormtrooper Skin Now Available". IGN. Archived from the original on October 30, 2020. Retrieved December 2, 2020.
+
+^ McWhertor, Michael (December 2, 2020). "Fortnite season 5 arrives with Baby Yoda and The Mandalorian". Polygon. Archived from the original on December 2, 2020. Retrieved December 2, 2020.
+
+^ Lee, Jess (August 27, 2020). "The Sims 4 announces Star Wars crossover as next Game Pack with trailer and release date". Digital Spy. Archived from the original on August 28, 2020. Retrieved August 28, 2020.
+
+^ "Yoda Downloadable in PS3 Soul Calibur IV - IGN". 17 October 2008. Archived from the original on 15 January 2018. Retrieved 14 January 2018.
+
+^ Tanaka, John (October 17, 2008). "Yoda Downloadable in PS3 Soul Calibur IV". IGN. News Corporation. Archived from the original on July 14, 2019. Retrieved July 14, 2019.
+
+^ -Kietzmann, Ludwig (October 17, 2008). "Soulcalibur IV getting Vader and Yoda DLC". Engadget. Archived from the original on January 27, 2018. Retrieved July 14, 2019.
+
+^ Benedikt, Claire Lisette; Ciskowski, Dave (1995). MUDs: Exploring Virtual Worlds on the Internet. BradyGames. pp. 62–64. ISBN 1-56686-246-9.
+
+^ Dwyer, Macklin (May 2, 2016). "Star Wars Battlefront 3 Fan-Remake is Still Alive, in Pre-Alpha Phase". MXDWN. Archived from the original on May 29, 2016. Retrieved May 29, 2016.
+
+^ Makuch, Eddie (April 30, 2016). "An Update on Star Wars Battlefront 3 Fan Remake and Some New Images". GameSpot. Archived from the original on June 2, 2016. Retrieved May 29, 2016.
+
+^ Phillips, Tom (June 6, 2016). "Valve backs Star Wars Battlefront 3 fan remake for Steam release". Eurogamer.net. Eurogamer. Archived from the original on July 30, 2016. Retrieved July 31, 2016.
+
+^ a b c d Romanelli, Tony (July 31, 2016). "The Future of Galaxy in Turmoil". frontwirestudios.com. Frontwire Studios. Archived from the original on November 30, 2016. Retrieved July 31, 2016.
+
+^ "Frontwire Studios' Galaxy in Turmoil home page". git.frontwirestudios.com. Archived from the original on August 1, 2016. Retrieved July 31, 2016.
+
+
+External links[edit]
+Star Wars games at MobyGames
+IPDB entry for Star Wars.
+Recent Auction Results for Star Wars
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar WarsFilmsSkywalker SagaOriginal trilogy
+Star Wars (1977)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Prequel trilogy
+The Phantom Menace (1999)
+Attack of the Clones (2002)
+Revenge of the Sith (2005)
+Sequel trilogy
+The Force Awakens (2015)
+The Last Jedi (2017)
+The Rise of Skywalker (2019)
+Animated
+The Clone Wars (2008)
+Other
+Rogue One (2016)
+Solo (2018)
+The Mandalorian & Grogu (2026)
+Television
+Holiday Special (1978)
+The Ewok Adventure (1984)
+Ewoks: The Battle for Endor (1985)
+Television seriesAnimated
+Droids (1985)
+Ewoks (1985)
+Clone Wars (2003)
+The Clone Wars (2008)
+episodes
+Detours (unaired)
+Rebels (2014)
+episodes
+Forces of Destiny (2017)
+Resistance (2018)
+The Bad Batch (2021)
+Visions (2021)
+Tales (2022)
+Young Jedi Adventures (2023)
+episodes
+Live-action
+The Mandalorian (2019)
+season 1
+2
+3
+The Book of Boba Fett (2021)
+Obi-Wan Kenobi (2022)
+Andor (2022)
+Ahsoka (2023)
+The Acolyte (2024)
+Skeleton Crew (2024)
+Characters
+Rebels
+The Mandalorian
+The Book of Boba Fett
+Legends
+Knights of the Old Republic
+Music and audioAudio dramas
+The Story of Star Wars
+Audio novels
+Radio dramatizations of the films
+Compositions
+"Main Title"
+"The Imperial March"
+"Ewok Celebration"
+"Duel of the Fates"
+"Star Wars Theme/Cantina Band"
+Soundtracks
+Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Ewoks
+The Phantom Menace
+Attack of the Clones
+Revenge of the Sith
+The Clone Wars
+The Force Awakens
+Rogue One
+The Last Jedi
+Solo
+The Rise of Skywalker
+Obi-Wan Kenobi
+Andor
+Other mediaAttractions
+A Galactic Spectacular
+Jedi Training: Trials of the Temple
+Star Tours
+The Adventures Continue
+Path of Jedi
+Galaxy's Edge
+Millennium Falcon – Smugglers Run
+Rise of the Resistance
+Galactic Starcruiser
+Hyperspace Mountain
+Launch Bay
+Star Wars Weekends
+Where Science Meets Imagination
+Star Wars Celebration
+In Concert
+Hyperspace Lounge
+Documentaries
+The Making of Star Wars
+SP FX: The Empire Strikes Back
+Classic Creatures: Return of the Jedi
+From Star Wars to Jedi: The Making of a Saga
+Empire of Dreams: The Story of the Star Wars Trilogy
+Science of Star Wars
+The Legacy Revealed
+Star Wars Tech
+Lego
+Droid Tales
+The Resistance Rises
+The Freemaker Adventures
+Rebuild the Galaxy
+Merchandise
+Action figures
+Kenner
+list
+Hasbro
+Vintage Collection
+Transformers
+Pez
+Force Trainer
+Shepperton Design Studios
+Trading cards
+Vinylmation
+Other
+Video games
+list
+Books
+reference books
+Star Wars Insider
+Comics
+list
+manga
+Legends
+characters
+Thrawn trilogy
+Shadows of the Empire
+Galaxies
+Knights of the Old Republic
+The Force Unleashed
+The Old Republic
+The High Republic
+Production
+George Lucas
+Lucasfilm
+Cast
+film
+television series
+Changes in film re-releases
+Han shot first
+Filming locations
+Opening crawl
+Art
+Sources and analogues
+comparison to Star Trek
+Accolades
+The Force Awakens
+Special effects of The Empire Strikes Back
+Duel of the Fates
+Light & Magic
+Cultural impact
+Star Wars fandom
+501st Legion
+Rebel Legion
+Religion
+Chewbacchus
+Jediism
+Jedi census phenomenon
+Star Wars Day
+Star Wars and Other Galactic Funk
+Fan websites
+Wookieepedia
+TheForce.Net
+Spaceballs
+Force for Change
+Chewbacca defense
+Yoda conditions
+Death Star (business)
+Strategic Defense Initiative
+List of organisms named after the Star Wars series
+Robot Chicken: Star Wars
+The Family Guy Trilogy
+"The Saga Begins"
+Space Janitors
+The Simpsons Disney+ shorts
+The Force Awakens from Its Nap
+Rogue Not Quite One
+May the 12th Be with You
+
+
+ Category
+
+vteDisney franchises and seriesWalt DisneyStudiosWalt Disney Productions
+Oswald the Lucky Rabbit⸿
+Mickey Mouse
+Fantasia
+Silly Symphonies
+Donald Duck
+Goofy
+Snow White
+Cinderella
+Alice in Wonderland
+Peter Pan
+Tinker Bell (Disneytoon Studios)
+Sleeping Beauty
+101 Dalmatians
+The Jungle Book
+Winnie the Pooh
+Walt DisneyAnimation Studios
+Aladdin
+Atlantis
+Beauty and the Beast
+The Emperor's New Groove
+Frozen
+Hercules
+The Hunchback of Notre Dame
+Lilo & Stitch
+The Lion King
+The Little Mermaid
+Moana
+Mulan
+Pocahontas
+Prep & Landing
+Tangled
+Tarzan
+Wreck-It Ralph
+Zootopia
+Walt DisneyPictures†
+Air Bud
+Beverly Hills Chihuahua
+The Chronicles of Narnia¶
+Dexter Riley
+Father of the Bride
+Flubber
+Freaky Friday
+Herbie
+Hocus Pocus
+Honey, I Shrunk the Kids
+Maleficent
+The Mighty Ducks
+The Muppets
+National Treasure
+The Parent Trap
+Pirates of the Caribbean
+The Santa Clause
+The Shaggy Dog
+Sister Act
+Step Up⁋
+Tron
+Turner & Hooch
+Unbreakable⸿
+Who Framed Roger Rabbit
+Witch Mountain
+Pixar
+Cars
+Finding Nemo
+The Incredibles
+Inside Out
+Monsters, Inc.
+Toy Story
+Marvel Studios
+Marvel Cinematic Universe
+Avengers
+Captain America
+Spider-Man #
+Lucasfilm
+Indiana Jones§
+Star Wars
+20th CenturyStudios‡
+Alien Nation
+Alien
+Alien vs. Predator
+Alvin and the Chipmunks
+Avatar
+Behind Enemy Lines
+Cheaper by the Dozen§
+Diary of a Wimpy Kid§
+Die Hard
+Dr. Dolittle
+Fantastic Four *
+The Fly
+The Hills Have Eyes
+Home Alone
+Ice Age§
+Independence Day
+Kingsman
+Maze Runner
+Night at the Museum§
+The Omen
+Percy Jackson
+Planet of the Apes
+Predator
+Revenge of the Nerds
+Rio
+The Rocky Horror Show
+Taken
+World of Watches
+X-Men *
+Disney GeneralEntertainment ContentDisney Channel
+The Cheetah Girls
+Descendants
+Halloweentown
+High School Musical
+
+Zombies
+20th Television$
+American Story
+Buffyverse
+Family Guy
+Firefly
+M*A*S*H
+The Simpsons
+The X-Files
+Others
+Spider-Man in television
+X-Men in television
+Disney Experiences
+Pirates of the Caribbean
+Disney ConsumerProducts
+Disney Fairies
+Disney Princess
+Disney Tsum Tsum
+Disney Villains
+Marvel Universe
+Mickey Mouse & Friends
+Donald Duck
+The Muppets
+Disney PublishingWorldwide
+A Twisted Tale
+Kingdom Keepers
+W.I.T.C.H.
+Disney Games
+Marvel Games
+Hulk
+Marvel vs. Capcom
+Marvel's Spider-Man
+Questprobe
+Punisher
+Spider-Man
+X-Men
+Pirates of the Caribbean video games
+The Simpsons video games
+Star Wars video games
+Battlefront
+Knights of the Old Republic
+Lego
+Rogue Squadron
+Club Penguin
+Disney Infinity
+Disney's Activity Center
+Disney's Animated Storybook
+Disney's Magical Quest
+Disney's Print Studio
+Illusion
+The Incredible Machine
+Kim Possible
+Kingdom Hearts◈
+Monkey Island
+Spectrobes
+Tap Tap
+
+
+† Includes Touchstone Pictures and Hollywood Pictures
+‡ Includes Searchlight Pictures, 20th Century Animation, and related assets
+$ Includes FX Networks, 20th Television Animation, and related assets
+§ Shared with Walt Disney Pictures
+¶ Shared with 20th Century Studios
+* Shared with Marvel Studios
+⸿ Shared with Universal Pictures
+# Shared with Sony Pictures
+⁋ Shared with Lionsgate
+◈ Shared with Square Enix
+ Category
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_video_games&oldid=1257084095"

@@ -1,0 +1,377 @@
+1998 video game
+This article is about the 1998 video game. For other uses, see Rogue Squadron (disambiguation).
+
+
+1998 video gameStar Wars: Rogue SquadronThe game's Nintendo 64 box art shows a hand-drawn dogfight, while the PC artwork features a computer-rendered scene.Developer(s)Factor 5LucasArtsPublisher(s)
+LucasArts
+
+Nintendo 64NA: LucasArtsEU: NintendoWindowsLucasArts
+
+Director(s)Mark Haigh-HutchinsonBrett TostiProducer(s)Julian EggebrechtDesigner(s)Kevin SchmittProgrammer(s)Thomas EngelHolger SchmidtAmit ShalevArtist(s)Craig RundelsComposer(s)Chris HulsbeckSeriesStar Wars: Rogue SquadronPlatform(s)Microsoft Windows, Nintendo 64ReleaseWindowsNA: December 3, 1998[2]EU: December 4, 1998[1]Nintendo 64NA: December 8, 1998[4]EU: January 10, 1999[3]Genre(s)Action, arcade flightMode(s)Single-player
+Star Wars: Rogue Squadron[a] is an arcade-style flight action game co-developed by Factor 5 and LucasArts. The first of three games in the Rogue Squadron series, it was published by LucasArts and Nintendo and released for Microsoft Windows and Nintendo 64 in December 1998. The game's story was influenced by the Star Wars: X-wing – Rogue Squadron comics and is set in the fictional Star Wars galaxy, taking place primarily between events in the films Star Wars and The Empire Strikes Back. The player controls Luke Skywalker, commander of the elite X-wing pilots known as Rogue Squadron. As the game progresses, Skywalker and Rogue Squadron fight the Galactic Empire in 16 missions across various planets.
+Gameplay is presented from the third-person perspective and game objectives are divided into four categories: search and destroy, reconnaissance, rescue, and protect. The player can control five craft and each offers a unique armament arrangement, as well as varying degrees of speed and maneuverability. Bonus power-ups that improve these crafts' weapons or durability are hidden in different levels throughout the game. The player's performance is checked against three medal benchmarks after the completion of each level. Acquiring these medals promotes the player's rank and helps unlock hidden content.
+Rogue Squadron's focus on flight combat was directly inspired by a level in Star Wars: Shadows of the Empire that allowed the player to pilot a snowspeeder. Working together during development, Factor 5 designed the game engine, the music, and worked closely with Nintendo, while LucasArts produced the game's story and gameplay and ensured it was faithful to Star Wars canon. Before the game's release, Factor 5 successfully appealed to Nintendo to release the Nintendo 64's newly developed memory Expansion Pak commercially. Consequently, Rogue Squadron was one of the first games to take advantage of the Expansion Pak, which allows gameplay at a higher display resolution.
+Upon release, critics praised the game's technical achievements and flight controls, but its use of distance fog and the lack of a multiplayer mode drew criticism. The game's sales exceeded expectations; by August 1999, more than one million copies had sold worldwide. It spawned two sequels developed and released for the GameCube—Star Wars Rogue Squadron II: Rogue Leader and Star Wars Rogue Squadron III: Rebel Strike—as well as Star Wars Episode I: Battle for Naboo, a spiritual successor released for Windows and Nintendo 64.
+
+
+Gameplay[edit]
+Unlike the Star Wars: X-Wing series that emphasizes space combat simulation, Rogue Squadron is a fast-paced, arcade-style flight action game.[5] Each of the game's 16 levels introduces mission objectives that must be completed to progress to the next level. These objectives are divided into four categories: search and destroy, reconnaissance, rescue, and protect.[3] Enemy aircraft are primarily composed of TIE fighters. Ground defenses are more varied and include three different walkers, laser and missile turrets, tanks, probe droids, shuttles, stormtroopers and speeder bikes.[6]
+Gameplay is presented from the third-person perspective; a view from a craft's cockpit is available. The heads-up display features a health meter, a radar, and an ammunition count for secondary weapons.[7] The player can control five craft: X-wing, A-wing, Y-wing, snowspeeder and V-wing.[8] Each vehicle offers a unique armament arrangement, as well as varying degrees of speed and maneuverability.[9] The game initially restricts the player to a particular craft for each level; however, after a level is completed, it can be replayed with any available craft.[10] Levels set on non-atmospheric moons expose the player's craft to space; thus disallowing the speeder and V-wing (which are repulsorcraft) from being used; but as on other levels, the craft is vertically confined.[3] Nine bonus power-ups are hidden in different levels throughout the game. These bonuses improve a craft's weapons or durability and are applied to each eligible craft for the remainder of the game.[9]
+The player's performance is measured throughout the game, and performance statistics are checked after each level against three medal benchmarks. Each benchmark contains five categories: completion time, number of enemies destroyed, shot accuracy, number of friendly craft and structures saved and number of bonuses collected. If a player's performance exceeds one of the level's three benchmarks in all five categories, a medal—bronze, silver, or gold—is awarded on completion. Acquiring these medals promotes the player's rank and helps unlock hidden content.[11]
+
+Unlockable content[edit]
+Rogue Squadron includes a number of unlockable secrets. The player can unlock three bonus levels: "Beggar's Canyon", "The Death Star Trench Run", and "The Battle of Hoth". These levels are made available when the player obtains all bronze, silver, or gold medals, respectively, on each level. Alternatively, they can be unlocked via passcode. Unlike the game's primary levels, the bonus levels are adaptions of events from the Star Wars films. "Beggar's Canyon" allows the player to reenact the race mentioned in A New Hope, while "The Death Star Trench Run" allows the player to execute an alternate version of the film's climactic battle. In the "Battle of Hoth" bonus level, the player can join the Rebel Alliance's combat against Imperial troops, as depicted in The Empire Strikes Back.[12]
+Several craft are available when unlocked. Both the Millennium Falcon and a TIE interceptor are initially present in the craft selection screen. However, neither may be selected until the player enters the correct passcodes or achieves all bronze or silver medals, respectively, on the bonus levels. Two other craft can be unlocked, but each is confined to a specific level. One is the T-16 Skyhopper in "Beggar's Canyon", and an AT-ST is playable in a basic demonstration level unlocked only via passcode. A playable model of a 1969 Buick Electra 225 based on a car owned by the game's sound designer, Rudolph Stember, is included in the game as an Easter egg.[12]
+During Rogue Squadron's development, Star Wars: Episode I – The Phantom Menace—the first Star Wars film in more than 15 years—was less than one year from its scheduled release date. To take advantage of this marketing opportunity, Factor 5 included content from the upcoming film in Rogue Squadron. Lucasfilm provided the developers with design art for the Naboo Starfighter, a ship prominently featured in the new film. These designs were used to create an in-game model. Because the game was scheduled to be released six months before the film, Factor 5 was required to keep the ship's inclusion a secret. As a result, most of the game's development team at Factor 5 and LucasArts were not informed of its inclusion.[13] A complex scrambling system was developed to help hide the ship's code from gamers using cheat cartridges such as GameShark or Action Replay. More than six months after the release of Rogue Squadron, LucasArts unveiled the code to unlock the Naboo Starfighter as a playable craft. The code has been named the Nintendo 64's most well-hidden code because of the length of time before its discovery.[12]
+
+Synopsis[edit]
+Setting[edit]
+Star Wars: Rogue Squadron is set in the fictional Star Wars galaxy, where a war is fought between the Galactic Empire and the Rebel Alliance. The game's first fifteen levels occur six months after the Battle of Yavin—as depicted in A New Hope—and before the events of The Empire Strikes Back. As the Empire gathers strength for an all-out assault on the Rebel forces, Luke Skywalker and Wedge Antilles form Rogue Squadron, a group comprising twelve of the most skilled X-wing pilots from the Rebel Alliance.[14]
+The sixteenth and final level of the game takes place during Dark Empire, six years after Return of the Jedi's Battle of Endor. The Rebel Alliance has established the New Republic, which now controls three quarters of the galaxy. After the deaths of Emperor Palpatine and Darth Vader, the Galactic Empire collapsed, but was reborn under a mysterious new leader (who is actually a clone of Palpatine). Rogue Squadron, now under the command of Wedge Antilles, continues to fight the Empire to protect the newly formed Republic.[15]
+
+Plot[edit]
+The story is divided into four chapters, each of which starts with an opening crawl resembling those featured in the Star Wars films. Further story details are presented through the game's instruction manual, pre-mission briefings, character conversations during the game and in-game cutscenes. The game begins with Rogue Squadron briefly encountering the Empire at the Mos Eisley spaceport on Tatooine. The team executes escort and rescue missions on Barkhesh and Chorax, respectively.[16]
+
+Screen actress Olivia Hussey provided voice work for Kasan Moor.
+The Rebels learn that Imperial officer Crix Madine wishes to defect to the Rebel Alliance.[17] The Empire launches an attack on Corellia, where Madine is stationed, to prevent his departure.[18] Rogue Squadron, with the help of Han Solo and Chewbacca in the Millennium Falcon, fights off the Empire and helps escort Madine safely off the planet. Rogue Squadron is joined by Gold Squadron, a group of Y-wings now led by Crix Madine; they are dispatched to the moon of Gerrard V to aid its quest for independence from the Empire.[19] They encounter the 128th TIE interceptor Squadron and disable Kasan Moor's TIE.[20][21] When Rogue Squadron tells Moor that she has been taken prisoner, she offers to defect and provide the Rebel Alliance with Imperial intelligence.[22]
+With the help of Kasan Moor's intelligence, the Alliance launches three consecutive attacks on Imperial bases throughout the galaxy. After an assault on the Imperial Enclave, a facility on Kile II supporting the Empire's Naval operations, Wedge Antilles is ambushed by a group of TIEs and is taken captive.[23][24] The Rebel Alliance tracks Wedge to an Imperial prison complex on the planet of Kessel.[25] The remaining members of Rogue Squadron travel to Kessel and rescue him and other Rebel prisoners.[16]
+With Wedge Antilles free and Rogue Squadron again at full strength, the Rebel Alliance turns its attention to a new Imperial threat — Moff Kohl Seerdon. Seerdon is consolidating Imperial power in preparation for an attack aimed at capturing Thyferra, a planet that produces the healing substance bacta. Rogue Squadron is ordered to disrupt his operation with hit-and-run missions against key targets on Taloraan and Fest.[26] In retaliation, Seerdon attacks and holds a city on the planet of Chandrila hostage.[27] Rogue Squadron and the Alliance strike back by initiating a Kasan Moor-engineered raid on an Imperial base located inside a volcano on Sullust.[28] While still on Sullust, however, General Rieekan informs the Squadron that Moff Seerdon has used their raid as a diversion and begun his attack on Thyferra.[29] With Seerdon in control of the planet's bacta and their own supply threatened, Rogue Squadron quickly reaches Thyferra, kills Seerdon and frees the planet.[16]
+In the final chapter, the game moves into the future, six years after the Battle of Endor. Rogue Squadron, now under the command of Wedge Antilles, continues to fight the wounded Empire. On the planet of Mon Calamari, new Imperial weapons called World Devastators are destroying the planet.[15] Rogue Squadron is deployed, disables all three Devastators and destroys the Imperial presence.[16]
+
+Development[edit]
+After the success of Star Wars: Shadows of the Empire on the Nintendo 64 in 1996, LucasArts began planning a follow-up.[13] At the time, Factor 5 was developing a game engine to create large terrain maps for their planned sequel to LucasArts' Rescue on Fractalus![13][30] After LucasArts signed a three-game exclusivity deal with Nintendo, Factor 5 was allowed to convert their work on the new Fractalus sequel into a Star Wars game instead.[30] The game's focus would be flight combat; this direction was inspired by a level of Shadows of the Empire in which the player flies a snowspeeder during the Battle of Hoth. Rogue Squadron and LucasArts production manager Brett Tosti stated, "That whole scene was actually the genesis for Rogue Squadron because everybody said, 'Why don't you do a whole game like that?' So we did."[31] Factor 5 and LucasArts divided the game's development load. Factor 5 designed the game engine, the music, and worked closely with Nintendo, while LucasArts produced the game's content and ensured it was faithful to Star Wars canon.[32]
+Factor 5 initially pitched a concept to allow gamers to play through missions similar to the fans' favorite action sequences from the Star Wars films. This proposal was rejected, however.[13] At that time, Lucasfilm was not comfortable with video games drawing directly from the films nor would they allow original content to be incorporated alongside battles from the films.[13][32] Consequently, the resulting game was almost completely set in the Star Wars Expanded Universe.[33] The designers at LucasArts initially planned to adapt Rogue Squadron and Star Wars: X-wing Rogue Squadron,[34][35] a series of books and comic books set after the years of the original film trilogy,[34] and have the game centered around Wedge Antilles.[35] It was later decided that the game would instead focus on Luke Skywalker and primarily take place between the events of A New Hope and The Empire Strikes Back as it was more commercially appealing.[34]
+LucasArts began developing the story and gameplay[35] in a setting that would include characters from the films participating in new, original missions using Factor 5's terrain map engine as the base.[13] The development team's basic design plan was to combine the free-roaming style of Rescue on Fractalus with the on-rails gameplay of Atari's Star Wars arcade game. Initially, designing and refining the individualized flight controls for the game's various vehicles was difficult for programmer Mark Haigh-Hutchinson before breaking through to find the right balance for each.[34] In May 1998, a demo of the game was displayed at E3, but the game was so incomplete at the time that Tosti considered it a tech demo. It rendered a basic heightmap and an immobile AT-AT model, while TIE fighters lacking artificial intelligence flew and fired in a predetermined path. When "playing" the demo for audiences, Tosti followed a very specific flight path of his own to give the illusion that he was actually battling with the TIEs. Despite the demo's barebones presentation, response from gamers was largely positive.[13] In the final build of the game, many of the enemy fighters continued to follow predetermined flight paths as calculating flight paths on the fly required too much processing power.[34]
+
+The Nintendo 64's Expansion Pak allows game play at a higher resolution.
+Late in development, the team realized that they were developing the game with a Nintendo 64 memory expansion in place at all times. Unable to run the game on a standard Nintendo 64, they began working on compression techniques to allow the game to run within the confines of the standard console.[34] At the same time, Factor 5 appealed to Nintendo to release the newly developed memory Expansion Pak commercially. Nintendo was reluctant, expecting the technology to be reserved solely for hardware peripherals. However, after Iguana Entertainment also wanted to use the Expansion Pak to achieve a higher display resolution for Turok 2: Seeds of Evil, Factor 5 was given the green light.[13] Ultimately, Rogue Squadron was made to run on a standard Nintendo 64 but the Expansion Pak increases its resolution from 320 × 240 to 640 × 480.[34][3]
+Lucasfilm was hesitant to grant access to the Star Wars library of sound effects to Factor 5 sound designer Rudolph Stember. As a compromise, the company provided Stember with sounds sampled at the relatively low rate of 22 kHz, half the standard rate. Stember objected, claiming that the clips sounded worse than effects he had lifted from VHS tapes for a previous Star Wars project.[13] The game includes voice work from several notable people, including screen actors Olivia Hussey and Raphael Sbarge as well as voice actors Bob Bergen, Neil Ross and Terence McGovern.[36] Instead of using Nintendo's default sound drivers, Factor 5 developed its own tool called MOsys FX Surround. The Factor 5 drivers use Nintendo 64 processors, but tax them less; advanced compression techniques were employed. As a result, the game includes over 80 minutes of high-quality stereo sound.[37][38]
+In November 1998, a month before the game's scheduled release, LucasArts announced the worldwide agreement with Nintendo concerning three new Star Wars video games. It granted Nintendo the rights to market the games and hold exclusive, worldwide distribution rights for five years following each release. Rogue Squadron was the first game released under this agreement.[39] To promote the release of the game, Mark Hamill, the actor who played Luke Skywalker in the Star Wars films, visited the Mattel Children's Hospital in Los Angeles to play the game with patients in a Starlight Children's Foundation's Fun Center.[40]
+
+Reception[edit]
+ReceptionAggregate scoresAggregatorScoreN64PCGameRankings84.76% (19 reviews)[48]79.61% (22 reviews)[49]Metacritic85/100 (15 reviews)[50]N/AReview scoresPublicationScoreN64PCAllGame[41][42]GamePro[37]Editors' Choice[5]Editors' ChoiceGameSpot7.9/10[43]8/10[44]IGN8.8/10[3]8.3/10[2]Next Generation[45]N/ANintendo Power9.1/10[46]N/APC ZoneN/A7.7/10[47]AwardsPublicationAwardOrigins AwardBest Action Computer Game of 1998[51]IGNBest Sound of 1998 (N64)[38]Best Overall SoundSound EffectsBest Voice
+The R2 unit and exhaust flames on the player's X-wing are examples of graphical detail that were praised by reviewers.
+Many reviews compared Star Wars: Rogue Squadron to one of its inspirations, the Battle of Hoth flight combat level in Star Wars: Shadows of the Empire, considered one of that game's best elements.[3][43] GamePro remarked that Rogue Squadron "enhanced the flight model with true pitch, roll, and bank mechanics".[37] IGN praised its inclusion of "upgrades, more enemies, better sound, and stunning second-generation graphics".[3] The Nintendo 64 version received mostly positive reviews, and received an aggregate score of 85 percent from both GameRankings and Metacritic.[48][50] GamePro named it one of the best games released in 1998.[37] In a 2008 retrospective, IGN's Levi Buchanan stated that the game revived the Star Wars license on consoles through well-paced gameplay, a story tied into the Star Wars canon, and visuals that made it "one of the generation's top stunners".[52]
+The game's technical aspects were singled out for acclaim. Its visuals were called "respectable"[3] in the standard resolution, but highly praised in high-resolution mode (achieved via the Nintendo 64's Expansion Pak). GameSpot remarked that in a higher resolution, "[the] textures of the landscapes, the ships, the lighting effects—everything looks so much better,"[43] while IGN's Peer Schneider said, "After playing the game in the optional high-resolution mode (640 × 480) once, it's impossible to go back to the still respectable standard resolution." Citing details such as decals, Rebel markings, R2 units, cockpit views, and exhaust flames, Schneider described the game's 3D ship models as "gorgeous". IGN's Matt Casamassina said that the game was the best-looking Nintendo 64 game to date.[3]
+Reviewers also praised the game's sound design. Powered by the new Factor 5 audio drivers, Rogue Squadron features about 40 minutes of speech and 40 minutes of music.[37] GameSpot's Ryan Mac Donald believed that the game's inclusion of extended voice work helped create a "movie-like" atmosphere.[43] IGN noted that in addition to being technically impressive, the game's Dolby Pro Logic surround sound was an important gameplay element. The audio signals helps the player determine enemy positions and the direction of travel. IGN awarded the game three sound awards, including Sound Effects, Best Voice, and Best Overall Sound of 1998 on the Nintendo 64.[38] The game earned a nomination for "Game of the Year" at the AIAS' 2nd Annual Interactive Achievement Awards (now known as the D.I.C.E. Awards).[53]
+Some reviewers complained about aspects of the game's visuals; critics disliked the heavy reliance on distance fog.[3][43] Another common criticism of the game was the lack of multiplayer modes. GamePro's review called the omission a "serious, unforgivable sin";[37] Schneider believed that while adding these modes would have extended Rogue Squadron's replay value, the game was still enjoyable for its medal reward system and a large number of secrets and unlockables.[3]
+Although nearly identical,[42] the game's PC version garnered lower review scores than its Nintendo 64 counterpart, with an aggregated GameRankings score of 80 percent.[49] This version enjoyed many of the same praises for its gameplay,[2] but handling and graphics were cited as problematic. Directly comparing the two versions, AllGame's Brad Cook wrote that the PC version's handling is more difficult than the N64 version. He believed the PC's "choppy" feel made it difficult to target enemies.[42] In contrast to its opinion of the N64 version, IGN's PC review was not enthusiastic about the game's visuals. IGN staff remarked that Rogue Squadron's "graphics and special effects aren't spectacular" and that they had "seen better graphics" on the PC.[2]
+
+Sales[edit]
+When Rogue Squadron was released in early December 1998, the title's Nintendo 64 incarnation was the second-highest-selling video game for the first half of the month (behind Nintendo's The Legend of Zelda: Ocarina of Time)[54] and the holiday season.[55] PC Data, which tracked sales in the United States, reported that Rogue Squadron sold 584,337 units and earned $29.3 million in revenue by the end of 1998. This made it the country's ninth-best-selling Nintendo 64 release of the year.[56] Delayed until after Christmas in the United Kingdom, the game was released mid-January and debuted as the second-best-selling game of the month, ahead of Ocarina of Time.[57] In August 1999, Nintendo added the title to its best-selling Player's Choice collection,[58] while the PC version was re-released as a part of the LucasArts Archive Series in May 2001.[59] The PC version was also released via digital distribution in 2015.[60] The Nintendo 64 version sold over 1 million copies in the United States,[61] and over 44,000 in Japan.[62] Rogue Squadron's retail success was not anticipated by the game's producer Julian Eggebrecht, who said that the game sold "about 100 times better than anybody expected".[13] He believed that releasing the game shortly after the theatrical re-releases of the original Star Wars films and only five months before the theatrical release of Star Wars: Episode I – The Phantom Menace helped contribute to the game's success.[63] Two sequels were later developed and released for the GameCube—Star Wars Rogue Squadron II: Rogue Leader and Star Wars Rogue Squadron III: Rebel Strike—as well as Star Wars Episode I: Battle for Naboo, a spiritual successor released for Windows and Nintendo 64.[13]
+
+Notes[edit]
+
+
+^ Released on Microsoft Windows as Star Wars: Rogue Squadron 3D[2]
+
+
+References[edit]
+
+
+^ "PC Retailer of the Year". Daily Record. December 4, 1998. p. 23. Retrieved May 26, 2023. Star Wars Rogue Squadron - Out Today - Inc Vat £34.99.
+
+^ a b c d e "Star Wars: Rogue Squadron". IGN. December 4, 1998. Retrieved August 19, 2014.
+
+^ a b c d e f g h i j k Schneider, Peer (December 9, 1998). "Star Wars: Rogue Squadron". IGN. Archived from the original on March 27, 2013. Retrieved August 19, 2014.
+
+^ I. G. N. Staff (December 9, 1998). "Rogue Squadron Takes Off". IGN. Retrieved April 9, 2023.
+
+^ a b Don St. John (November 24, 2000). "Star Wars: Rogue Squadron 3D". GamePro. Archived from the original on December 10, 2008. Retrieved October 28, 2008.
+
+^ Cross, Victor; Boero, Mollie (1998). "Imperial Craft and Defenses". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. pp. 17–19.
+
+^ Cross, Victor; Boero, Mollie (1998). "In-flight Controls". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. pp. 11–12.
+
+^ Cross, Victor; Boero, Mollie (1998). "Player Craft". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. pp. 14–15.
+
+^ a b Cross, Victor; Boero, Mollie (1998). "Craft Armament". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. p. 15.
+
+^ Cross, Victor; Boero, Mollie (1998). "Getting Started". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. p. 9.
+
+^ Cross, Victor; Boero, Mollie (1998). "Scoring". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. p. 19.
+
+^ a b c "The Secrets of Rogue Squadron". IGN. July 19, 1999. Retrieved August 19, 2014.
+
+^ a b c d e f g h i j k Shoemaker, Brad (July 2, 2004). "Star Wars Rogue Squadron: A Retrospective". GameSpot. Retrieved April 14, 2019.
+
+^ Cross, Victor; Boero, Mollie (1998). "Overview". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. p. 2.
+
+^ a b Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: The Battle of Calamari. Chapter IV Dark Empire: Six years after the Battle of Endor, the fight for freedom continues. Even without the thousands of Jedi Knights who formed the backbone of the Old Republic, the Rebel Alliance has managed to control three-quarters of the galaxy. Darth Vader is dead, but a reborn Empire under a mysterious new leader strikes back at the struggling Rebel Alliance, hoping to crush the fledgling new Republic. Massive World Devastators, more powerful and unstoppable than the Death Star, ravage entire planets. Rogue Squadron, which is now commanded by Wedge Antilles, persists in mounting daring missions throughout the galaxy ...{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ a b c d Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Defection at Corellia. General Rieekan: I have repeat word an Imperial officer—Crix Madine—wants to defect.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Defection at Corellia Briefing: Imperial officer Crix Madine wishes to join the Rebel Alliance, but the Empire will do anything to stop him.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Liberation of Gerrard V. General Rieekan: Gerrard V is attempting to gain its independence, but the Imperial governor is looting the city. Rogue Squadron, you must protect Crix Madine's Y-wings while they disable the escaping ships.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Liberation of Gerrard V. Wedge Antilles: Luke, this is Wedge. I'm on the other side of the planet. We've got trouble. It's the 125th TIE interceptor Squadron.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Liberation of Gerrard V. Kasan Moor: This is lieutenant Kasan Moor of the 128th Imperial to an unidentified Y-wing: Are you quite done? My vehicle has been disabled for a good two minutes now.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Liberation of Gerrard V. Rogue Squadron: Kasan Moor, consider yourself a prisoner of the Rebel Alliance. / Kasan Moor: Well, if you'd quit shooting at me, I have a proposal to make. One that would serve us all.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Cross, Victor; Boero, Mollie (1998). "Overview". Star Wars: Rogue Squadron 3D Instruction Booklet (PDF). LucasArts. p. 22.
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Assault on Kile II. Wedge Antilles: Luke, it's an ambush! I don't know where they came from. I don't have nav-control anymore. Can't ... steer ... straight ... Main computer offline, targeting computer offline. Ahh ... we just lost Rogue 7! I can't ... / Luke Skywalker: Get out of there, Wedge! Hobbie, what happened? / Hobbie Klivian: Wedge made it, but he's gonna be captured for sure. I'm under a lot of fire.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Rescue on Kessel. Kasan Moor: Kessel—it's a mining colony, but the Imperials often keep political prisoners here too. There should be an armored hovertrain nearby transporting captured Rebels to a central station before moving on to the prison. I'm sure Wedge is with them.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Battle Above Taloraan. Chapter III The New Threat: With the rescue of Wedge Antilles, and Rogue Squadron at full strength, the Rebel Alliance turns its attention to a new Imperial threat—Moff Kohl Seerdon. Preparing to capture Thyferra, with its precious supply of healing bacta, Seerdon is now consolidating his power for a massive attack. His success could very well break the fledgling Rebellion, and surely doom the galaxy to Imperial rule. Luke Skywalker and Rogue Squadron are assigned to disrupt his operation with swift hit-and-run missions against key targets such as he Imperial mining operation on Taloraan ...{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Blockade on Chandrila Briefing: Moff Seerdon has chosen to hold Chandrila hostage in an attempt to make the Rebellion pay for its raid of Fest. You must help the innocent people of Chandrila protect the supply train and stop the Empire.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Raid on Sullust. Luke Skywalker: Alright, here's our chance to hit them back for Chandrila. Kasan, did General Rieekan brief you? /  Kasan Moor: Yes, the location of this Imperial base was supplied to us by Borsk Fey'lya. It's a crucial link to the rest of the Sullust system, so it's also well protected—hidden inside this volcano. They use the volcanic activity to power a geothermal generator, which is regulated by a shielded central capacitor. But inside the volcano, several transmitters are feeding thermal energy to the capacitor. Destroy the transmitters ... / Luke: ... and we take the shield down. Kasan, you lead the way.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ Factor 5, LucasArts (December 7, 1998). Star Wars: Rogue Squadron (Nintendo 64). LucasArts. Level/area: Raid on Sullust. General Rieekan: Rogue Squadron, I'm afraid you'll have to cut your celebration short. Moff Seerdon has begun his attack on Thyferra.{{cite book}}:  CS1 maint: numeric names: authors list (link)
+
+^ a b Thorpe, Nick (June 2017). "The History of... Star Wars Rogue Squadron". Retro Gamer. Vol. 168. Future. p. 20.
+
+^ "E3: The Big Rogue Leader Interview". IGN. May 17, 2001. Retrieved August 19, 2014.
+
+^ a b Thorpe, Nick (June 2017). "The History of... Star Wars Rogue Squadron". Retro Gamer. Vol. 168. Future. p. 21.
+
+^ "PGC interviews Factor 5's Julian Eggebrecht: Technically Speaking". Nintendo World Report. November 14, 2001. Retrieved April 14, 2019.
+
+^ a b c d e f g Thorpe, Nick (June 2017). "The History of... Star Wars Rogue Squadron". Retro Gamer. Vol. 168. Future. p. 22.
+
+^ a b c "LucasArts Level Designers Interview". theforce.net. May 7, 2000. Archived from the original on July 24, 2011.
+
+^ "Game Credits for Star Wars: Rogue Squadron 3D". MobyGames. Retrieved December 30, 2008.
+
+^ a b c d e f Scary Larry (November 24, 2000). "Rogue Squadron". GamePro. IDG Entertainment. Archived from the original on December 10, 2008. Retrieved October 28, 2008.
+
+^ a b c "Best Sound of 1998". IGN. February 5, 1999. Retrieved August 19, 2014.
+
+^ "Nintendo, LucasArts Announce Limited Exclusive Star Wars Deal for Video Game Systems; Nintendo Granted Worldwide Distribution for Five Years". Business Wire. November 3, 1998. Archived from the original on October 9, 2016. Retrieved February 5, 2009.
+
+^ "Use the Force, Luke". Santa Cruz Sentinel. December 11, 1998. Retrieved January 17, 2017.
+
+^ Marriott, Scott Alan. "Star Wars: Rogue Squadron". AllGame. Archived from the original on November 14, 2014. Retrieved November 20, 2014.
+
+^ a b c Cook, Brad. "Star Wars: Rogue Squadron 3D". AllGame. Archived from the original on November 15, 2014. Retrieved November 20, 2014.
+
+^ a b c d e Mac Donald, Ryan (December 11, 1998). "Star Wars: Rogue Squadron Review". GameSpot. Retrieved August 19, 2014.
+
+^ Chin, Elliot (December 11, 1998). "Star Wars: Rogue Squadron 3D Review". GameSpot. Retrieved August 19, 2014.
+
+^ "Finals". Next Generation. No. 51. Imagine Media. March 1999. p. 93.
+
+^ "[Star Wars] Rogue Squadron". Nintendo Power. Vol. 115. December 1998. p. 124.
+
+^ "Star Wars: Rogue Squadron 3D". PC Zone. Future Publishing. August 13, 2001. Archived from the original on June 24, 2007. Retrieved November 4, 2008.
+
+^ a b "Star Wars: Rogue Squadron". GameRankings. Archived from the original on March 3, 2016. Retrieved July 9, 2009.
+
+^ a b "Star Wars: Rogue Squadron 3D". GameRankings. Archived from the original on December 9, 2019. Retrieved July 9, 2009.
+
+^ a b "Star Wars: Rogue Squadron". Metacritic. Retrieved October 28, 2008.
+
+^ "1998 – Academy of Adventure Gaming Arts and Design". Academy of Adventure Gaming Arts and Design. Archived from the original on July 10, 2008. Retrieved October 22, 2008.
+
+^ "Nintendo 64 Week: Day Three". IGN. October 1, 2008. Retrieved August 19, 2014.
+
+^ "1999 Awards Category Details Game of the Year". Academy of Interactive Arts & Sciences. Retrieved April 10, 2020.
+
+^ "Zelda and Star Wars Take Over USA Top 10". IGN. January 8, 1999. Retrieved August 19, 2014.
+
+^ "N64 Titles Dominate Holiday Season". IGN. January 18, 1999. Retrieved August 19, 2014.
+
+^ "High Scores: Top Titles in the Game Industry". Feed Magazine. April 22, 1999. Archived from the original on May 8, 1999.
+
+^ "Rogue Squadron Lands in the UK". IGN. January 26, 1999. Retrieved August 19, 2014.
+
+^ "Buy Hyrule at Bargain Price". IGN. January 18, 1999. Retrieved August 19, 2014.
+
+^ Couper, Chris. "Star Wars: Rogue Squadron 3D – LucasArts Archive Series". Allgame. Archived from the original on November 14, 2014. Retrieved July 17, 2009.
+
+^ Porter, Matt (March 31, 2016). "Star Wars: Rogue Squadron 3D Released on Steam". IGN. Retrieved April 19, 2019.
+
+^ Satterfield, Shane (May 17, 2001). "E3 2001: Hands-on Rogue Leader: Rogue Squadron II". GameSpot. Retrieved August 19, 2014.
+
+^ "Nintendo 64 Japanese Ranking". Famitsu. Japan Game Charts. April 10, 2008. Archived from the original on March 18, 2008. Retrieved August 9, 2009.
+
+^ Thorpe, Nick (June 2017). "The History of... Star Wars Rogue Squadron". Retro Gamer. Vol. 168. Future. p. 25.
+
+
+Further reading[edit]
+Herndon, Cory (March 1999). "Rogue rage". The Duelist. No. 35. Wizards of the Coast. p. 82.
+External links[edit]
+Star Wars: Rogue Squadron at MobyGames
+vteStar Wars: Rogue Squadron
+Star Wars
+Main series
+Rogue Squadron (1998)
+Rogue Squadron II: Rogue Leader (2001)
+Rogue Squadron III: Rebel Strike (2003)
+Related game
+Star Wars Episode I: Battle for Naboo (2000)
+
+ Category
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_Rogue_Squadron&oldid=1233723808"

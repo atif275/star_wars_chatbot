@@ -1,0 +1,98 @@
+You do not have permission to edit this page, for the following reason:This IP address has beenblockedfromeditingWikipedia.This does not affect your ability toreadWikipedia pages.Most people who see this message have done nothing wrong.Some kinds of blocks restrict editing from specific service providers or telecom companies in response to recent abuse or vandalism, and can sometimes affect other users who are unrelated to that abuse. Review the information below for assistance if you do not believe that you have done anything wrong.The IP address or range 72.255.0.0/18 has beenblockedby‪HJ Mitchell‬for the following reason(s):Thisnetwork rangehas been used improperly by someone in order to disrupt Wikipedia. It has therefore been blocked as a precaution to preventfurtherincidents.If you are not the intended target of this block, please read the information below in order to receive assistance.Wikipedia tries to be open, but we sometimes mustblockIP addressesto prevent editing by abusers, vandals, or block evaders. Anonymous editing and account creation may be currently blocked for this IP or range.Registered usersare usually still able to edit.These blocks can affect users who have done nothing wrong. If you are a legitimate user, follow the instructions below to edit despite the block. Users who are the intended target of a range block may stillappeal the block.If you do not have an account (IP editor):If you do not currently have an account and cannot create one elsewhere in the foreseeable future, you may request that volunteers create your username for you. Please follow the instructions atWikipedia:Request an accountto request an account under your preferred username.If you have an account (registered user):Please make sure you arelogged into your account. If you are unable to edit while logged in, you may requestIP block exemptionto bypass blocks unconnected with you that affect your editing. Post anunblock requestto your user talk page.Administrators:Checkusershave access to confidential system logs not accessible by the public oradministratorsdue to the Wikimedia Foundation'sprivacy policy. Youmust notloosen or remove this block, or issue anIP block exemption, without consulting a checkuser or the Arbitration Committee. Administrators who undo checkuser blocks without permission from a checkuser or the Arbitration Committeemay be summarily desysopped.: lots of spam and UPE accounts coming from this range (anon only because there are legitimate users)This block will expire on 16:10, 8 October 2027. Your current IP address is 72.255.51.139.Even when blocked, you willusuallystill be able to edit youruser talk page, as well asemailadministrators and other editors.For information on how to proceed, please read theFAQ for blocked usersand theguideline on block appeals. Theguide to appealing blocksmay also be helpful.Other useful links:Blocking policy·Help:I have been blockedYou can view and copy the source of this page:{{Navbox
+| name        = Star Wars comics
+| title       = ''[[Star Wars]]'' [[Star Wars comics|comics]]
+| state       = {{{state|autocollapse}}}
+| nowrapitems = yes
+| listclass   = hlist
+
+| group1 = [[Marvel Comics]] <br /> (1977–87; 2019)
+| list1  = 
+* ''[[Star Wars (1977 comic book)|Star Wars]]'' (1977–86; 2019)
+* ''[[Return of the Jedi (comic)|Return of the Jedi]]'' (1983–84)
+* ''[[Star Wars: Ewoks (comic)|Ewoks]]'' (1985–87)
+* ''[[Star Wars: Droids (comic)|Droids]]'' (1986–87)
+
+| group2 = [[Dark Horse Comics]] <br /> (1991–2014)
+| list2  = 
+  {{Navbox|subgroup
+
+  | group1 = ''[[Star Wars: X-wing Rogue Squadron|X-wing]]'' <br /> (1995–2005)
+  | list1  = 
+*''[[Star Wars: X-wing Rogue Squadron|Rogue Squadron]]''
+* ''[[X-Wing: Rogue Leader]]'' (2005)
+
+  | group2 = ''[[Star Wars: Knights of the Old Republic#Comics|Knights of the<br />Old Republic]]'' <br />(2006–11)
+  | list2  = 
+* ''[[Star Wars: Knights of the Old Republic (comics)|Knights of the Old Republic]]'' (2006–10)
+* ''[[Star Wars: The Old Republic (comics)|The Old Republic]]'' (2010–11)
+
+  | group3 =  Other series <br /> (1991–2014)
+  | list3  = 
+* ''[[Dark Empire]]'' (1991–95)
+* ''[[Classic Star Wars]]'' (1992–96)
+* ''[[Tales of the Jedi (comics)|Tales of the Jedi]]'' (1993–98)
+* ''[[Splinter of the Mind's Eye (comic)|Splinter of the Mind's Eye]]'' (1995-96)
+* ''[[Star Wars: Shadows of the Empire (comic)|Shadows of the Empire]]'' (1996-98)
+* ''[[Star Wars: Republic|Republic]]'' (1998–2006)
+* ''[[Vader's Quest]]'' (1999)
+* ''[[Star Wars Tales|Tales]]'' (1999–2005)
+* ''[[Star Wars: The Bounty Hunters|The Bounty Hunters]]'' (2000)
+* ''[[Qui-Gon & Obi-Wan]]'' (2000–02)
+* ''[[Jedi Council: Acts of War]]'' (2001)
+* ''[[Jedi vs. Sith]]'' (2001)
+* ''[[Tag and Bink]]'' (2001)
+* ''[[Star Wars: Jedi Quest (comics)|Jedi Quest]]'' (2001)
+* ''[[Star Wars: Empire|Empire]]'' (2002–06)
+* ''[[Jango Fett: Open Seasons]]'' (2003)
+* ''[[Star Wars: Jedi|Jedi]]'' (2003–04)
+* ''[[Star Wars: Clone Wars (comics)|Clone Wars]]'' (2003–06)
+* ''[[Star Wars: Purge|Purge]]'' (2005)
+* ''[[Star Wars: Rebellion (comics)|Rebellion]]'' (2006–08)
+* ''[[Star Wars: Dark Times|Dark Times]]'' (2006–13)
+* ''[[Star Wars: Invasion|Invasion]]'' (2009–11)
+* ''[[Star Wars: Legacy|Legacy]]'' (2009–11)
+* ''[[Star Wars: Knight Errant|Knight Errant]]'' (2010–12)
+* ''[[Star Wars: Agent of the Empire|Agent of the Empire]]'' (2011–13)
+* ''[[Star Wars: Dawn of the Jedi|Dawn of the Jedi]]'' (2012–14)
+* ''[[Star Wars (2013 comic book)|Star Wars]]'' (2013–14)
+* ''[[The Clone Wars Legacy]]'' 
+** ''[[Darth Maul: Son of Dathomir]]'' (2014)
+
+  | group4 = Alternate storylines
+  | list4  = 
+* ''[[Star Wars Infinities|Infinities]]'' (2002–04)
+* ''[[Star Wars: Visionaries|Visionaries]]'' (2005)
+* ''[[The Star Wars (comics)|The Star Wars]]'' (2013)
+  }}
+
+
+| group3 = Marvel Comics <br /> (2015–present)
+| list3  = 
+  {{Navbox|subgroup
+
+  | group1 = Ongoing series <br /> (2015–present)
+  | list1  = 
+* ''[[Star Wars (2015 comic book)|Star Wars]]'' (2015–present)
+* ''[[Star Wars: Poe Dameron|Poe Dameron]]'' (2016–2018)
+* ''[[Star Wars: Doctor Aphra|Doctor Aphra]]'' (2016–present)
+* ''[[Star Wars: The High Republic#Comic series|The High Republic]]'' (2021–present)
+
+  | group2 = Limited series<br /> (2015–present)
+  | list2  = 
+* ''[[Star Wars: Princess Leia|Princess Leia]]'' (2015)
+* ''[[Star Wars: Shattered Empire|Shattered Empire]]'' (2015)
+* ''[[Star Wars: C-3PO|C-3PO: The Phantom Limb]]'' (2016)
+* ''[[Star Wars: Captain Phasma|Captain Phasma]]'' (2017)
+}}
+
+| group4 = Other publishers
+| list4  = 
+*[[Star Wars (comic strip)|''Star Wars'' (comic strip)]] (1979–84)
+*[[Star Wars (manga)|''Star Wars'' (manga)]] (1998–99)
+*[[Star Wars (UK comics)|''Star Wars'' (UK)]] (1999–2014)
+
+| below = [[List of Star Wars comic books|Full list of ''Star Wars'' comic books by in-universe timeline]]
+
+}}<noinclude>
+{{Documentation}}
+</noinclude>Pages transcluded onto the current version of this page(help):Template:Collapsible option(view source) (template editor protected)Template:Documentation(view source) (template editor protected)Template:Documentation subpage(view source) (template editor protected)Template:Hlist/styles.css(view source) (protected)Template:Navbox(view source) (template editor protected)Template:Para(view source) (template editor protected)Template:Param value(view source) (template editor protected)Template:Replace(view source) (protected)Template:Sandbox other(view source) (template editor protected)Template:Star Wars comics/doc(edit)Template:Template other(view source) (protected)Module:Arguments(view source) (protected)Module:Color contrast(view source) (template editor protected)Module:Color contrast/colors(view source) (template editor protected)Module:Documentation(view source) (template editor protected)Module:Documentation/config(view source) (template editor protected)Module:Documentation/styles.css(view source) (template editor protected)Module:Navbar(view source) (protected)Module:Navbar/configuration(view source) (protected)Module:Navbar/styles.css(view source) (protected)Module:Navbox(view source) (template editor protected)Module:Navbox/configuration(view source) (template editor protected)Module:Navbox/styles.css(view source) (template editor protected)Module:String(view source) (protected)Module:TableTools(view source) (protected)Return toTemplate:Star Wars comics.Retrieved from "https://en.wikipedia.org/wiki/Template:Star_Wars_comics"

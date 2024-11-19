@@ -1,0 +1,239 @@
+Unreleased Star Wars action-adventure video game
+
+
+Video gameStar Wars 1313Developer(s)LucasArtsPublisher(s)LucasArtsDirector(s)Dominic Robilliard[1]Designer(s)Matthias Worch[2]EngineUnreal Engine 3Platform(s)Microsoft Windows, PlayStation 4, Xbox OneReleaseUnreleasedGenre(s)Action-adventure
+Star Wars 1313 is a cancelled[3] action-adventure video game that was under development by LucasArts.[4] The game would take a more mature, gritty direction compared to past Star Wars video games and, like 2002's Star Wars: Bounty Hunter, would emphasize fast-paced gadget and weapon-based combat using tools exclusive to bounty hunters rather than Force and lightsaber based combat.[5][6][7]
+On April 3, 2013, it was announced that The Walt Disney Company had ceased internal development of all LucasArts projects, including Star Wars 1313. At the time, a LucasArts representative indicated that the game may be revived through a licensing deal with an outside studio, but until then Star Wars 1313 would remain on hold.[8]
+
+
+Plot[edit]
+Star Wars 1313 was supposed to revolve around Boba Fett in his early adulthood,[3] navigating past the scum of civilization in an underground area of Coruscant known as Level 1313.
+
+Development[edit]
+While being developed in-house by LucasArts, Star Wars 1313 was undergoing an integrated development approach that involved Industrial Light & Magic, Lucasfilm Animation and Skywalker Sound.[4] The game's title was trademarked in May 2012,[9] and the game was announced later that month by LucasArts. The game was officially revealed at E3 2012 the following month.[10] Spike TV broadcast a sneak peek on June 4 that showed exclusive gameplay footage.
+The game was going to have direct involvement from Star Wars  creator George Lucas. Though he gave the 1313 team more access to the Star Wars Universe, he also began to switch characters and rewrite the story based on what he felt would be more fitting for the game. Ex-LucasArts staff describe Lucas as someone who cared deeply about telling stories, but didn't know much about the game development process, with one former developer adding: "One of the problems of working in a film company—[Lucas] is used to being able to change his mind, he didn't really have a capacity for understanding how damaging and difficult to deal with these changes were."[11]
+It was being developed on top of Unreal Engine 3, as shown in the latest Developer Diary called "Descent to the Underworld".[12] The diary video shows the game running in 64-bit mode with the Direct3D 11 rendering path.
+On March 1, 2013, it was reported that the game had been "on hold" ever since The Walt Disney Company's purchase of Lucasfilm. However, a LucasArts representative reported that Star Wars 1313 was continuing production.[13]
+On April 3, 2013, it was announced that The Walt Disney Company had ceased internal development at LucasArts and laid off its staff, except a skeleton crew of less than 10 employees which would allow LucasArts to remain open as a licensor.[14]  As a result, all projects were shut down, including Star Wars 1313.  A Lucasfilm representative stated: "After evaluating our position in the games market, we’ve decided to shift LucasArts from an internal development to a licensing model, minimizing the company's risk while achieving a broader portfolio of quality Star Wars games. As a result of this change, we've had layoffs across the organization."[8] It is possible that Star Wars 1313 may resume development by an external developer, but until that happens Star Wars 1313 remains shelved.[15] Following the halting of internal development at LucasArts, Disney announced an exclusive deal with Electronic Arts to produce Star Wars games for the core gaming market.  However, Disney Interactive Studios retained the ability to develop, and LucasArts retained the ability to license the franchise for the casual gaming market.[16] When asked whether Electronic Arts would continue Star Wars 1313 and Star Wars: First Assault, a representative for the company stated, "We are not announcing any specific titles at this time."[17]
+In September 2013, while speaking at the British Academy of Film and Television Arts, Lucasfilm chief technology strategy officer Kim Libreri demonstrated a video of motion capture being processed in real-time by the Star Wars 1313 engine and its assets. Using the game's capacities as an example, Libreri suggested that cinematic post-processing might eventually be supplemented or superseded by rendering technologies developed for video games.[18]
+Disney chose not to renew the trademark for Star Wars 1313 in the beginning of 2014, resulting in the United States Patent and Trademark Office considering the trademark abandoned.[19]
+In a December 2015 interview with /Film, Lucasfilm head Kathleen Kennedy stated the concept art for the game was "gold" and that it was "something we’re spending a lot of time looking at, pouring through  [sic], discussing, and we may very well develop those things further."[20]
+As of 2024, the game remains on hold, although many assume it has been canceled. Also in 2022, further gameplay leaked on YouTube showcasing a small amount of Boba Fett gameplay.[21]
+
+Legacy[edit]
+Level 1313 appears in more recent Star Wars media such as The Clone Wars, in which it is visited by Ahsoka Tano,[22] and Star Wars Adventures: Return to Vader's Castle.[23]
+
+See also[edit]
+Star Wars: Underworld
+References[edit]
+
+
+^ Devore, Jordan (2012-06-04). "E3: This in-game Star Wars 1313 footage is eye candy". Destructoid. Archived from the original on 2012-06-08. Retrieved 2012-06-05.
+
+^ Ligman, Kris (8 May 2013). "Star Wars 1313 dev on talking to the player through design". Archived from the original on 24 September 2015. Retrieved 12 August 2015.
+
+^ a b "Before It Was Cancelled, Star Wars 1313 Was Going To Be About Boba Fett". Gawker.com. 2013-04-04. Archived from the original on 2019-11-05. Retrieved 2016-06-16.
+
+^ a b "LucasArts Drops Gamers into the Criminal Underworld with New Mature Themed Videogame Franchise, Star Wars 1313™". LucasArts.com. 2012-05-31. Archived from the original on 2013-04-04. Retrieved 2012-06-05.
+
+^ Parker, Laura (2012-05-31). "Star Wars: 1313 revealed". E3.gamespot.com. Archived from the original on 2012-10-06. Retrieved 2012-06-05.
+
+^ Senior, Tom (2012-06-01). "Star Wars 1313 casts you as a bounty hunter in "dark and mature" new third person shooter". PC Gamer. Archived from the original on 2012-06-05. Retrieved 2012-06-05.
+
+^ Cooper, Hollander (2012-05-31). "Star Wars 1313 revealed, will put us in the boots of a bounty hunter". GamesRadar. Archived from the original on 2013-10-29. Retrieved 2012-06-05.
+
+^ a b Romano, Sal (3 April 2013). "Disney shutters LucasArts, Star Wars 1313 canceled [Update]". Gematsu. Archived from the original on 2013-04-09. Retrieved 2013-04-03.
+
+^ "Star Wars 1313". Tarr.uspto.gov. Archived from the original on 2012-09-25. Retrieved 2012-06-05.
+
+^ Gallegos, Anthony (May 31, 2012). "E3 2012: Star Wars: 1313 Officially Announced". Star Wars 1313. IGN.com. Archived from the original on 2012-06-25. Retrieved 2012-06-06.
+
+^ "How LucasArts Fell Apart". Kotaku. 2012-08-23. Archived from the original on 2022-01-29. Retrieved 2022-04-26.
+
+^ "Developer Diary: Descent to the Underworld". GameTrailers. 2012-08-23. Archived from the original on 2012-08-26. Retrieved 2012-08-26.
+
+^ Hillier, Brenna (1 March 2013). "Star Wars 1313 "continues production", according to LucasArts". VG24/7. Archived from the original on 2013-05-06. Retrieved 2013-04-03.
+
+^ "Disney to Shut LucasArts Videogame Unit". The Wall Street Journal. 2013-04-03. Archived from the original on 2013-04-15. Retrieved 2013-04-18.
+
+^ "Disney closing down LucasArts". 3 News NZ. April 4, 2013. Archived from the original on February 1, 2014. Retrieved April 3, 2013.
+
+^ "EA takes helm from LucasArts, will exclusively develop future 'Star Wars' games". The Verge. 6 May 2013. Archived from the original on 7 May 2013. Retrieved 6 May 2013.
+
+^ "EA Snags Exclusive Deal To Make Star Wars Games". Kotaku. 2013-04-04. Archived from the original on 2013-09-06. Retrieved 2013-09-10.
+
+^ Bell, Lee (20 September 2013). "Lucasfilm will combine video games and movies to axe post-production process". The Inquirer. Archived from the original on September 21, 2013. Retrieved 21 September 2013.{{cite web}}:  CS1 maint: unfit URL (link)
+
+^ Engen, Josh (16 January 2014). "Disney Abandons Star Wars 1313 Trademark". The Escapist. Alloy Digital. Archived from the original on 22 January 2014. Retrieved 18 January 2014.
+
+^ "George Lucas' Star Wars TV Show & 1313 Not Dead?". /Film. 2015-12-09. Archived from the original on 2018-06-20. Retrieved 2021-07-25.
+
+^ "Previously-unseen Star Wars 1313 Boba Fett gameplay surfaces". Eurogamer.net. 27 January 2022. Archived from the original on 2022-01-28. Retrieved 2022-01-27.
+
+^ Britt, Ryan (20 March 2020). "Clone Wars "1313" reference teases a possible bounty hunter's comeback". Inverse. Archived from the original on 27 July 2020. Retrieved 26 April 2020.
+
+^ Spry, Jeff (11 October 2019). "Sneak peek: Nightsister witch Asajj Ventress shines in IDW's Return to Vader's Castle #3". SyFy Wire. Archived from the original on 27 April 2020. Retrieved 26 April 2020.
+
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars_1313&oldid=1254586169"

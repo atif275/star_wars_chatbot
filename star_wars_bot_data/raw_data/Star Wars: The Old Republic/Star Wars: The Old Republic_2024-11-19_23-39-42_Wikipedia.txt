@@ -1,0 +1,741 @@
+2011 video game
+Not to be confused with Star Wars: Knights of the Old Republic.
+This article is about the Star Wars MMORPG. For the fictional polity, see Old Republic (Star Wars). For the comic book, see Star Wars: The Old Republic (comics).
+
+
+2011 video gameStar Wars: The Old RepublicDeveloper(s)BioWare (2011–2023)
+Broadsword Online Games (2023–present)Publisher(s)Electronic ArtsDirector(s)James OhlenProducer(s)Dallas DickinsonDesigner(s)Damien SchubertGeorg ZoellerProgrammer(s)Thomas BoydKen ShuckArtist(s)Jeff DobsonWriter(s)Drew Karpyshyn[1]Daniel EricksonComposer(s)Mark GriskeyGordy HaabSeriesStar Wars: Knights of the Old RepublicEngineHeroEngine[2]Platform(s)Microsoft WindowsReleaseNA: December 20, 2011EU: December 20, 2011AU: March 1, 2012Genre(s)Massively multiplayer online role-playing gameMode(s)Multiplayer
+Star Wars: The Old Republic is a massively multiplayer online role-playing game (MMORPG) based in the Star Wars universe.[3][4] Developed by BioWare Austin and a supplemental team at BioWare Edmonton, the game was announced on October 21, 2008.[5] The video game was released for the Microsoft Windows platform on December 20, 2011 in North America and part of Europe.[6][7][8][9] It was released in Oceania and Asia on March 1, 2012.[10]
+This story takes place in the Star Wars universe shortly after the establishment of a tenuous peace between the re-emergent Sith Empire and the Galactic Republic. The game features eight different classes. Each of the eight classes has a three act storyline that progresses as the character levels up. Players join either the Republic or the Sith, but players may possess a morality at any point along the light/dark spectrum. Different classes favor different styles of gameplay, and the game features extensive customization options, fully voiced dialogue, companion characters, and dialogue options similar to BioWare's other role-playing games.
+Although not officially disclosed, based on estimates, it is one of the most developmentally expensive games made. The game had one million subscribers within three days of its launch, making it the world's "fastest-growing MMO ever"; however, in the following months the game lost a fair share of its subscriptions, but has remained profitable.[11][12][13] The game has since adopted the hybrid free-to-play business model with remaining subscription option.[14] The game was met with positive reception upon release and has received several updates and expansion packs. Several books and comics based on the game have been released. It is estimated that the game made $139 million in additional revenues on top of the subscription income in 2013. In an earnings call to investors in October 2019, Electronic Arts announced that Star Wars: The Old Republic was closing in on a billion dollars in lifetime revenue, making it a financial success based on the reported $200 million development budget.[15]
+
+
+Plot[edit]
+This story takes place in the Star Wars fictional universe shortly after the establishment of a tenuous peace between the re-emergent Sith Empire and the Galactic Republic,[16] 300 years after the events of the Star Wars: Knights of the Old Republic games, and more than 3,600[17] years before the events in the Star Wars films.[18][19]
+The Jedi are held responsible for the success of the Sith during the devastating 28-year-long Great Galactic War (which led to the Treaty of Coruscant prior to the "cold war"), and thus choose to relocate from Coruscant to Tython, where the Jedi Order had initially been founded, to seek guidance from the Force.[18][20] The Sith control Korriban, where they have re-established a Sith Academy.[21] The game's "Return" cinematic trailer depicts the events where Korriban is re-conquered by the Sith.
+During these events, a smuggler named Nico Okarr is led to his prison cell in a jail orbiting Korriban by a Jedi, Satele Shan, and her master, Kao Cen Darach. Suddenly, a Sith named Darth Malgus, and his master Vindican, along with several Sith troops, attack the base. Satele, a trooper named Jace Malcom, and Okarr escape the attack, but Darach is cut down by Malgus. Malgus then kills Vindican, who was wounded by Darach.
+Ten years later, new conflicts have arisen.[18] In the "Hope" cinematic trailer, Satele and some troops destroy a Sith party that includes Malgus. Malcom, who has become the troop's commander, states that, despite the losses, there is still hope amongst even "a single spark of courage". Later in the "Deceived" cinematic trailer, however, Malgus, having appeared to survive the earlier attack albeit with a mask covering his nose and mouth, leads an army of Sith into the Jedi Temple on Coruscant, killing many Jedi including the Jedi Master Ven Zallow.
+Master Satele Shan is named the new Jedi Grand Master. The game itself is set in the cold-war soon after these events, with the Jedi Order and Galactic Republic struggling to maintain their control of the core worlds while the Sith plot their downfall and the expansion of the Sith Empire. The conflict opens on many fronts and across many planets, while native factions are engaged in political struggles or civil war.
+BioWare stated, prior to release, that the game would have a significant focus on the storyline. Each of the eight classes has a three act storyline that progresses as the character levels up. A collaborative effort between BioWare, Lucasfilm Games, EA, and Dark Horse Comics has resulted in webcomics entitled Star Wars: The Old Republic – Threat of Peace and Star Wars: The Old Republic – Blood of the Empire, the purpose of which is to establish the backstory as the game opens and closes.
+
+Gameplay[edit]
+Players join as members of either of the two main factions – the Galactic Republic and the Sith Empire. Although each faction is led by a benevolent or malevolent leader, it is emphasized that an individual member may possess a morality at any point along the light/dark spectrum. The project's key focus is to differentiate between the player's faction and morality.[18] For instance, a member with ties to the Sith Empire following the lightside while attempting to achieve their own ends, which may be misaligned or different from a sith's vision.
+Player advancement occurs by a combination of mission completion, exploration, and defeating enemies. New skills, unlocked by level, are taught by trainers and can be learned in game at a multitude of locations. Heroic missions exist that require the cooperation of multiple players to complete objectives, and can be repeated normally on a daily basis.
+While each class in The Old Republic favors a certain play style (ranged/melee damage, healing or support skills, or tanking), customization combined with companion characters allow for a class to be able to tackle many different situations, with or without the support of other player characters, and without requiring specific other classes in order to move forward.[22]
+
+A view of the conversation wheel with a Darkside response highlighted
+Players' choices permanently open or close storylines and affect players' non-player character (NPC) companions.[18] It is intended that the game should provide more context for characters' missions than any previous MMORPG. Every character in the game, including the player character, features full voice dialog to enhance gameplay, and interactions feature a dialogue system similar to that used in the Mass Effect series.[18] Players are able to choose from a variety of NPCs, although spending time with a single companion will help more in developing story and content than dividing time among several,[23] and may even develop a love interest.[24] It is possible for players to "blow it big time" if they fail to meet NPCs' expectations.[23] Players also have access to several planets,[18] including Korriban, Ord Mantell, Nal Hutta, Tython,[25] Coruscant, Balmorra, Alderaan, Tatooine, Dromund Kaas, Taris, Belsavis, Voss, Hoth, Corellia, Ilum, and Quesh, and the moon Nar Shaddaa. The planet Makeb was added in Patch 2.0, along with the Rise of the Hutt Cartel expansion pack.[26]
+Every player receives their own starship, which was announced at Electronic Entertainment Expo 2010.[27] Footage of space combat was released at Gamescom. The short clip provided by BioWare revealed that space combat would be a "tunnel shooter".[28] A tunnel shooter, otherwise known as a scrolling shooter or rail shooter, is a flying game where the player is on a predetermined track. Game play includes moving right and left on the X axis and up and down on the Y axis; however, players do not have control of the speed of their space craft. Jake Neri, LucasArts Producer, told PC Gamer in their October 2010 issue that their goal was to "capture the most cinematic moments that we can create. We want players to get in and feel like they're in the movies. It's about highly cinematic, controlled combat moments ... very heroic, action-packed, exciting, visceral and dangerous encounters that'll make you pee your pants." With the December 2013 release of the free expansion, Galactic Starfighter (GSF), players now have a free flight PVP space combat experience, with multiple ships and roles independent of other aspects of the game.
+Like many other MMORPGs, the game features dungeons and raids in the form of Flashpoints and Operations respectively.
+
+Species[edit]
+A range of playable species are available for the player to choose from, some limited to their factions. Both sides can play Human, Cyborg (human-based), Twi'lek or Zabrak (whose appearances are initially different depending on which side the character is from). The Republic-only races are the Miraluka and Mirialan, while the Empire-only races are the Chiss, Rattataki and Sith Pureblood. Humans and Zabrak can pick any class available, while the other species are restricted to limited choices of classes by default.
+More playable species are said to be available in the future through major updates and the Legacy system with the ability to use other classes' abilities through this system.[29] The Cathar were added to the game during Patch 2.1, and is available to all players who unlock the species through the Cartel Market.[26][30][31] The Togruta race was announced in January 2015 as a new playable race and released in the same year with patch 3.3. The Nautolan species was then added with the Onslaught expansion in late 2019.
+The release of the expanded "Legacy" system in April 2012 allows for species to be able to play all classes (both Empire and Republic) by unlocking that species with an infusion of in-game money or by levelling a character of that race to level 50. Under this system, for example, a player may choose Chiss, which by default can only choose the non-Sith classes on the Empire side, as a new Sith character. Likewise, a Sith Pureblood, which by default can only choose the Force-powered classes, could choose to be a non-Force class. Along the same vein, both species, which are restricted to the Empire, could even choose the option of fighting for the Republic, including training as a Jedi. By the same method, unlocking the Zabrak species allows users to play both appearances regardless from which side the character is from.[32]
+
+Classes[edit]
+Each faction contains different classes, each with a distinct backstory and a branching storyline affected by players' moral choices.[18] Classes are exclusive to one faction or the other. However, the classes of one faction mirror the classes of the other (for example, Jedi Knight and Sith Warrior).[33] Eight classes exist: the Jedi Knight, Jedi Consular, Trooper, and Smuggler for the Galactic Republic; and the Sith Warrior, Sith Inquisitor, Bounty Hunter, and Imperial Agent for the Sith Empire. Although each class has a distinct storyline, they are integrated with the game's overall arc.[34]
+Each class may also choose from two advanced classes, resulting in a total of 8 advanced classes per faction. Advanced classes share the same storyline as their base class. Lightsaber and blaster colors are not faction or class restricted, but some are restricted based on level and/or Lightside or Darkside alignment. For example, some lightsabers can only be bought if Light or Darkside aligned.[35]
+As of the Legacy of the Sith expansion, players are now allowed to separate their Class Story from their Advanced Classes, which are now called "Combat Styles". Players can now select any force-based combat style when playing force-based class stories, or any tech-based combat style when playing tech-based class stories. These combat styles are still locked to their respective factions; however, you can swap your combat style through the Dark vs. Light alignment system.[36]
+
+Ships[edit]
+A view of the ship inventory tab while inside the cockpit of the D-5 Mantis
+Each class has their own starship, which serves as the player's base of operations. Bounty Hunters have the D5-Mantis patrol craft. Sith Warriors and Sith Inquistors have the Fury. Imperial Agents have the X-70B Phantom. Smugglers have the XS Freighter. Troopers have the BT-7 Thunderclap. Jedi Knights and Jedi Consulars have the Defender. Certain pieces of these ships can be upgraded, allowing them to perform better in space combat missions.[37]
+
+Companions[edit]
+The game features a passive form of crafting, known as Crew Skills, in which a player's companions carry out gathering and crafting tasks asynchronously to the player's adventures out in the world. Each class gets five companions via their storyline. The player can assign up to five companions to perform up to 3 various skills. Crafting skills allow the player's companions to create items, and the player can reverse engineer many items to possibly learn to make a better version. The item is destroyed in the process, but the player gets some of the materials back. Gathering skills allow the player or their companions to gather resources out in the world. Mission skills allow the player's companions to perform acts on the player's behalf, gaining the player Light or Darkside influence and other rewards, such as medical items or companion gifts.[38]
+During E3 2011, a video was shown with gameplay footage of the Bounty Hunter, along with a Jawa companion named Blizz. The developers stated during the chat that only the Bounty Hunter would be able to get Blizz and that other classes would have unique companions as well, including some companions that are force users. It was also shown that companions would have a similar character screen as the players and can have gear just like a player character.
+BioWare announced same-sex romance options with companions or other NPCs before release.[39] The options were implemented for some non-companions in Rise of the Hutt Cartel, and expanded with Shadow of Revan. Options for some new companions were implemented in Knights of the Fallen Empire, and expanded for some new and original companions with Knights of the Eternal Empire up to marriage.
+During patch 1.5, HK-51 was added for all classes on both Empire and Republic factions. He was the first companion added to every classes, and can be obtained through a questline. He is an assassin droid based on the popular HK-47 from the original Knights of the Old Republic series.
+A female Ewok companion, Treek, was implemented in patch 2.3 and is available to all classes. This companion requires either a purchase from the Cartel Market or a 1 million credit fee along with a Legacy Level of 40.
+Lana Beniko, a soft-spoken Sith Lord known as "The Dark Advisor" who is seemingly serene and thoughtful in temperament, is a notable companion who first appears as part of Update 2.7 in April 2014 for Rise of the Hutt Cartel alongside the addition of Theron Shan.[40][41] Her role in the overarching narrative of The Old Republic is expanded in subsequent expansion packs, starting with Shadow of Revan.[42]
+
+Vette[edit]
+Vette is a Twi'lek starting companion for the Sith Warrior, and is voiced by Catherine Taber. A 2012 fan poll by IGN placed Vette as the fourth favourite companion.[43] According to BioWare, Vette along with Lana Beniko were the most recruited companions as of July 2016.[44] Larry Everett from Massively Overpowered claimed that Vette is "almost universally liked" by players, singling out her quirky personality, sense of adventure, and the quality of Taber's performance for praise. He also suggested that Vette's popularity may be connected to nostalgia, as Taber's earlier character from Knights of the Old Republic Mission Vao was another fan favorite.[45] The dynamic nature of Vette's character arc is cited by Robin Burks of Tech Times as a demonstration that romance subplots are not mere distractions from the overarching story, but are integrated into the main narrative and help shape who and what the player character becomes by the end of the game.[46] Rolando Gutierrez from Gamers Decide assessed Vette to be overall the best companion and romance option for the Sith Warrior based on multiple criteria, including her personality, gameplay utility, and the quality of her romance subplot.[47][48] GameZone's Andrew Clouther used Vette as an example of how dark side oriented character arcs not only "tempts you with evil, but tests your ability to DO evil", and praised the game for its ability to affect players and challenge their consciences.[49] Kotaku's Phil Owen drew attention to one scene where the player may have sex with a woman and forbid Vette to leave. While this act is "messed up", allowing players to act evil is a big reason why he holds the game in high regard.[50] The Mary Sue contributor Becky Chambers felt that in theory Vette's character concept was fine, and that within a gender equitable Star Wars universe created by BioWare her gender could be "entirely incidental". However, Chambers was unconvinced that very few players could play without involving their "personal context" and considered it a problem in the context of the wider gaming community. She expressed discomfort about all available options in dealing with Vette, and criticized BioWare for inadvertently encouraging misogynistic behaviour.[51]
+Writing for Kotaku, Mike Fahey, after playing the game, recalled players boasting of their torturing of Vette and her low affection rating for them.[52] The Daily Mail cited Fahey's article as a source and published a story the following day alleging that the option to treat Vette decently was not popular or encouraged; the paper was criticized for its lack of evidence for its statements and its selective information. MCV writer Ben Parfitt and Jim Sterling from Destructoid both criticized the Daily Mail for the lack of evidence behind its sensationalist assertions.[53][54] Andy Robinson of Computer and Video Games echoed the criticism of their lack of evidence, as well as noting their omission that female player characters are equally able to shock Vette and a hypocrisy displayed by the paper's other sexually-oriented articles.[55] Religion Dispatches published a case study in response to the controversy, which analyses their findings from a survey of 369 players which asked how they chose to interact with Vette through roleplaying their player characters.[56]
+
+Development[edit]
+The Old Republic is BioWare's first entry into the massively multiplayer online role-playing game (MMORPG) market,[16] and is the third Star Wars MMORPG after Star Wars Galaxies, which was shut down in December 2011,[57] the same month SWTOR was released and Clone Wars Adventures, which was shut down in March 2014. The development saw the entirety of BioWare Austin working on the game.[58] BioWare had long been interested in working on a MMORPG, but waited until they had "the right partners, the right team, and the right I.P."[18] A major focus in the game is on developing characters' individual stories[16] and, in October 2008, BioWare considered this game to have more story content than all of their other games combined.[18] The writing team worked on the project longer than any of the game's other development teams.[34] An October 2008 preview noted some of the 12 full-time writers had been working on The Old Republic for more than two years at that point.[18] Although BioWare has not disclosed development costs, industry leaders and financial analysts have estimated it to be between $150 million and $200 million or more, making it, at the time, the most expensive video game made,[59][60] though if marketing costs are included, it is eclipsed by Grand Theft Auto V, with an estimated cost of $265 million.[61] The game had 1 million subscribers within three days of its launch, making it the world's "fastest-growing MMO ever".[11][12] However, in the following months the game lost a fair share of its subscriptions, but has remained profitable.[13] The game has since adopted the hybrid free-to-play business model with remaining subscription option.[14] It is estimated that the game made $139 million in additional revenues, in addition to the subscription income, in 2013.[62]
+The game's first cinematic trailer, "Deceived", was shown at the Electronic Arts 2009 E3 Press Conference on June 1, 2009.[63] A public live demo was shown for the first time at the Gamescom. On September 29, 2009, BioWare announced that they would be accepting applications for testers from the game community. Within minutes, the official website was down due to traffic, and BioWare announced shortly after that the site was being changed in order to accommodate the increase in visitors. A second cinematic trailer, "Hope", was released on June 14, 2010, that depicts another battle that happened before the game, the Battle of Alderaan. On June 6, a new trailer "Return" was released at E3 2011 depicting the initial Sith invasion force as it retakes its home world of Korriban. Game testing was officially announced to be underway on July 9, 2010, for testers from North American territories.
+The Australasia release was delayed,[64] to hold back digital and boxed copies to avoid any problems encountered during launch.[65] However, BioWare revealed that the game would not be region or IP blocked, allowing players to purchase the game from other regions.[66] Additionally, BioWare allowed Australian and New Zealand players to take part in the beta stages of the game. BioWare community manager Allison Berryman said "Data from this test will be used to inform decisions about the launch of the game in Oceanic regions".[67]
+On October 11, 2011, BioWare announced that Star Wars: The Old Republic would be released globally on December 20, 2011.[8] However, this 'global' launch only included North America and a part of Europe, as the launch date had delayed for the Asia and Oceanic regions.[68] On December 21, 2011, BioWare announced that an Australian and New Zealand release date had been set for March 1, 2012.
+Early access to the game was granted one week before release, on December 13, 2011, for those who had pre-ordered the game online; access opened in "waves" based on pre-order date.[9]
+On January 18, 2012, the first content patch (1.1) was released, adding a new Flashpoint and adding four bosses to an existing Operation. Patch (1.2) was released on April 12, 2012. The update included the new Legacy system, a new Flashpoint, Operation, a PVP Warzone, as well as improved character textures and advanced options such as user interface customization. Guild banks and player character pets were introduced. A Weekend Pass Free Trial was made available for new players but has since closed. Patch 1.3 was released in June 2012. The game update featured a New Group Finder, the ability to augment every item, adaptable social gear, and the ability to request character transfer between servers. Subsequent patches have introduced a 'Cartel Market' where players can purchase virtual currency to spend on cosmetic items in-game. These items include armour sets, lightsaber colour crystals, mounts, pets and character-perk unlocks.
+In January 2012, Star Wars: The Old Republic was officially recognized by Guinness World Records as the "Largest Entertainment Voice Over Project Ever", with over 200,000 lines of recorded dialogue.[69] This feat is recorded in the Guinness World Records Gamer's Edition book. On April 26, 2012, BioWare announced that the game was available in the Middle East and remaining European countries who were excluded from the original launch.[70] On July 21, 2020, the game became available on Steam.[71]
+In June 2023, IGN reported that EA would be making a deal to move the ongoing development and operation of The Old Republic from BioWare to Broadsword Online Games, which maintains Ultima Online and Dark Age of Camelot, to allow BioWare to focus on the Mass Effect and Dragon Age franchises.[72]
+
+Subscription[edit]
+The Old Republic required a monthly subscription to play, following a month of play included with the initial purchase. Options are available to pay for one month, two month, three month, or six month blocks, with discounted rates for multiple month blocks.[73] Payment is by credit card or time card. The free-to-play version integrates most of the primary features in the game, but has several restrictions, such as credit limits and reduced leveling speed.
+After launch, the game's subscribers rose to 1.7 million by February 2012.[74] By May 2012, those numbers fell to 1.3 million.[75] By July 2012, the subscriber base fell below 1 million, prompting EA to convert the game to free-to-play. EA stated that 500,000 subscribers were needed to make the game profitable saying that they were "well above" that number.[13] By May 2013, subscriptions had fallen below 500,000 but at the time, stabilized there.[76] On November 15, 2012, the free-to-play option went live on all servers. As of August 2014 the game has over one million monthly players.[77]
+
+Expansion packs[edit]
+
+
+
+
+Star Wars: The Old Republic expansions
+
+
+Title
+Launch
+
+
+Rise of the Hutt Cartel
+April 14, 2013
+
+
+Galactic Starfighter
+February 4, 2014
+
+
+Galactic Strongholds
+October 14, 2014
+
+
+Shadow of Revan
+December 9, 2014
+
+
+Knights of the Fallen Empire
+October 27, 2015
+
+
+Knights of the Eternal Throne
+December 2, 2016
+
+
+Onslaught
+October 22, 2019
+
+
+Legacy of the Sith
+
+February 15, 2022
+
+
+Rise of the Hutt Cartel[edit]
+Main article: Star Wars: The Old Republic – Rise of the Hutt Cartel
+In October 2012, BioWare announced The Old Republic's first digital expansion pack, Rise of the Hutt Cartel, [78] in which the Hutt Cartel's attempts to challenge the Galactic Republic and the Sith Empire for control of the galaxy.[79] The level cap was raised to 55. The battle with the Hutts and leveling above 50 is centered on the planet Makeb, which hides a "powerful secret". Much like the main game, the campaign on Makeb is fully voiced.[78]
+Rise of the Hutt Cartel was released on April 14, 2013. Those who pre-ordered the expansion prior to January 7, 2013, were allowed early access on April 9.[78] In late September, Rise of the Hutt Cartel became free after subscribing to the game.
+Rise of the Hutt Cartel is now free to play for all players in Star Wars: The Old Republic.
+
+Star Wars: The Old Republic: Galactic Starfighter[edit]
+In October 2013, BioWare announced its next expansion, which unlike its predecessor Rise of the Hutt Cartel did not include any story content; however, Galactic Starfighter introduced 12v12 space-based PvP combat on two maps, with 2 'capture-the-flag' combat missions. Three stock starfighters were made available—a scout, a strike fighter, and a gunship. More are accessible for Cartel Coins. Subscribers began their early access on December 3, 2013, with full subscriber awards if they maintained an active subscription on November 1. "Preferred access" players, those who do not have an active subscription but have purchased items via the Cartel Market, received their early access on January 14, 2014, with some rewards. Full access to all players with an account opened on February 4, 2014. A new "deathmatch" game style was added with the update, as well as a new starfighter class, the bomber.[80]
+
+Star Wars: The Old Republic: Galactic Strongholds[edit]
+In January 2014, BioWare revealed plans for 2014 including two expansion packs, with one similar to Galactic Starfighter in scope and one more closely resembling Rise of the Hutt Cartel.[81] The first is entitled Galactic Strongholds, introducing player housing and flagships for guilds. Subscribers received early access August 19, 2014, as well as access to the exclusive "Nar Shaddaa Sky Palace"; preferred access players received early access starting in September. Full access to all players with an account opened in October 2014.[82]
+
+Star Wars: The Old Republic: Shadow of Revan[edit]
+On October 6, BioWare announced the second planned story expansion, entitled Shadow of Revan.[83] The expansion is centered on the Order of Revan, formerly a fringe group that appeared early in Imperial missions, now a great army seeking to establish a new galactic order, led by the reborn Revan himself. The campaign raised the level cap to 60, and takes place on two new worlds: Rishi, a tropical pirate haven on the edge of the galaxy, and Yavin 4 (which first appeared in the original Star Wars film), home of an ancient Sith warrior sect called the Massassi.[83] Shadow of Revan was available for preorder. Players who preordered before November 2, 2014, received an experience boost that granted twelve times multiplicative experience for class-related missions, seven days of early access, a grand statue of Revan for placement in strongholds, and a free edition of Rise of the Hutt Cartel (to give to another player). The expansion was released on December 9, 2014.[83]
+The expansion is now free to play for all players.
+
+Star Wars: The Old Republic: Knights of the Fallen Empire[edit]
+In June 2015, the third story expansion for the game, titled Knights of the Fallen Empire, was announced at EA's E3 2015 press conference.[84] Knights of the Fallen Empire features a renewed focus on cinematic storytelling, as well as new planets, new companions, a dynamic story affected by player choices and a level cap of 65. A cinematic trailer, titled "Sacrifice", was released along with the initial announcement. The trailer, made by Blur Studio, received critical acclaim, and was awarded the "Best Trailer of E3" Award by IGN.[85] The first nine chapters of Knights of the Fallen Empire were launched on October 27, 2015, with additional chapters starting in early 2016. Subscribers received one level 60 character token. After the release of Knights of the Fallen Empire, Rise of the Hutt Cartel and Shadow of Revan became free for those subscribing to the game, and access remains on the account if a subscription is canceled.
+The release of Knights of the Fallen Empire depicts the story of "The Outlander"—the player character. The expansion introduced new companion characters available to all classes. One feature introduced with the expansion was the Alliance system. It entails recruiting allies, including some companions from other classes that formerly were restricted, from across the galaxy to join the fight against the Eternal Empire. Players were given the ability to strengthen their rebellion by providing resources to "Specialists" that oversee four areas of operation: Technology, Underworld Trade, Military and Force-Usage. Most of the early game content was heavily streamlined, allowing players to level up a character by completing solely story and class-specific missions if they so choose. A solo mode was also introduced for story-critical flashpoints. The new storyline, featuring primarily solo content, has 13 chapters.
+
+Star Wars: The Old Republic: Knights of the Eternal Throne[edit]
+In December 2016, Knights of the Eternal Throne was released as the fourth story expansion and sixth major update that coincided with the game's five-year anniversary. A cinematic trailer, titled "Betrayed", was released along with the initial announcement of the expansion. The expansion continued the story of the Outlander. Subscribers received one level 65 character token, with additional tokens available at the cartel store. The storyline has nine chapters of solo content and it raised the level cap to 70. The expansion focused on defeating Empress Vaylin and the Eternal Empire. During the expansion, developers released several key updates and patches that continued the story and added new activities.
+
+Star Wars: The Old Republic: Onslaught[edit]
+In April 2019, it was announced on the official site that the next expansion, Onslaught, would be released in September 2019.[86] The expansion was to follow the new story that was begun with Jedi Under Siege. In August, it was announced that the release date for Onslaught had been moved back from September 2019 to October 22, 2019.[87] Onslaught's release timeline (nearly three years) was the largest gap between expansions and major game updates which typically occurred annually. This expansion raised the level cap to 75.
+
+Star Wars: The Old Republic: Legacy of the Sith[edit]
+In celebration of the game's ten-year anniversary, Legacy of the Sith was revealed as the eighth major expansion on July 2, 2021 in an official Twitch livestream. The expansion represents a continuation of the storyline from Onslaught, where the player pursues Darth Malgus across the galaxy to uncover his plans, while participating in a major battle on the ocean world of Manaan which has been invaded by the Sith Empire. The expansion raises the level cap to 80 and introduced revamped character creation, with expanded advanced classes where Force-user and Tech-user classes can utilize the other Force and Tech advanced classes and weapons and gain abilities based on light or dark alignment.[88][89] The expansion was scheduled for release on December 14, 2021, free for subscribers,[90] but its release date was postponed until February 15, 2022.[91] A new cinematic trailer, titled "Disorder", was released on the same day as the expansion.
+
+Cinematic trailers[edit]
+Bioware released six short films as cinematic trailers for The Old Republic and its expansion packs. Deceived was released on June 1, 2009 and shows the Sith attack on the Jedi Temple on Coruscant ten years prior to the game.[92] Hope was released on June 14, 2010 and shows the Battle of Alderaan 24 years prior to the game.[93] Return was released on June 6, 2011 and shows the attack on a Republic space station over the ancient Sith homeworld Korriban, that started the war, 38 years prior to the game.[94] Sacrifice was released on June 14, 2015 and depicts the story of Arcann and Thexan, twin heirs of Valkorion, Emperor of the Eternal Empire.[95] Betrayed was released on October 7, 2016 and depicts the story of Vaylin.[96] Disorder was released on February 15, 2022 and shows the Jedi Denolm Orr and Sa'har Kateen as they try to retrieve the holocron of Darth Nul, the creator of the Children of the Emperor.[97] The first five were later rereleased in 4K resolution.[98]
+
+Other media[edit]
+See also: Star Wars: Knights of the Old Republic § Comics, and Star Wars: Knights of the Old Republic § Novels
+Chronicle Books released The Art and Making of Star Wars: The Old Republic in November 2011, which chronicles the creation of the game and includes concept artwork and interviews from the development team. The book was written by former Star Wars Insider editor Frank Parisi and BioWare writing director Daniel Erickson.[99] The book includes a foreword by Penny Arcade's Mike "Gabe" Krahulik.[100]
+Leading up to game's release on December 20, BioWare released music tracks from the game each day which were not included with the soundtrack which came with the Collector's Edition of the game.[101] The first track released was titled "The Mandalorian Blockade".[102]
+Razer released several peripherals based on the game to coincide with the launch date. The peripherals included custom made keyboards, mice, gaming headsets and mouse pads.[103]
+Between 2012 and 2014, LEGO released four sets based on the game, 9497 Republic Striker-class Starfighter, 9500 Sith Fury-class Interceptor, 75001 Republic Troopers vs. Sith Troopers and 75025 Jedi Defender-class Cruiser as part of its Lego Star Wars theme.[104][105]
+Electronic Arts later brought two Sith characters from the game into its mobile free-to-play turn-based RPG, Star Wars: Galaxy of Heroes, the Sith Marauder and eventually Darth Malgus himself.[106]
+
+Reception[edit]
+ReceptionAggregate scoresAggregatorScoreGameRankings84% (46 reviews)[107]Metacritic85/100 (73 reviews)[108]Review scoresPublicationScore1Up.comB[109]Eurogamer8/10[110]4/10 (re)[111]G45/5[112]GameSpot8.0/10[113]GameSpy[114]GamesRadar+8 out of 10[115]GameTrailers8.6/10[116]GameZone8/10[117]IGN9.0/10[118]PC Gamer (US)93/100[119]AwardPublicationAwardGameSpyBest MMO in 2011 Game of the Year Awards[120]
+Star Wars: The Old Republic has received generally positive reviews from critics, with a score of 85 on Metacritic[108] and an 84% on GameRankings.[107] G4TV gave a review of 5/5 and praised the game for "Top notch music and voice acting" and "hundreds of hours of content".[112] PC Gamer gave a 93/100, praising the story, voice acting, and the amount of content available.[119] GameSpy gave a review of 4/5, praising the story lines and companion system but criticising the "standard kill and fetch" quests.[121] GameSpot gave the game 8.0/10, saying "[The Old Republic] isn't the next step in online role-playing games. Instead, it's a highly entertaining refinement of what has come before it."[122] GamesRadar gave the game 8/10 calling it "an extremely satisfying experience that sets the stage for a bright future".[115] The game has received a 9.0/10 "Amazing" rating from IGN.[123] 1Up.com gave the game a B and stated: "The Old Republic is far from perfect, but no game since World of Warcraft has offered a similar experience with such a wide appeal."[109]
+During Star Wars: The Old Republic's launch week, long queue times were seen on some servers, with BioWare increasing population caps and adding more servers to attempt to resolve them.[124] Some pre-order users discovered they had invalid registration codes.[125][126] After release, at least one reviewer was less favorable as Eurogamer lowered their rating to a 4/10 from its initial high score.[111]
+MSNBC awarded Star Wars: The Old Republic as game of the year.[127] In 2012, The AbleGamers Foundation awarded Star Wars: The Old Republic as their Mainstream Game for 2011 for being able to accommodate gamers with special needs. It praised the game's features which included many accessibility options, including full subtitles, queue-able actions, multiple action bars, area looting, auto looting, and built-in mouse sensitivity.[128] During the 15th Annual Interactive Achievement Awards, the Academy of Interactive Arts & Sciences awarded The Old Republic with "Outstanding Achievement in Online Gameplay", along with receiving a nomination for "Role-Playing/Massively Multiplayer Game of the Year".[129]
+
+
+References[edit]
+
+
+^ "Decorated writer Drew Karpyshyn returns to BioWare". eurogamer.net. September 21, 2015. Archived from the original on May 1, 2016. Retrieved January 18, 2017.
+
+^ Thang, Jimmy (December 10, 2008). "BioWare Using Simutronics' HeroEngine for Star Wars: The Old Republic". IGN. Archived from the original on December 14, 2008. Retrieved December 10, 2008.
+
+^ "LucasArts and Bioware Reveal Star Wars: The Old Republic" (Press release). LucasArts and BioWare. October 21, 2008. Archived from the original on October 23, 2008. Retrieved October 22, 2008.
+
+^ "BioWare, Lucasarts Unveil Star Wars: The Old Republic". Game Informer. October 21, 2008. Archived from the original on June 9, 2009. Retrieved November 13, 2011.
+
+^ Nguyen, Thierry (October 21, 2008). "Star Wars KOTOR MMO Announcement Liveblog". 1UP.com. Retrieved October 21, 2008.
+
+^ "Launch Date for Star Wars: The Old Republic Announced". Electronic Arts. September 24, 2011. Archived from the original on September 15, 2015. Retrieved October 16, 2011.
+
+^ Infield, Ben (September 26, 2011). "Star Wars: The Old Republic announced at Eurogamer Expo". Daily Telegraph. London. Archived from the original on September 27, 2011. Retrieved September 27, 2011.
+
+^ a b "Global Launch for The Old Republic". BioWare. October 14, 2011. Archived from the original on March 26, 2012. Retrieved October 14, 2011.
+
+^ a b "Star Wars The Old Republic Approaches Hyperspace Launch". BioWare. December 7, 2011. Archived from the original on March 28, 2012. Retrieved December 14, 2011.
+
+^ "Star Wars: The Old Republic Lands in Australia and New Zealand". Electronic Arts Inc. February 13, 2012. Archived from the original on February 22, 2023. Retrieved January 28, 2022.
+
+^ a b "Star Wars: The Old Republic Jumps to Light Speed (NASDAQ:EA)". Investor.ea.com. December 23, 2011. Archived from the original on August 30, 2018. Retrieved April 11, 2012.
+
+^ a b Rundle, Michael (December 27, 2011). "Star Wars: The Old Republic Is 'Fastest-Growing MMO Ever' With 1m Users". Huffington Post. Archived from the original on February 13, 2012. Retrieved January 30, 2012.
+
+^ a b c Ray, Alexa (July 31, 2012). "'Star Wars: The Old Republic' subscribers fall to under one million". Polygon. Archived from the original on March 22, 2013. Retrieved December 11, 2012.
+
+^ a b "EA Expands Award-Winning MMO Star Wars: The Old Republic with Free-to-Play Option This Fall". Yahoo! Finance. July 31, 2012. Archived from the original on August 8, 2012.
+
+^ Makuch, Eddie. "Huge MMO Star Wars: The Old Republic Has Made Close to $1 Billion In Revenue". GameSpot. Archived from the original on December 28, 2019. Retrieved January 6, 2020.
+
+^ a b c Star Wars: The Old Republic Revealed (Trailer). GameSpot. October 21, 2008. Archived from the original on December 19, 2008. Retrieved October 21, 2008.
+
+^ "Star Wars The Old Republic: Galactic Timeline Records 1-12". YouTube. August 6, 2011. Archived from the original on November 7, 2021. Retrieved December 19, 2016.
+
+^ a b c d e f g h i j k Thorsen, Tor (October 21, 2008). "Star Wars: The Old Republic revealed". GameSpot. San Francisco: CBS Interactive. Archived from the original on December 20, 2008. Retrieved October 22, 2008.
+
+^ "The Setting — FAQ". LucasArts and BioWare. Archived from the original on February 14, 2021. Retrieved October 21, 2008. Star Wars: The Old Republic takes place more than 3,500-3,600 years before the rise of Darth Vader.
+
+^ "Tython". Star Wars: The Old Republic. LucasArts and BioWare. Archived from the original on May 18, 2009. Retrieved December 16, 2008.
+
+^ "Korriban". Star Wars: The Old Republic. Lucasfilm Games and BioWare. Archived from the original on May 4, 2009. Retrieved December 16, 2008.
+
+^ "Jake Neri Interview, Part 2". Darth Hater. Archived from the original on January 27, 2010. Retrieved December 29, 2009.
+
+^ a b Butts, Steve (October 21, 2008). "Star Wars: The Old Republic Preview". IGN. p. 3. Archived from the original on October 24, 2008. Retrieved October 22, 2008.
+
+^ Vaughan, Bill (August 10, 2009). "SW:TOR Character Romance Possible". p. 1. Archived from the original on October 6, 2011. Retrieved August 10, 2009.
+
+^ "Developer Dispatch: Diverse Worlds". GameTrailers. Archived from the original on May 4, 2009. Retrieved May 3, 2009.
+
+^ a b "BioWare Unveils New Content". darthhater.com. June 5, 2012. Archived from the original on June 8, 2012. Retrieved June 5, 2012.
+
+^ "The Old Republic @ E3 2010". BioWare. Archived from the original on November 1, 2011. Retrieved November 12, 2011.
+
+^ "Space Combat in Star Wars: The Old Republic". Toruniverse.com. Archived from the original on August 22, 2010. Retrieved April 11, 2012.
+
+^ "Community Q&A: Feb 10th 2012". BioWare. February 10, 2012. Archived from the original on February 14, 2012. Retrieved February 11, 2012.
+
+^ "Community Q&A: April 27th, 2012". BioWare. April 27, 2012. Archived from the original on April 30, 2012. Retrieved April 28, 2012.
+
+^ "Cathar Preview Video". BioWare. April 26, 2013. Archived from the original on May 5, 2013. Retrieved April 30, 2013.
+
+^ "Legacy". BioWare. April 12, 2012. Archived from the original on May 31, 2012. Retrieved May 31, 2012.
+
+^ "Developer Blog: Creating the Bounty Hunter". BioWare. Archived from the original on April 6, 2009. Retrieved April 3, 2009.
+
+^ a b Butts, Steve (October 21, 2008). "Star Wars: The Old Republic Preview". IGN. p. 2. Archived from the original on October 24, 2008. Retrieved October 22, 2008.
+
+^ "Star Wars : The Old Republic : 24/11/2011 Patch Notes". Archived from the original on November 28, 2011. Retrieved November 29, 2011.
+
+^ "Legacy of the Sith | Star Wars: The Old Republic". swtor.com. Archived from the original on July 2, 2021. Retrieved October 18, 2022.
+
+^ "Ship Upgrades - SWTOR Wiki Guide - IGN". Uk.ign.com. December 20, 2011. Archived from the original on January 10, 2012. Retrieved February 9, 2012.
+
+^ "Details on SWTOR Warzones and Crafting Revealed - Crafting". Darth Hater. Archived from the original on November 8, 2010. Retrieved December 28, 2010.
+
+^ "Same-sex romance options will be added post-launch". SWTOR-Life. September 13, 2011. Archived from the original on March 8, 2021. Retrieved September 13, 2011.
+
+^ Cross, Katherine (January 9, 2017). "Opinion: Lana Beniko, The Old Republic's best Immoral Woman". Gamasutra. Archived from the original on November 29, 2020. Retrieved November 21, 2020.
+
+^ Farokhmanesh, Megan (April 8, 2014). "Star Wars: The Old Republic update introduces new warzone, 'major' characters". Polygon. Archived from the original on October 27, 2021. Retrieved November 21, 2020.
+
+^ "The Saga Continues in Stars Wars: the Old Republic with Shadow of Revan, an All-New Digital Expansion". Electronic Arts. October 6, 2014. Archived from the original on May 22, 2022. Retrieved November 21, 2020.
+
+^ "Top 10 SWTOR Companions". IGN. April 11, 2012. Retrieved March 23, 2016.
+
+^ Matt Porter (July 19, 2016). "Next Star Wars: The Old Republic Expansion Revealed". IGN. Retrieved October 1, 2020.
+
+^ Larry Everett (April 20, 2016). "Hyperspace Beacon: Why SWTOR gamers are so stoked for the return of Vette". Massively Overpowered. Archived from the original on April 21, 2021. Retrieved October 1, 2020.
+
+^ Robin Burks (February 12, 2016). "How BioWare Elevated The Video Game Romance". Tech Times. Archived from the original on August 13, 2019. Retrieved October 1, 2020.
+
+^ Rolando Gutierrez (December 6, 2019). "SWTOR Best Romance for Each Class". Gamers Decide. Archived from the original on March 8, 2021. Retrieved October 1, 2020.
+
+^ Rolando Gutierrez (December 6, 2019). "SWTOR Best Companions for Every Class". Gamers Decide. Archived from the original on May 22, 2022. Retrieved October 1, 2020.
+
+^ Clouther, Andrew (January 5, 2012). "Star Wars: The Old Republic challenging consciences". GameZone. Archived from the original on March 4, 2016. Retrieved March 23, 2016.
+
+^ Owen, Phil (October 24, 2013). "6 Pretty Messed Up Things You Can Do In Star Wars: The Old Republic". Kotaku. Archived from the original on March 24, 2016. Retrieved March 23, 2016.
+
+^ Chambers, Becky (January 6, 2012). "So Maybe Including A Shock-Collar-Wearing Female Slave In The Old Republic Wasn't The Best Idea?". The Mary Sue. Archived from the original on August 16, 2016. Retrieved March 23, 2016.
+
+^ Fahey, Mike (January 3, 2012). "It's Not Star Wars Without Slavery, Torture, and Forced Voyeurism?". Kotaku. Archived from the original on April 9, 2016. Retrieved March 23, 2016.
+
+^ Parfitt, Ben (January 5, 2012). "Daily Mail exposes Old Republic female slave torture scandal!". MCV. Archived from the original on May 7, 2012. Retrieved March 23, 2016.
+
+^ Sterling, Jim (January 5, 2012). "Daily Mail: SWTOR players are torturing & abusing slaves". Destructoid. Archived from the original on October 8, 2015. Retrieved October 1, 2020.
+
+^ Robinson, Andy (January 5, 2012). "Daily Mail exposes Old Republic's sick 'female sex slaves'. Also, Danielle Lineker's sideboob tattoo!". Computer and Video Games. Archived from the original on December 29, 2014. Retrieved March 23, 2016.
+
+^ Geraci, Robert; Recine, Nat (December 15, 2015). "A Moral Galaxy: War and Suffering in 'Star Wars: The Old Republic'". Religion Dispatches. Archived from the original on April 16, 2016. Retrieved March 23, 2016.
+
+^ Kollar, Phil (June 25, 2011). "Star Wars Galaxies Shutting Down In December". Game Informer. Archived from the original on January 16, 2012. Retrieved January 31, 2012.
+
+^ Canlan, Christopher (December 9, 2011). "6 years + $100M = 1 Star Wars game". The Business Journals. Archived from the original on January 16, 2012. Retrieved October 20, 2018.
+
+^ Schiesel, Seth (December 18, 2011). "Star Wars: The Old Republic vs. World of Warcraft Online". The New York Times. Archived from the original on December 27, 2019. Retrieved February 28, 2017.
+
+^ "Star Wars: The Old Republic -- the costliest game of all time?". January 20, 2012. Archived from the original on January 23, 2012. Retrieved January 23, 2012.
+
+^ "GTA 5 is most expensive video game ever at $265 million". Metro.co.uk. September 9, 2013. Archived from the original on September 10, 2013. Retrieved September 10, 2013.
+
+^ "SWTOR's Cartel Market Rakes in $139 Million Dollars in 2013". swtorstrategies.com. January 20, 2014. Archived from the original on January 22, 2014. Retrieved February 4, 2014.
+
+^ ""Deceived" Cinematic Trailer Released!". BioWare. Archived from the original on April 26, 2012. Retrieved June 4, 2009.
+
+^ Serrels, Mark (July 21, 2011). "Why Can't Australians Pre-Order Star Wars: The Old Republic? [UPDATE: Delay Confirmed]". Kotaku. Archived from the original on February 26, 2012. Retrieved September 12, 2011.
+
+^ Serrels, Mark (August 19, 2011). "EA Holding Back Supply Of The Old Republic For A Smooth Launch". Kotaku. Archived from the original on December 8, 2012. Retrieved September 12, 2011.
+
+^ Serrels, Mark (August 9, 2011). "BioWare Will Not 'Region Block' Or 'IP Block' Australian Players Who Import The Old Republic". Kotaku. Archived from the original on December 22, 2011. Retrieved September 12, 2011.
+
+^ Serrels, Mark (October 12, 2011). "Bioware Now Testing The Old Republic With Australian and New Zealand Players". Kotaku. Archived from the original on December 17, 2011. Retrieved October 12, 2011.
+
+^ Serrels, Mark (October 17, 2011). "Star Wars: The Old Republic's New 'Global' Release Date Does Not Include Australia". Kotaku. Archived from the original on December 27, 2011. Retrieved October 17, 2011.
+
+^ "Star Wars: The Old Republic Recognised Guinness World Records 2012 Gamer's Edition - 1 - 2012 - Latest news". Guinness World Records. January 1, 2012. Archived from the original on February 17, 2012. Retrieved February 9, 2012.
+
+^ "Expansion into New European and Middle Eastern Countries". BioWare. April 26, 2012. Archived from the original on April 27, 2012. Retrieved April 26, 2012.
+
+^ Goslin, Austen (July 21, 2020). "Star Wars: The Old Republic is finally available on Steam". Polygon. Archived from the original on July 22, 2020. Retrieved July 24, 2020.
+
+^ Valentine, Rebekah (June 6, 2023). "Star Wars: The Old Republic Going Third-Party as BioWare Focuses on Mass Effect and Dragon Age". IGN. Retrieved June 8, 2023.
+
+^ "Preorder FAQs | Star Wars: The Old Republic". Swtor.com. July 21, 2011. Archived from the original on December 9, 2011. Retrieved December 7, 2011.
+
+^ Asazi, Master (February 1, 2012). "Old Republic Subscribers Hit 1.7M, Sales Topple 2M - News". GameInformer.com. Archived from the original on May 13, 2013. Retrieved December 11, 2012.
+
+^ Mrkvicka, Chris (May 7, 2012). "Star Wars: The Old Republic Subscribers Drop - News". GameInformer.com. Archived from the original on September 12, 2012. Retrieved December 11, 2012.
+
+^ Williams, Katie (May 10, 2013). "SWTOR's average monthly revenue has doubled since going F2P". PC Gamer. Archived from the original on September 11, 2021. Retrieved September 11, 2021.
+
+^ Gera, Emily (August 14, 2014). "Star Wars: The Old Republic continues to stay afloat with over 1M monthly players". Polygon. Vox Media. Archived from the original on August 16, 2014. Retrieved August 14, 2014.
+
+^ a b c "Rise of the Hutt Cartel". BioWare. Archived from the original on February 14, 2021. Retrieved March 26, 2013.
+
+^ "Star Wars: The Old Republic - Customer Service". swtor.com. Archived from the original on March 24, 2013. Retrieved March 26, 2013.
+
+^ "Galactic Starfighter - Star Wars: The Old Republic". swtor.com. Archived from the original on October 27, 2013. Retrieved October 29, 2013.
+
+^ "Producer's Road Map 2014 - Star Wars: The Old Republic". swtor.com. Archived from the original on February 10, 2014. Retrieved February 15, 2014.
+
+^ "Strongholds - Star Wars: The Old Republic". swtor.com. Archived from the original on April 19, 2014. Retrieved April 16, 2014.
+
+^ a b c "Shadow of Revan - Star Wars: The Old Republic". swtor.com. Archived from the original on October 7, 2014. Retrieved October 6, 2014.
+
+^ Dyer, Mitch (June 15, 2015). "Star Wars: The Old Republic - Knights of the Fallen Empire Announced". IGN. Archived from the original on June 20, 2015. Retrieved June 21, 2015.
+
+^ "IGN's Best of E3 2015 Awards". IGN. June 16, 2015. Archived from the original on June 23, 2015. Retrieved June 21, 2015.
+
+^ "Star Wars: The Old Republic | News, Updates, Developer Blogs". swtor.com. Archived from the original on April 14, 2019. Retrieved April 14, 2019.
+
+^ "Onslaught Expansion Launches Worldwide on…". swtor.com. August 26, 2015. Archived from the original on August 27, 2019. Retrieved August 27, 2019.
+
+^ "Announcing Legacy of the Sith, the next expansion for Star Wars: The Old Republic | Star Wars: The Old Republic". swtor.com. Archived from the original on July 2, 2021. Retrieved July 3, 2021.
+
+^ "Announcing Legacy of the Sith, the next expansion for Star Wars: The Old Republic | Star Wars: The Old Republic". Archived from the original on July 2, 2021. Retrieved July 3, 2021.
+
+^ "SWTOR Legacy of the Sith release date and everything we know". Archived from the original on November 26, 2021. Retrieved November 26, 2021.
+
+^ "Star Wars: The Old Republic | News, Updates, Developer Blogs". Archived from the original on December 7, 2021. Retrieved December 7, 2021.
+
+^ STAR WARS™: The Old Republic™ - 'Deceived' Cinematic Trailer, retrieved March 6, 2023
+
+^ STAR WARS™: The Old Republic™ - 'Hope' Cinematic Trailer, retrieved March 6, 2023
+
+^ STAR WARS™: The Old Republic™ - 'Return' Cinematic Trailer, retrieved March 6, 2023
+
+^ STAR WARS: The Old Republic – Knights of the Fallen Empire – "Sacrifice" Trailer, retrieved March 6, 2023
+
+^ STAR WARS: The Old Republic – Knights of the Eternal Throne – "Betrayed" Trailer, retrieved March 6, 2023
+
+^ STAR WARS: The Old Republic - 'Disorder' Cinematic Trailer, retrieved March 6, 2023
+
+^ "ULTRA HD Cinematics - YouTube". youtube.com. Retrieved March 6, 2023.
+
+^ "The Art and Making of The Old Republic". Star Wars: The Old Republic official website. November 18, 2011. Archived from the original on March 22, 2012. Retrieved November 27, 2011.
+
+^ "Book Review - The Art and Making of Star Wars: The Old Republic". TORCAST.com. November 15, 2011. Archived from the original on November 17, 2011.
+
+^ Fahey, Mike (December 2, 2011). "Countdown the Release of Star Wars: The Old Republic With Free Music". Kotaku. Archived from the original on March 20, 2012. Retrieved December 3, 2011.
+
+^ "Listen to the Music of The Old Republic". BioWare. December 1, 2011. Archived from the original on March 6, 2012. Retrieved December 3, 2011.
+
+^ "Pre-Order The Old Republic Peripherals". BioWare. December 2, 2011. Archived from the original on March 22, 2012. Retrieved December 5, 2011.
+
+^ Schreier, Jason (February 12, 2012). "Star Wars: The Old Republic Has Invaded Lego Land". Kotaku. Archived from the original on February 14, 2012. Retrieved February 12, 2012.
+
+^ "Star Wars | The Old Republic". Brickset.com. Retrieved March 6, 2023.
+
+^ "Kit Reveal - Darth Malgus". Star Wars: Galaxy of Heroes. April 28, 2022. Retrieved October 11, 2023.
+
+^ a b "Star Wars: The Old Republic for PC". GameRankings. CBS Interactive. Archived from the original on December 9, 2019. Retrieved March 13, 2012.
+
+^ a b "Star Wars: The Old Republic for PC Reviews". Metacritic. Red Ventures. Archived from the original on June 27, 2012. Retrieved July 1, 2012.
+
+^ a b Winterhatter, Ryan (January 12, 2012). "Review: Star Wars: The Old Republic Offers Something for Everyone". 1Up.com. Archived from the original on June 24, 2012. Retrieved September 20, 2022.
+
+^ Welsh, Oli (January 3, 2012). "Star Wars: The Old Republic Review". Eurogamer. Archived from the original on September 23, 2019. Retrieved September 23, 2019.
+
+^ a b Cobbett, Richard (November 26, 2012). "Star Wars: The Old Republic re-review". Eurogamer. Archived from the original on September 23, 2019. Retrieved September 23, 2019.
+
+^ a b Keil, Matt (December 21, 2011). "Star Wars: The Old Republic Review - PC". Archived from the original on February 26, 2012. Retrieved December 27, 2011.
+
+^ VanOrd, Kevin (January 7, 2012). "Star Wars: The Old Republic Review". GameSpot. Archived from the original on March 22, 2012. Retrieved January 8, 2012.
+
+^ Johnson, Leif (January 4, 2012). "Star Wars: The Old Republic Review". GameSpy. Archived from the original on February 10, 2012. Retrieved January 7, 2012.
+
+^ a b Cooper, Hollander (January 10, 2012). "Star Wars: The Old Republic Review". GamesRadar. Archived from the original on May 13, 2012. Retrieved February 20, 2020.
+
+^ "Star Wars: The Old republic Review". GameTrailers. April 2012. Archived from the original on April 17, 2012. Retrieved April 26, 2012.
+
+^ Clouther, Andrew (February 8, 2012). "Star Wars: The Old Republic review". GameZone. Archived from the original on April 30, 2012. Retrieved April 26, 2012.
+
+^ "Star Wars: The Old Republic Review". January 7, 2012. Archived from the original on June 6, 2012. Retrieved January 10, 2012.
+
+^ a b Augustine, Josh (December 22, 2011). "Star Wars: The Old Republic review". PC Gamer. Archived from the original on March 31, 2012. Retrieved December 27, 2011.
+
+^ "GameSpy: GameSpy's 2011 Videogame Awards: Day Five! - Page 5". Uk.pc.gamespy.com. Archived from the original on February 10, 2012. Retrieved February 9, 2012.
+
+^ "GameSpy: Star Wars: The Old Republic Review - Page 1". Uk.pc.gamespy.com. Archived from the original on February 10, 2012. Retrieved February 9, 2012.
+
+^ "Star Wars: The Old Republic Review - GameSpot.com". Uk.gamespot.com. December 15, 2011. Archived from the original on March 22, 2012. Retrieved February 9, 2012.
+
+^ Kolan, Nick (January 6, 2012). "Star Wars: The Old Republic Review - PC Review at IGN". Pc.ign.com. Archived from the original on January 8, 2012. Retrieved February 9, 2012.
+
+^ "Working on reducing queues". December 23, 2011. Archived from the original on January 7, 2012. Retrieved December 27, 2011.
+
+^ Williamson, Steven (December 23, 2011). "Star Wars The Old Republic hit with teething problems". Archived from the original on January 7, 2012. Retrieved December 27, 2011.
+
+^ Sterling, Jim (December 22, 2011). "People unable to log in to SWTOR due to insane queues". Archived from the original on May 20, 2012. Retrieved December 27, 2011.
+
+^ "The best game of the year - Video on msnbc.com". MSNBC. Archived from the original on April 19, 2012. Retrieved February 9, 2012.
+
+^ Good, Owen (January 21, 2012). "Disabled Gamers Laud The Old Republic as 2011's Most Accessible Title". Kotaku. Archived from the original on January 23, 2012. Retrieved January 23, 2012.
+
+^ "D.I.C.E. Awards By Video Game Details Star Wars: The Old Republic". interactive.org. Academy of Interactive Arts & Sciences. Retrieved November 21, 2023.
+
+
+External links[edit]
+
+
+
+Wikiquote has quotations related to Star Wars: The Old Republic.
+
+Star Wars: The Old Republic at IMDb
+Official website
+vteStar Wars: Knights of the Old Republic
+Star Wars
+Video games
+Knights of the Old Republic (2003)
+Knights of the Old Republic II: The Sith Lords (2004)
+The Old Republic (2011–present)
+Rise of the Hutt Cartel (2013)
+Characters
+HK-47
+Kreia
+Comics
+Knights of the Old Republic (2006–2010)
+The Old Republic (2010–2011)
+Novels
+The Old Republic: Fatal Alliance (2010)
+The Old Republic: Revan (2011)
+The Old Republic: Annihilation (2012)
+Related
+Star Wars: Galaxy of Heroes (2015)
+The Sith Lords Restored Content Modification
+The High Republic
+The Acolyte
+
+ Category
+
+vteBioWareA subsidiary of Electronic ArtsBaldur's Gate
+Baldur's Gate
+Tales of the Sword Coast
+II: Shadows of Amn
+Throne of Bhaal
+Neverwinter Nights
+Neverwinter Nights
+Shadows of Undrentide
+Hordes of the Underdark
+Kingmaker
+Star Wars
+Knights of the Old Republic
+The Old Republic
+Rise of the Hutt Cartel
+Mass Effect
+Mass Effect
+Galaxy
+Mass Effect 2
+Mass Effect 3
+Andromeda
+Legendary Edition
+Dragon Age
+Origins
+Awakening
+Dragon Age II
+Legends
+Inquisition
+The Veilguard
+Other games
+Shattered Steel
+MDK2
+Jade Empire
+Sonic Chronicles: The Dark Brotherhood
+Anthem
+Cancelled games
+Command & Conquer
+Shadow Realms
+People
+David Gaider
+Manveer Heir
+Jennifer Hepler
+Jeff Hickman
+Casey Hudson
+Drew Karpyshyn
+Mike Laidlaw
+Kevin Martens
+Ray Muzyka
+James Ohlen
+Mac Walters
+Patrick Weekes
+Greg Zeschuk
+Related
+Beamdog
+Mythic Entertainment
+NWScript
+Black Isle Studios
+Obsidian Entertainment
+inXile Entertainment
+Troika Games
+Motive Studios
+Archetype Entertainment
+
+ List
+ Category
+
+vteStar Wars video games
+List
+actors
+Action
+Droids
+Shadows of the Empire
+Masters of Teräs Käsi
+Demolition
+Episode I: Battle for Naboo
+The Clone Wars
+Bounty Hunter
+Kinect Star Wars
+Vader Immortal
+Hunters
+Atari 2600
+The Empire Strikes Back (1982)
+Jedi Arena
+Return of the Jedi: Death Star Battle
+NES
+Star Wars (1987)
+Star Wars (1991)
+The Empire Strikes Back (1992)
+Super Star Wars
+Super Star Wars
+The Empire Strikes Back
+Return of the Jedi
+Rebel Assault
+Rebel Assault
+II: The Hidden Empire
+Rogue Squadron
+Star Wars: Rogue Squadron
+II: Rogue Leader
+III: Rebel Strike
+Starfighter
+Starfighter
+Jedi Starfighter
+Game Boy Advance
+The New Droid Army
+Flight of the Falcon
+Apprentice of the Force
+Battlefront
+Battlefront (2004)
+Battlefront II (2005)
+Renegade Squadron
+Mobile Squadrons
+Elite Squadron
+Battlefront (2015)
+Battlefront II (2017)
+
+Action-adventure
+Yoda Stories
+Episode I: Jedi Power Battles
+Episode I: Obi-Wan's Adventures
+Obi-Wan
+Lethal Alliance
+Outlaws
+Film adaptations
+Episode I – The Phantom Menace
+Episode II – Attack of the Clones
+Episode III – Revenge of the Sith
+The Clone Wars
+Jedi Alliance
+Lightsaber Duels
+Republic Heroes
+Clone Wars Adventures
+The Force Unleashed
+The Force Unleashed
+The Force Unleashed II
+Star Wars Jedi
+Jedi: Fallen Order
+Jedi: Survivor
+
+Arcade
+Star Wars (1983)
+Return of the Jedi
+The Empire Strikes Back (1985)
+Arcade
+Trilogy Arcade
+Racer Arcade
+Battle Pod
+Educational
+Droid Works
+Episode I: The Gungan Frontier
+Pit Droids
+Math: Jabba's Game Galaxy
+Racing
+Episode I: Racer
+Racer Arcade
+Super Bombad Racing
+Racer Revenge
+Role-playing
+Galaxies
+Jump to Lightspeed
+Uprising
+Galaxy of Heroes
+Knights of the Old Republic
+Knights of the Old Republic
+II: The Sith Lords
+The Old Republic
+
+Simulation
+Episode I: The Gungan Frontier
+Tiny Death Star
+Squadrons
+X-Wing
+X-Wing
+TIE Fighter
+X-Wing vs. TIE Fighter
+X-Wing Alliance
+
+Strategy
+Chess
+Rebellion
+Force Commander
+Galactic Battlegrounds
+Empire at War
+Forces of Corruption
+Force Collection
+Commander
+Force Arena
+First-person shooter
+Republic Commando
+Tales from the Galaxy's Edge
+Jedi Knight
+Dark Forces
+Jedi Knight
+Mysteries of the Sith
+Jedi Knight II: Jedi Outcast
+Jedi Academy
+
+Crossovers
+Monopoly Star Wars
+Soulcalibur IV
+Disney Infinity 3.0
+Disney Magic Kingdoms
+The Sims 4: Journey to Batuu
+Lego
+The Video Game
+II: The Original Trilogy
+The Complete Saga
+III: The Clone Wars
+The Force Awakens
+Battles
+Castaways
+The Skywalker Saga
+Angry Birds
+Angry Birds Star Wars
+Angry Birds Star Wars II
+
+Cancelled games
+Return of the Jedi: Ewok Adventure
+1313
+Attack Squadrons
+Project Ragtag
+
+ Category
+
+vteStar Wars Legends novels (1976–2014)Film novelizations
+From the Adventures of Luke Skywalker (1976)
+The Empire Strikes Back (1980)
+Return of the Jedi (1983)
+Episode I – The Phantom Menace (1999)
+Episode II – Attack of the Clones (2002)
+Episode III – Revenge of the Sith (2005)
+The Clone Wars (2008)
+Series
+The Han Solo Adventures (1979–80)
+The Lando Calrissian Adventures (1983)
+Thrawn (1991–98)
+Jedi Prince (1992–93)
+Jedi Academy (1994)
+Callista trilogy (1995–97)
+Young Jedi Knights (1995–98)
+The Black Fleet Crisis (1996–98)
+X-wing (1996–12)
+Galaxy of Fear (1997–98)
+The Han Solo Trilogy (1997–98)
+Jedi Apprentice (1999–02)
+The Rising Force
+The New Jedi Order (1999–03)
+Jedi Quest (2001–04)
+Dark Nest (2004)
+Republic Commando (2004–09)
+The Last of the Jedi (2005–07)
+Legacy of the Force (2006–08)
+Fate of the Jedi (2009–12)
+The Old Republic series
+Fatal Alliance (2010)
+Revan (2011)
+Annihilation (2012)
+
+Standalone
+Splinter of the Mind's Eye (1978)
+The Truce at Bakura (1993)
+The Courtship of Princess Leia (1994)
+The Crystal Star (1994)
+The New Rebellion (1996)
+Shadows of the Empire (1996)
+I, Jedi (1998)
+Rogue Planet (2000)
+Cloak of Deception (2001)
+The Approaching Storm (2002)
+A Forest Apart (2003)
+Tatooine Ghost (2003)
+Survivor's Quest (2004)
+Labyrinth of Evil (2005)
+Dark Lord: The Rise of Darth Vader (2005)
+Allegiance (2007)
+Millennium Falcon (2008)
+Death Troopers (2009)
+Scoundrels (2012)
+Crucible (2013)
+Full list of Star Wars books
+Authority control databases InternationalVIAFNationalFranceBnF data
+
+
+
+
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Star_Wars:_The_Old_Republic&oldid=1257387890"
