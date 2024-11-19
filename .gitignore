@@ -1,0 +1,5 @@
+chat_bot-main/logging/*.log
+chat_bot-main/chat_history/*.json
+star_wars_bot_data/vector_database
+
+.DS_Store
