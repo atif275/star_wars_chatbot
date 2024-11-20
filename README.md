@@ -1,90 +1,139 @@
 
-# Star Wars Chatbot
 
-This project is a Docker-composed chatbot designed to interactively share and discuss Star wars. It uses the OpenAI API to generate responses and is containerized with Docker for streamlined setup and deployment. The Docker Compose configuration simplifies the process of setting up multiple services, including the Flask API and Streamlit interface, which work together seamlessly.
+# **Star Wars Chatbot**
 
-## Prerequisites
+This project is a **Dockerized chatbot** designed to interactively share, discuss, and explore topics related to the **Star Wars universe**. The chatbot leverages the **OpenAI API** to generate insightful and engaging responses. With a containerized architecture managed via **Docker Compose**, the setup and deployment process is streamlined for seamless operation.
 
-- **Docker**: Ensure Docker is installed on your system. Refer to the [Docker installation guide](https://docs.docker.com/get-docker/) if needed.
-- **Docker Compose**: Required for managing multiple containers. You can refer to the [Docker Compose installation guide](https://docs.docker.com/compose/install/) if necessary.
-- **WSL Terminal for Windows Users**: For Windows users, it is recommended to use the WSL terminal to ensure compatibility with Docker commands.
-- **OpenAI API Key**: Required to access OpenAI’s language models.
+The system includes:
+- A **Flask API** for backend logic.
+- A **Streamlit interface** for user interaction.
+- An environment supporting multiple operational modes (e.g., initialization, RAG for vector database creation, and API hosting).
 
-## Getting Started
+---
 
-1. Clone the repository to your local machine:
-   ```bash
-   git clone 
-   ```
+## **Prerequisites**
 
-2. Navigate to the main project directory:
+Before setting up the project, ensure the following prerequisites are met:
+
+1. **Docker**:
+   - Docker is required for containerization. Follow the [Docker installation guide](https://docs.docker.com/get-docker/) to install Docker.
+2. **Docker Compose**:
+   - Required for managing multiple containers. Follow the [Docker Compose installation guide](https://docs.docker.com/compose/install/) if necessary.
+3. **WSL Terminal (Windows Users)**:
+   - For Windows users, using the **WSL terminal** ensures compatibility with Docker commands.
+4. **OpenAI API Key**:
+   - Obtain an API key from OpenAI. This key is necessary for accessing the language models.
+
+---
+
+## **Getting Started**
+
+### **1. Clone the Repository**
+
+Clone the repository to your local machine:
+```bash
+git clone git@github.com:little-sense/star_wars_chatbot.git
+```
+
+### **2. Navigate to the Project Directory**
+
+Move into the main project directory:
+```bash
+cd star_wars_chatbot/chat_bot-main
+```
+
+### **3. Configure Environment Variables**
+
+Create or update the `.env` file to include the following configurations:
+```plaintext
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
+MODE=init
+STREAMLIT_PORT=8501
+FLASK_PORT=5001
+```
+- Replace `YOUR_OPENAI_API_KEY` with your actual OpenAI API key.
+- Set the `MODE` variable to one of the supported modes:
+  - `init` (default): Initialization mode.
+  - `rag`: Creates a vector database for retrieval-augmented generation.
+  - `api`: Starts the Flask server.
+
+---
+
+## **Project Setup**
+
+You will need two terminals to set up and operate the chatbot.
+
+### **Terminal 1: Build and Start Services**
+
+1. Navigate to the project directory:
    ```bash
    cd star_wars_chatbot/chat_bot-main
    ```
 
-3. **Configure Environment Variables**:
-   - In the `.env` file, add your OpenAI API key and set the necessary ports for Streamlit and Flask:
-     ```plaintext
-     OPENAI_API_KEY=YOUR_OPENAI_API_KEY
-     MODE=init
-     STREAMLIT_PORT=8501
-     FLASK_PORT=5000
-     ```
+2. Build and start the services using Docker Compose:
+   ```bash
+   docker compose build
+   docker compose up
+   ```
 
-## Project Setup
+### **Terminal 2: Execute Auxiliary Script**
 
-You'll need to use two terminals for the setup and operation of this chatbot.
+1. Open another terminal. (Windows users should use the **WSL terminal**.)
 
-### Terminal 1
-
-1. Go to the project directory:
+2. Navigate to the project directory:
    ```bash
    cd star_wars_chatbot/chat_bot-main
    ```
 
-2. Use Docker Compose to build and start the services:
-   ```bash
-   docker-compose build
-   docker-compose up
-   ```
-
-### Terminal 2
-
-1. Open a terminal (Windows users should use the WSL terminal for compatibility).
-
-2. Go to the project directory:
-   ```bash
-   cd star_wars_chatbot/chat_bot-main
-   ```
-3. Set executable permissions for `c.sh` and start it:
+3. Grant executable permissions to the auxiliary script (`c.sh`) and run it:
    ```bash
    chmod +x c.sh
    ./c.sh
    ```
 
-## Changing Modes
+---
 
-By default, the mode is set to `init`. You can change the mode in two ways:
+## **Changing Modes**
 
-1. **Edit the .env File**: Open the `.env` file and update the `MODE` variable to one of the supported modes:
-   ```plaintext
-   MODE=init
-   ```
-   Supported modes are:
-   - `init`
-   - `rag` Creates Vector Database
-   - `api` Starts Flask Sever
+The chatbot supports multiple operational modes that can be adjusted based on requirements. 
 
-2. **Specify the Mode with Docker Compose Command**: Alternatively, you can set the mode directly in the command line when running Docker Compose:
-   ```bash
-   MODE=api docker-compose up
-   ```
+### **Option 1: Modify `.env` File**
 
-This flexibility allows you to easily switch between different operational modes as needed.
+Update the `MODE` variable in the `.env` file:
+```plaintext
+MODE=api
+```
+Supported modes:
+- **`init`**: Initialization mode.
+- **`rag`**: Creates a vector database for retrieval-augmented generation.
+- **`api`**: Starts the Flask server.
 
+### **Option 2: Specify Mode via Command Line**
 
-## Running the Chatbot
-
-After following the setup instructions, the chatbot should be up and running. Access the chatbot and interact with it as per the configured endpoints or user interface setup.
+Alternatively, you can specify the mode directly when starting Docker Compose:
+```bash
+MODE=rag docker-compose up
+```
 
 ---
+
+## **Running the Chatbot**
+
+After completing the setup:
+1. **Access the Chatbot**:
+   - Visit the Streamlit interface at `http://localhost:8501`.
+   - The Flask server will be running at `http://localhost:5001`.
+2. **Interactivity**:
+   - Engage with the chatbot to explore Star Wars topics.
+   - Depending on the mode (`rag`, `api`), the chatbot supports retrieval-augmented responses or direct interactions.
+
+---
+
+## **Troubleshooting**
+
+- **Docker Not Found**: Ensure Docker is installed and running by executing `docker --version`.
+- **API Key Issues**: Verify your OpenAI API key in the `.env` file.
+- **Port Conflicts**: If ports `8501` or `5001` are in use, update the `.env` file with alternative port values.
+
+
+
