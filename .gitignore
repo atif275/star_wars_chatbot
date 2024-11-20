@@ -3,3 +3,4 @@ chat_bot-main/chat_history/*.json
 star_wars_bot_data/vector_database
 chat_bot-main/__pycache__/
 .DS_Store
+chat_bot-main/services/__pycache__/
