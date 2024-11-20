@@ -134,6 +134,3 @@ After completing the setup:
 - **Docker Not Found**: Ensure Docker is installed and running by executing `docker --version`.
 - **API Key Issues**: Verify your OpenAI API key in the `.env` file.
 - **Port Conflicts**: If ports `8501` or `5001` are in use, update the `.env` file with alternative port values.
-
-
-
