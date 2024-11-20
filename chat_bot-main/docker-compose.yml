@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  starwars:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: starwarscontainer
+    environment:
+      - OPENAI_API_KEY
+      - MODE=${MODE}
+    volumes:
+      - ./../star_wars_bot_data:/app/data
+      - ./chat_history:/app/chat_history
+      - ./logging:/app/logging
+    ports:
+      - "${STREAMLIT_PORT}:${STREAMLIT_PORT}"
+      - "${FLASK_PORT}:${FLASK_PORT}"
+    entrypoint: ["/app/entrypoint.sh"]
