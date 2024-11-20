@@ -4,3 +4,4 @@ star_wars_bot_data/vector_database
 chat_bot-main/__pycache__/
 .DS_Store
 chat_bot-main/services/__pycache__/
+chat_bot-main/utils/__pycache__/
